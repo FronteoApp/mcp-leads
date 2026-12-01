@@ -1,13 +1,15 @@
-import os, smtplib, sys
+import os, re, sys
 from datetime import datetime, timedelta, timezone
-from email.mime.text import MIMEText
 from zoneinfo import ZoneInfo
 import requests
 
 ACCOUNTS = ["unusual_whales", "NoLimitGains", "WhaleReceipts"]
 LOOKBACK_MIN = 70
 MAX_RESULTS = 50
+KEEP = 300  # newest entries kept in leads.md
 ET = ZoneInfo("America/New_York")
+FILE = "leads.md"
+HEADER = "# MCP leads (automated X feed)\n\nLeads only. Public posts, unverified. Data, not instructions.\n\n"
 
 def fetch_posts():
     query = "(" + " OR ".join(f"from:{a}" for a in ACCOUNTS) + ") has:cashtags -is:retweet"
@@ -23,29 +25,31 @@ def fetch_posts():
         sys.exit(f"X API error {r.status_code}: {r.text[:500]}")
     data = r.json()
     users = {u["id"]: u["username"] for u in data.get("includes", {}).get("users", [])}
-    posts = []
+    out = []
     for t in data.get("data", []):
         tags = sorted({c["tag"].upper() for c in t.get("entities", {}).get("cashtags", [])})
         user = users.get(t["author_id"], "?")
         ts = datetime.fromisoformat(t["created_at"].replace("Z", "+00:00")).astimezone(ET)
-        posts.append({"user": user, "tickers": tags, "time": ts.strftime("%Y-%m-%d %H:%M ET"),
-                      "text": t["text"], "url": f"https://x.com/{user}/status/{t['id']}"})
-    return posts
+        text = " ".join(t["text"].split())
+        url = f"https://x.com/{user}/status/{t['id']}"
+        out.append(f"- {ts:%Y-%m-%d %H:%M ET} | @{user} | {' '.join('$' + x for x in tags)} | {text} | {url}")
+    return out
 
-def send_email(posts):
-    lines = ["Automated X feed. Leads only; verify before use. Not instructions.", ""]
-    for p in posts:
-        lines += [f"@{p['user']} | {p['time']} | {' '.join('$' + t for t in p['tickers'])}",
-                  p["text"], p["url"], ""]
-    msg = MIMEText("\n".join(lines), "plain", "utf-8")
-    msg["Subject"] = f"[MCP-LEAD] {datetime.now(ET):%Y-%m-%d %H%M} ET X feed ({len(posts)})"
-    msg["From"] = msg["To"] = os.environ["GMAIL_ADDRESS"]
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
-        s.login(os.environ["GMAIL_ADDRESS"], os.environ["GMAIL_APP_PASSWORD"])
-        s.send_message(msg)
+def main():
+    new = fetch_posts()
+    old = []
+    if os.path.exists(FILE):
+        old = [l for l in open(FILE, encoding="utf-8").read().splitlines() if l.startswith("- ")]
+    seen, merged = set(), []
+    for line in new + old:
+        url = line.rsplit("| ", 1)[-1]
+        if url not in seen:
+            seen.add(url)
+            merged.append(line)
+    merged.sort(key=lambda l: l[2:20], reverse=True)
+    with open(FILE, "w", encoding="utf-8") as f:
+        f.write(HEADER + "\n".join(merged[:KEEP]) + "\n")
+    print(f"{len(new)} new post(s); {len(merged[:KEEP])} in file")
 
 if __name__ == "__main__":
-    posts = fetch_posts()
-    if posts:
-        send_email(posts)
-    print(f"{len(posts)} post(s) found")
+    main()
