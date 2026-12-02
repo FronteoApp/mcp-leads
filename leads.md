@@ -2,6 +2,15 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
+Last run: 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 1 | pages: 1 | lookback: 90 min
+
+## Run log (newest first)
+
+RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 1 | pages: 1 | lookback: 90 min
+
+## Leads (newest first)
+
+- 2026-12-02 16:01 ET | @unusual_whales | $CRM | Salesforce, $CRM, earnings: - EPS: 4.14, est: 3.45 - Revenue: $11.63 billion, est: $11.46 billion | https://x.com/unusual_whales/status/2128233205820219429
 - 2026-12-02 15:52 ET | @sunxliao | $ARQQ $LAES $NRR $NTSK $SHAZ | $NRR coming back. $SHAZ red turned to green. $LAES going crazy ($ARQQ is starting to really run in the past few minutes). $NTSK continuing blue sky. This is a broad market rally. 🫡 https://t.co/NgeE1KyY34 | https://x.com/sunxliao/status/2128230953030181251
 - 2026-12-02 15:30 ET | @unusual_whales | - | BREAKING: The stock trading bill scheduled for a vote next Wednesday would ban all 3 branches of government from buying and selling stocks, as well as prediction markets. | https://x.com/unusual_whales/status/2128225429756784895
 - 2026-12-02 15:21 ET | @sunxliao | $ARQQ $LAES | Absolutely insane $LAES move, think $ARQQ is next to run... both are post-quantum cybersecurity tickers. 🫡 https://t.co/5UnaLxVOrh https://t.co/ActAXLbLDz | https://x.com/sunxliao/status/2128223128807690665
