@@ -2,15 +2,35 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 09:40:17 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 56 | pages: 1 | lookback: 1100 min
+Last run: 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 09:40:17 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 56 | pages: 1 | lookback: 1100 min
 RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 1 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-03 10:39 ET | @burrytracker | - | @amitisinvesting hang it in the louvre | https://x.com/burrytracker/status/2128514471576625526
+- 2026-12-03 10:38 ET | @unusual_whales | - | Warren: You stood in front of the American public and you said, “I counted every one of those chips and I know where they went.” You are under oath. I remind you. Was that a true statement? Huang: I made statements that were truthful. | https://x.com/unusual_whales/status/2128514235781275948
+- 2026-12-03 10:38 ET | @MorningBrew | - | Liz Warren Jensen Huang https://t.co/AEDmMOZztn | https://x.com/MorningBrew/status/2128514121478074433
+- 2026-12-03 10:36 ET | @MorningBrew | - | "Regretfully, I do believe that computers are being smuggled, with our chips in it.” - Jensen Huang https://t.co/C3UX1NYIwT | https://x.com/MorningBrew/status/2128513741801033854
+- 2026-12-03 10:36 ET | @sunxliao | $ARQQ $LAES | $ARQQ mindblown... just wow... Continuing to add $LAES too! https://t.co/G0Vnv0Uyo9 https://t.co/3ZSCND4Tkn | https://x.com/sunxliao/status/2128513638915072206
+- 2026-12-03 10:34 ET | @burrytracker | - | A month ago, we posted a pattern regarding the S&amp;P performing well after a Democrat sweep of Congress from a Republican president This is only the 2nd time that’s failed since 1954 What happened this time: • 1 month later: -2.2% Check back for the 3 month update https://t.co/VCYYVWiyir https://t.co/lNfZuHN9Vu | https://x.com/burrytracker/status/2128513255945445771
+- 2026-12-03 10:29 ET | @unusual_whales | - | BREAKING: Jensen Huang: "No company alone can stop smuggling. It is too complex." | https://x.com/unusual_whales/status/2128512005418160582
+- 2026-12-03 10:22 ET | @unusual_whales | - | BREAKING: Jensen Huang: I have made personal mistakes in my life... I never provided sensitive or confidential information to Alice Huang. i did not believe a she was a Chinese spy. | https://x.com/unusual_whales/status/2128510116156915990
+- 2026-12-03 10:17 ET | @unusual_whales | $NVDA | BREAKING: Jensen Huang Nvidia, $NVDA, CEO is testifies before the Senate Banking Committee live. Listen in: https://t.co/AIZ5Tv3hgo | https://x.com/unusual_whales/status/2128508807966052614
+- 2026-12-03 10:09 ET | @unusual_whales | $NVDA | BREAKING: Nvidia, $NVDA, hearing with Huang is live. Listen in live: https://t.co/1aGCs197XC | https://x.com/unusual_whales/status/2128506884839895435
+- 2026-12-03 10:07 ET | @sunxliao | $LAES $NTSK | $NTSK going to Mars on earnings day! Thank you all for your support. 🫡📈 I got more $LAES here just now. https://t.co/V36MWkGSoo https://t.co/weHmX6sn8c | https://x.com/sunxliao/status/2128506492651495560
+- 2026-12-03 10:07 ET | @unusual_whales | - | US initial jobless claims fell to 181,000, the lowest since May 1969. That's down 10,000 from last week and well below the 195,000 expected. | https://x.com/unusual_whales/status/2128506347604074640
+- 2026-12-03 10:02 ET | @sunxliao | $LAES | @stocks4545 Very bullish $LAES! Should continue being the leader here | https://x.com/sunxliao/status/2128505223476117882
+- 2026-12-03 10:02 ET | @joinautopilot | $CRWD $FTNT $NET $OKTA $PANW $QLYS $ZS | Cybersecurity stocks ripping today after NSA and Big Tech push companies to upgrade encryption: • Palo Alto Networks $PANW: +14.9% • Zscaler $ZS: +13.6% • CrowdStrike $CRWD: +13.0% • Cloudflare $NET: +12.4% • Okta $OKTA: +12.2% • Fortinet $FTNT: +11.3% • Qualys $QLYS: | https://x.com/joinautopilot/status/2128505086372397242
+- 2026-12-03 09:58 ET | @sunxliao | $ANT $ARQQ $BB $BTQ $LAES $NTSK $QBTS $QNC $SILC | Craziest rally I've seen all year. 🫡 Added more tickers to my cybersecurity and quantum watchlist... here you go! $ANT $ARQQ $BB $BTQ $LAES $NTSK $QBTS $QNC $SILC Let me know if I'm missing anything! https://t.co/trP9TVh0KU https://t.co/3Mf8xyG0wt | https://x.com/sunxliao/status/2128504137260446055
+- 2026-12-03 09:57 ET | @unusual_whales | - | The ECB says the AI borrowing binge has "historic parallels" with the subprime bubble. Big Tech has over $4 trillion in off-balance-sheet AI commitments, and the debt often outlasts the chips it funds, which may be worth little after two years. | https://x.com/unusual_whales/status/2128503774956171512
+- 2026-12-03 09:53 ET | @joinautopilot | - | Breaking: Elon Musk says Bitcoin is "safe (for now)" https://t.co/CeBgXMTAfa | https://x.com/joinautopilot/status/2128502885507842223
+- 2026-12-03 09:52 ET | @MorningBrew | - | How many more Jensen affairs get revealed today? | https://x.com/MorningBrew/status/2128502764284104790
+- 2026-12-03 09:48 ET | @NoLimitGains | $ANT | Who is buying Anthropic $ANT at $120… Don't they realize they'll be able to buy it much lower soon?? | https://x.com/NoLimitGains/status/2128501514587230574
 - 2026-12-03 09:37 ET | @unusual_whales | - | House Democrats are putting top Trump officials on notice ahead of the new Congress, per CNN Representatives Robert Garcia and Jamie Raskin have told JD Vance, Stephen Miller, the Trump family and others to preserve records. The White House calls it "sham investigations." | https://x.com/unusual_whales/status/2128498741631926321
 - 2026-12-03 09:34 ET | @unusual_whales | $NVDA | BREAKING: $NVDA CEO Jensen Huang testifies before the Senate Banking Committee in half an hour! We'll be watching the whole hearing, and checking the markets throughout on @WhaleWatch_UW! Come join us: https://t.co/AIZ5Tv2JqQ | https://x.com/unusual_whales/status/2128497999416336511
 - 2026-12-03 09:27 ET | @NoLimitGains | $ASML | Elon Musk's Terafab reportedly told $ASML it could need up to 100 EUV machines by 2030. For context, ASML shipped 92 EUV machines in 2024 and 2025 COMBINED. Musk wants more than two years of the world's supply for one chip project. | https://x.com/NoLimitGains/status/2128496326933348388
