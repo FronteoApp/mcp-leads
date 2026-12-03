@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
+Last run: 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
@@ -15,6 +16,16 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-03 14:39 ET | @unusual_whales | - | Polymarket traders now give a 17% chance that quantum computing breaks Bitcoin by the end of 2027. Odds briefly spiked to 18% today as Bitcoin fell to a two-year low on encryption fears. https://t.co/LdrdNOrsYj | https://x.com/unusual_whales/status/2128574803963785449
+- 2026-12-03 14:23 ET | @unusual_whales | - | JUST IN: In the last 24 hours, 309,494 traders liquidated in crypto were liquidated, with otal liquidations at $2.64 billion, per Coinglass. | https://x.com/unusual_whales/status/2128570715586617571
+- 2026-12-03 14:14 ET | @joinautopilot | - | Breaking: The Fear &amp; Greed Index returns to “Neutral” https://t.co/cqx4QuRHjt | https://x.com/joinautopilot/status/2128568461458551054
+- 2026-12-03 14:12 ET | @joinautopilot | - | @telegram nuh uh | https://x.com/joinautopilot/status/2128567973292208284
+- 2026-12-03 14:09 ET | @unusual_whales | - | Bitcoin plunged as much as 14% today to about $52,859, its lowest level since August 2024. | https://x.com/unusual_whales/status/2128567192405020731
+- 2026-12-03 14:00 ET | @sunxliao | $ARQQ $SILC | For those who missed $ARQQ yesterday, think $SILC might be next to run. 🫡 https://t.co/2QVgjIwCRV https://t.co/4Jei7Bctgd | https://x.com/sunxliao/status/2128564929632620732
+- 2026-12-03 13:54 ET | @unusual_whales | - | The Oscars are leaving TV for YouTube, per WSJ Starting in 2029, the Academy Awards will stream free worldwide on YouTube, ending more than 50 years on ABC. | https://x.com/unusual_whales/status/2128563620942696911
+- 2026-12-03 13:47 ET | @MorningBrew | - | A lot can happen in 24 hours https://t.co/NynQMWrRNm | https://x.com/MorningBrew/status/2128561835787898923
+- 2026-12-03 13:44 ET | @sunxliao | $LAES | $LAES weekly chart looks insane... Probably remains turbulent but that is what's needed to take this much higher. https://t.co/07918DmK4c https://t.co/ActAXLbLDz | https://x.com/sunxliao/status/2128560937389199673
+- 2026-12-03 13:41 ET | @NoLimitGains | - | One day I'm going to close the doors to The Assembly for good. When that happens, I won't be counting members or money. I'll be counting how many people it helped build a real financial future. | https://x.com/NoLimitGains/status/2128560228157338099
 - 2026-12-03 13:39 ET | @unusual_whales | - | Trump says he continues to support Nvidia CEO Jensen Huang. Trump has bought up to $80.5 million in Nvidia stock and debt since January 2025, per his financial disclosures. | https://x.com/unusual_whales/status/2128559642922098866
 - 2026-12-03 13:33 ET | @MorningBrew | - | Jensen Huang's 3+ hours in the hot seat are over, some major takeaways: &gt;Huang acknowledged that Nvidia chips were being smuggled &gt;He said he wasn't aware of being questioned by the FBI, NSA, or DHS about chip smuggling &gt;Huang revealed he resigned following the NYT report of https://t.co/T2pXbEu5z5 | https://x.com/MorningBrew/status/2128558325273104647
 - 2026-12-03 13:31 ET | @burrytracker | $NVDA | Update: It’s been 394 days since Michael Burry publicly went bearish on Nvidia $NVDA It’s down ~28% since https://t.co/ZdwAGCPMWj | https://x.com/burrytracker/status/2128557827203416555
