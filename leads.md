@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
+Last run: 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
@@ -14,6 +15,23 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-03 13:39 ET | @unusual_whales | - | Trump says he continues to support Nvidia CEO Jensen Huang. Trump has bought up to $80.5 million in Nvidia stock and debt since January 2025, per his financial disclosures. | https://x.com/unusual_whales/status/2128559642922098866
+- 2026-12-03 13:33 ET | @MorningBrew | - | Jensen Huang's 3+ hours in the hot seat are over, some major takeaways: &gt;Huang acknowledged that Nvidia chips were being smuggled &gt;He said he wasn't aware of being questioned by the FBI, NSA, or DHS about chip smuggling &gt;Huang revealed he resigned following the NYT report of https://t.co/T2pXbEu5z5 | https://x.com/MorningBrew/status/2128558325273104647
+- 2026-12-03 13:31 ET | @burrytracker | $NVDA | Update: It’s been 394 days since Michael Burry publicly went bearish on Nvidia $NVDA It’s down ~28% since https://t.co/ZdwAGCPMWj | https://x.com/burrytracker/status/2128557827203416555
+- 2026-12-03 13:22 ET | @unusual_whales | - | BREAKING: The Senate Banking Committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he doesn't show up for its Dec. 17 hearing on Nvidia. | https://x.com/unusual_whales/status/2128555543250047275
+- 2026-12-03 13:10 ET | @KawzInvests | - | @Frenchie_ 🤦 | https://x.com/KawzInvests/status/2128552579718168798
+- 2026-12-03 13:04 ET | @MorningBrew | - | Alice and Jensen ❤️ https://t.co/XdzzE3E9qV | https://x.com/MorningBrew/status/2128551039888400605
+- 2026-12-03 13:02 ET | @unusual_whales | - | Senator: Why did you spend $5 million to lobby against my bill to do exactly what you're saying right now? It said Nvidia cannot sell your high-end chips to China when there are American customers first. Huang: I don't know the details of your bill. Senator: You said my bill | https://x.com/unusual_whales/status/2128550519534948740
+- 2026-12-03 12:57 ET | @KawzInvests | - | @CKCapitalxx Aura | https://x.com/KawzInvests/status/2128549144155566426
+- 2026-12-03 12:55 ET | @KawzInvests | - | @BonkersStocks https://t.co/sSrruSvZIK | https://x.com/KawzInvests/status/2128548698527535551
+- 2026-12-03 12:54 ET | @KawzInvests | - | @yyovil 😅😅😅 | https://x.com/KawzInvests/status/2128548562049069358
+- 2026-12-03 12:53 ET | @KawzInvests | - | @DallinKelly Jensen has more patience than I would. | https://x.com/KawzInvests/status/2128548296000225432
+- 2026-12-03 12:52 ET | @MorningBrew | - | He's just a boy https://t.co/nF0pWBulSc https://t.co/VmyAxnSFG2 | https://x.com/MorningBrew/status/2128548033545572727
+- 2026-12-03 12:52 ET | @MorningBrew | - | "I did not see clearly enough, until recently, Nvidia’s place in geopolitics." - Jensen Huang | https://x.com/MorningBrew/status/2128548000737685941
+- 2026-12-03 12:49 ET | @KawzInvests | - | @JonahLupton Yeah it's the worst, but they're trained to do this. | https://x.com/KawzInvests/status/2128547291560644796
+- 2026-12-03 12:47 ET | @unusual_whales | - | BREAKING: Jensen Huang says he and Alice Huang were "not in love" | https://x.com/unusual_whales/status/2128546783987200494
+- 2026-12-03 12:46 ET | @MorningBrew | - | “We were not in love.” - Jensen Huang, on Alice Huang Brutal. https://t.co/Gddp9Oy3f9 | https://x.com/MorningBrew/status/2128546368323002374
+- 2026-12-03 12:46 ET | @MorningBrew | - | when two queens get together and maximize their joint slay https://t.co/xRyaGbuAxh | https://x.com/MorningBrew/status/2128546366171328866
 - 2026-12-03 12:32 ET | @unusual_whales | $NVDA | JUST IN: Senator Tim Scott and Warren said they agree that Banking Subcommittee should subpoena the Nvidia, $NVDA, board | https://x.com/unusual_whales/status/2128542784609296458
 - 2026-12-03 12:30 ET | @KawzInvests | - | @CKCapitalxx 😂😂 | https://x.com/KawzInvests/status/2128542487203426800
 - 2026-12-03 12:23 ET | @MorningBrew | - | Bro is going through it https://t.co/3BvdukptYW | https://x.com/MorningBrew/status/2128540617953214557
