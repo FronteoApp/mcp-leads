@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
+Last run: 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 09:40:17 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 56 | pages: 1 | lookback: 1100 min
@@ -13,6 +14,19 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-03 12:32 ET | @unusual_whales | $NVDA | JUST IN: Senator Tim Scott and Warren said they agree that Banking Subcommittee should subpoena the Nvidia, $NVDA, board | https://x.com/unusual_whales/status/2128542784609296458
+- 2026-12-03 12:30 ET | @KawzInvests | - | @CKCapitalxx 😂😂 | https://x.com/KawzInvests/status/2128542487203426800
+- 2026-12-03 12:23 ET | @MorningBrew | - | Bro is going through it https://t.co/3BvdukptYW | https://x.com/MorningBrew/status/2128540617953214557
+- 2026-12-03 12:21 ET | @unusual_whales | - | Gallego: You're having an intimate affair with her. At no point did you roll over and say like, hey, we just banned your company from buying chips? When did you talk to her about why her company got banned by your company? Huang: I don't recall when I was told that the company | https://x.com/unusual_whales/status/2128540030901825972
+- 2026-12-03 12:16 ET | @unusual_whales | - | Warren: Jensen Huang lied to the public and he lied to his investors. | https://x.com/unusual_whales/status/2128538869125771613
+- 2026-12-03 12:11 ET | @unusual_whales | $NVDA | BREAKING: Jensen Huang says he did not know that Trump or other senior officials were invested in Nvidia, $NVDA, and says he does not think they expect anything in return. | https://x.com/unusual_whales/status/2128537496804045217
+- 2026-12-03 12:09 ET | @KawzInvests | - | We are living in a simulation https://t.co/ome7ZFdThp https://t.co/jDn83Dp8we | https://x.com/KawzInvests/status/2128537061422502235
+- 2026-12-03 12:03 ET | @NoLimitGains | - | Please do yourself a favor and remember this tweet, because we're almost there. https://t.co/eEuuVFLMFi | https://x.com/NoLimitGains/status/2128535668490109019
+- 2026-12-03 11:57 ET | @unusual_whales | - | Senator Warnock to Huang: Here is my problem, and we see it with this administration time and time again. There is one set of rules for billionaires. There’s another set of rules for everybody else... Do you think you're irreplaceable? Huang: I do not. Warnock: Do you | https://x.com/unusual_whales/status/2128534098490900611
+- 2026-12-03 11:54 ET | @WhaleReceipts | - | Jensen Huang's word for Nvidia chips getting smuggled into China: "leakages." He admitted it publicly for the first time today, under oath in the Senate. For years Nvidia downplayed the whole smuggling issue. His defense: it happens further down the supply chain, and Nvidia | https://x.com/WhaleReceipts/status/2128533234023637112
+- 2026-12-03 11:48 ET | @unusual_whales | - | BREAKING: Jensen Huang says Nvidia's $25 million didn't go to "President Trump's ballroom" but to "the United States ballroom." The White House asked for it. Nvidia pledged it in October 2025, asking to stay anonymous. Two months later, Trump cleared Nvidia's H200 chips for | https://x.com/unusual_whales/status/2128531733972922542
+- 2026-12-03 11:42 ET | @MorningBrew | - | "Nvidia was built differently. The reason why Nvidia's able to achieve different and achieve extraordinary is because we were built different." - Jensen Huang https://t.co/USv9rlidEL | https://x.com/MorningBrew/status/2128530398573396374
+- 2026-12-03 11:41 ET | @joinautopilot | $ANT | Breaking: Anthropic just hit a new all-time high Investing $10,000 in $ANT when it IPO 2 weeks ago, you’d over $12,500 The 25% return beats the S&amp;P 500’s entire 2026 gain https://t.co/7h3DgiwIMp | https://x.com/joinautopilot/status/2128530103156224409
 - 2026-12-03 11:32 ET | @joinautopilot | $MU | Breaking: Micron spiking after Goldman Sachs upgraded the stock to "Buy" from Neutral with $1,100 price target Jim Simons fund first disclosed a Micron stake in 2011 $MU added ~$55,670,000,000 in market cap today https://t.co/2aRXA4RkQR | https://x.com/joinautopilot/status/2128527775904469409
 - 2026-12-03 11:31 ET | @unusual_whales | - | BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data | https://x.com/unusual_whales/status/2128527517107761326
 - 2026-12-03 11:29 ET | @MorningBrew | - | JUST IN: President Trump, on Huang's hearing— "Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA..." https://t.co/kdfHqD39a5 | https://x.com/MorningBrew/status/2128527135560413211
