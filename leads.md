@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
+Last run: 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
