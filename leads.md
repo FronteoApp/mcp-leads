@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
+Last run: 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
@@ -17,6 +18,12 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-03 15:32 ET | @KawzInvests | - | @michaelsikand Great timing! | https://x.com/KawzInvests/status/2128588149488271483
+- 2026-12-03 15:29 ET | @unusual_whales | - | BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law. | https://x.com/unusual_whales/status/2128587325118746827
+- 2026-12-03 15:14 ET | @sunxliao | - | @wliang The most important theme of the year | https://x.com/sunxliao/status/2128583679488495706
+- 2026-12-03 15:11 ET | @unusual_whales | - | BREAKING: Trump has signed the Bipartisan American Affordability and Jobs Act, the biggest rewrite of US environmental permitting in a generation. It cuts reviews for big projects from 4+ years to about two, limits lawsuits and makes data centers pay their own grid costs. | https://x.com/unusual_whales/status/2128582872818930034
+- 2026-12-03 15:01 ET | @unusual_whales | $SPCX $TSLA | BREAKING: Tesla, $TSLA, and SpaceX, $SPCX, are aiming to announce a merger by Christmas, sources tell CNBC. The two Musk companies are negotiating an all-stock deal. No agreement has been signed. | https://x.com/unusual_whales/status/2128580279107522657
+- 2026-12-03 14:59 ET | @MorningBrew | - | which way western man? https://t.co/lFb9ADsJ0j https://t.co/GKEFIdSA6k | https://x.com/MorningBrew/status/2128579806744940725
 - 2026-12-03 14:39 ET | @unusual_whales | - | Polymarket traders now give a 17% chance that quantum computing breaks Bitcoin by the end of 2027. Odds briefly spiked to 18% today as Bitcoin fell to a two-year low on encryption fears. https://t.co/LdrdNOrsYj | https://x.com/unusual_whales/status/2128574803963785449
 - 2026-12-03 14:23 ET | @unusual_whales | - | JUST IN: In the last 24 hours, 309,494 traders liquidated in crypto were liquidated, with otal liquidations at $2.64 billion, per Coinglass. | https://x.com/unusual_whales/status/2128570715586617571
 - 2026-12-03 14:14 ET | @joinautopilot | - | Breaking: The Fear &amp; Greed Index returns to “Neutral” https://t.co/cqx4QuRHjt | https://x.com/joinautopilot/status/2128568461458551054
