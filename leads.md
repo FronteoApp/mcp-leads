@@ -2,16 +2,37 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
+Last run: 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 09:40:17 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 56 | pages: 1 | lookback: 1100 min
 RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 1 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-03 11:32 ET | @joinautopilot | $MU | Breaking: Micron spiking after Goldman Sachs upgraded the stock to "Buy" from Neutral with $1,100 price target Jim Simons fund first disclosed a Micron stake in 2011 $MU added ~$55,670,000,000 in market cap today https://t.co/2aRXA4RkQR | https://x.com/joinautopilot/status/2128527775904469409
+- 2026-12-03 11:31 ET | @unusual_whales | - | BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data | https://x.com/unusual_whales/status/2128527517107761326
+- 2026-12-03 11:29 ET | @MorningBrew | - | JUST IN: President Trump, on Huang's hearing— "Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA..." https://t.co/kdfHqD39a5 | https://x.com/MorningBrew/status/2128527135560413211
+- 2026-12-03 11:27 ET | @MorningBrew | - | Every time Alice comes up you can tell Jensen still does really love her | https://x.com/MorningBrew/status/2128526663591870535
+- 2026-12-03 11:26 ET | @unusual_whales | - | Senator Kennedy to Jensen Huang: You want us to believe you’re this naive. I don't mean any disrespect, but do you think Elvis is still alive? Do you think you can land on the sun if you go at night? | https://x.com/unusual_whales/status/2128526410268684300
+- 2026-12-03 11:24 ET | @joinautopilot | - | @mcuban wholesome | https://x.com/joinautopilot/status/2128525850383626298
+- 2026-12-03 11:21 ET | @MorningBrew | - | Kennedy definitely saw an AI-generated video of Huang right | https://x.com/MorningBrew/status/2128524994426601769
+- 2026-12-03 11:17 ET | @unusual_whales | - | Trump says the US could end the Iran war "very quickly, without even using major force." "We are kicking the hell out of Iran," he posted, pointing to the naval blockade. | https://x.com/unusual_whales/status/2128523907460419827
+- 2026-12-03 11:16 ET | @unusual_whales | - | JUST IN: Jensen Huang testifies that his sexual relationship with Alice Huang ended in late 2025/early 2026. Earlier, he testified that he first read reports of Megaspeed smuggling chips in 2025. | https://x.com/unusual_whales/status/2128523827999346691
+- 2026-12-03 11:14 ET | @MorningBrew | - | The Senate Banking Committee: https://t.co/0pNLHsJQPy https://t.co/LVFH0O0Y8a | https://x.com/MorningBrew/status/2128523379858939984
+- 2026-12-03 11:11 ET | @joinautopilot | $GOOGL | President Trump’s administration just signed $12,500,000,000 in new Azerbaijan trade deals Money goes to US companies building out oil, AI and data center projects there 5 stocks worth watching: • Alphabet $GOOGL *Named by the Interior Secretary as one of the US firms https://t.co/e24gN5JHgG | https://x.com/joinautopilot/status/2128522637148115287
+- 2026-12-03 11:10 ET | @insiderwave | - | 🚨BREAKING Nancy Pelosi’s stock portfolio is up $5.7m this week. That’s 33x her annual salary https://t.co/dQDiefEdi7 | https://x.com/insiderwave/status/2128522312903471527
+- 2026-12-03 11:04 ET | @MorningBrew | - | Senator Mark Warner: https://t.co/xu1kf9aXHj | https://x.com/MorningBrew/status/2128520653519356038
+- 2026-12-03 11:03 ET | @unusual_whales | $NVDA | BREAKING: Jensen Huang has acknowledged for the first time that Nvidia’s, $NVDA, chips have indeed been smuggled into China, per WaPo The statement is a major shift for Huang. For years, Nvidia downplayed concerns about chip smuggling. | https://x.com/unusual_whales/status/2128520561911615821
+- 2026-12-03 10:54 ET | @unusual_whales | $NVDA | BREAKING: Commerce Secretary Lutnick and deputies impeded dozens of probes into Nvidia, $NVDA, chip smuggling to China, per CBS: "Cases died inside Commerce." Frustrated investigators began sending cases to the FBI. | https://x.com/unusual_whales/status/2128518340624933110
+- 2026-12-03 10:52 ET | @unusual_whales | - | Senator: Do you believe that Trump failed you and the American people by withholding very highly sensitive information? Huang: I don’t know sir. | https://x.com/unusual_whales/status/2128517797940760998
+- 2026-12-03 10:47 ET | @MorningBrew | - | We talking sex on Capitol Hill? | https://x.com/MorningBrew/status/2128516382145093636
+- 2026-12-03 10:46 ET | @MorningBrew | - | "Chips" is so boring Imagine how much more fun this would be if we went back to "Microprocessors" https://t.co/OlAYoQ59fj | https://x.com/MorningBrew/status/2128516194378367368
+- 2026-12-03 10:46 ET | @unusual_whales | - | "You are under oath ... if it turns out that you have committed one or more crimes, including based on testimony today, you should be prosecuted to the full extent of the law," Elizabeth Warren has said to Jensen Huang. | https://x.com/unusual_whales/status/2128516157296779621
+- 2026-12-03 10:44 ET | @NoLimitGains | - | Costco's $1.50 hot dog combo out-earned France's biggest AI company almost 2 to 1 last year. And it's not even Costco's best seller. Its $4.99 rotisserie chicken brought in roughly $785 million, close to FOUR times what Mistral made in 2025. | https://x.com/NoLimitGains/status/2128515723962008048
 - 2026-12-03 10:39 ET | @burrytracker | - | @amitisinvesting hang it in the louvre | https://x.com/burrytracker/status/2128514471576625526
 - 2026-12-03 10:38 ET | @unusual_whales | - | Warren: You stood in front of the American public and you said, “I counted every one of those chips and I know where they went.” You are under oath. I remind you. Was that a true statement? Huang: I made statements that were truthful. | https://x.com/unusual_whales/status/2128514235781275948
 - 2026-12-03 10:38 ET | @MorningBrew | - | Liz Warren Jensen Huang https://t.co/AEDmMOZztn | https://x.com/MorningBrew/status/2128514121478074433
