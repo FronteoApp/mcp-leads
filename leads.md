@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
+Last run: 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
@@ -24,6 +25,14 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 14:38 ET | @unusual_whales | - | JUST IN: Supreme Court allows for the Fort Hood shooter Nidal Hasan's firing squad execution Saturday. | https://x.com/unusual_whales/status/2128936920613040384
+- 2026-12-04 14:23 ET | @unusual_whales | $NVDA | JUST IN: Jensen Huang's odds of leaving Nvidia, $NVDA, are rapidly increasing. He is up to 42% chance to be removed again by December 31, 2027, per Polymarket. https://t.co/AIFCAYgxim | https://x.com/unusual_whales/status/2128933261942628853
+- 2026-12-04 14:19 ET | @burrytracker | - | And just like that, Fear &amp; Greed index returns to "Fear" https://t.co/uaC7MDVLdS https://t.co/MH97OZ7oL3 | https://x.com/burrytracker/status/2128932298393362863
+- 2026-12-04 14:14 ET | @MorningBrew | - | https://t.co/a39xAGQ5t3 https://t.co/TtZZeUbaZO | https://x.com/MorningBrew/status/2128930863106707780
+- 2026-12-04 14:12 ET | @MorningBrew | - | Warren Buffett getting reincarnated as the Swift-Kelce baby: https://t.co/TxlzySqsfu | https://x.com/MorningBrew/status/2128930435002470780
+- 2026-12-04 14:07 ET | @NoLimitGains | - | It’s here. Finally. Now let’s win. | https://x.com/NoLimitGains/status/2128929322186498090
+- 2026-12-04 14:02 ET | @unusual_whales | - | JUST IN: Starting Sunday, US stocks will trade nearly around the clock. Nasdaq and NYSE Arca launch 23-hour trading at 9 p.m. ET on Dec. 6, running Sunday night through Friday at 8 p.m. ET, with a one-hour break each evening. No weekend trading. | https://x.com/unusual_whales/status/2128927819052777837
+- 2026-12-04 13:56 ET | @MorningBrew | - | stubbed my toe https://t.co/mRpzeCGKiB | https://x.com/MorningBrew/status/2128926436765626795
 - 2026-12-04 13:37 ET | @unusual_whales | - | BREAKING: John Bolton has been sentenced to 6 months in prison, and fined $2.25 million in classified documents case | https://x.com/unusual_whales/status/2128921722497941951
 - 2026-12-04 13:28 ET | @unusual_whales | - | Will trade ever get back to normal? Listen to the newest Unusual Bets by @NatashaTurak as she discusses what the outlook appears to be. And it isn't just Hormuz you have to worry about. https://t.co/W7m3ZSGq1c | https://x.com/unusual_whales/status/2128919262547018143
 - 2026-12-04 13:26 ET | @burrytracker | - | @a16z @elonmusk 2027 will be the year of X | https://x.com/burrytracker/status/2128918939732185477
