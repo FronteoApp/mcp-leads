@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
+Last run: 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
@@ -23,6 +24,16 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 13:37 ET | @unusual_whales | - | BREAKING: John Bolton has been sentenced to 6 months in prison, and fined $2.25 million in classified documents case | https://x.com/unusual_whales/status/2128921722497941951
+- 2026-12-04 13:28 ET | @unusual_whales | - | Will trade ever get back to normal? Listen to the newest Unusual Bets by @NatashaTurak as she discusses what the outlook appears to be. And it isn't just Hormuz you have to worry about. https://t.co/W7m3ZSGq1c | https://x.com/unusual_whales/status/2128919262547018143
+- 2026-12-04 13:26 ET | @burrytracker | - | @a16z @elonmusk 2027 will be the year of X | https://x.com/burrytracker/status/2128918939732185477
+- 2026-12-04 13:11 ET | @burrytracker | - | @saylor https://t.co/oP01RjtzAS https://t.co/IwkpPdsbID | https://x.com/burrytracker/status/2128915207200166040
+- 2026-12-04 13:11 ET | @sunxliao | $SILC | I personally think $SILC is a smart way to play this PQC trade, because their hardware can change if the standards change. A fixed-function chip on a multi-year design cycle could end up locked into an algorithm that later gets revised... But it looks like they're letting https://t.co/RZbq7c5OcP | https://x.com/sunxliao/status/2128915163315360178
+- 2026-12-04 13:09 ET | @WhaleReceipts | $ORCL | In September 2025, Larry Ellison passed Elon Musk to become the richest person on earth. Today he's #14. Oracle stock went from $345 to around $107 and took $245 BILLION of his fortune with it. $ORCL | https://x.com/WhaleReceipts/status/2128914688763371732
+- 2026-12-04 13:07 ET | @unusual_whales | - | BREAKING: Bitcoin is below $50,000. | https://x.com/unusual_whales/status/2128914035798344085
+- 2026-12-04 13:02 ET | @NoLimitGains | - | 🚨 BITCOIN JUST BROKE BELOW $50,000 All going according to plan. Yesterday I shared my full Bitcoin plan inside The Assembly. If you own ANY crypto, join from my bio and see exactly what I'm doing before it's too late... https://t.co/CD33pmYKVG | https://x.com/NoLimitGains/status/2128912893332643910
+- 2026-12-04 12:59 ET | @unusual_whales | $ORCL | Oracle, $ORCL, has dropped 8.5% this week. It is now down 9.3% today, wiping out the week's gains. Volume is surging. 26.8M shares have traded three hours into the session, already 88% of ORCL's 30.5M daily average. Volatility on ORCL jumped today. Implied volatility is now https://t.co/P80MeWuuBc | https://x.com/unusual_whales/status/2128911964390801721
+- 2026-12-04 12:41 ET | @unusual_whales | - | BREAKING: Pelosi will deliver her farewell speech on the Floor of the House on Tuesday, December 8 | https://x.com/unusual_whales/status/2128907464506827182
 - 2026-12-04 12:27 ET | @unusual_whales | - | China has removed nearly 500,000 microdramas in a crackdown on addictive "brain rot" content, per BBC. Over 90% of microdramas are now made with AI, per regulators. Platforms must also stop paying people to watch them by the end of December. | https://x.com/unusual_whales/status/2128903911255736610
 - 2026-12-04 12:08 ET | @unusual_whales | - | Anthropic has gained 30.7% this week. It is now down 0.8% today. Volatility on ANT has eased this week. Implied volatility is now 81%, down from 87% last Friday. https://t.co/hGc8JWlcSE | https://x.com/unusual_whales/status/2128899129816281460
 - 2026-12-04 11:53 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, has dropped 7.7% this week. It is now down 7.8% today. Volatility on NVDA jumped today. Implied volatility is now 59%, down from 66% last Friday after sliding most of the week. | https://x.com/unusual_whales/status/2128895354833867117
