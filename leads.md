@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
+Last run: 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
@@ -25,6 +26,12 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 15:30 ET | @unusual_whales | - | BREAKING: China likely responsible for recent US government hacks, per NYT | https://x.com/unusual_whales/status/2128950034263937269
+- 2026-12-04 15:11 ET | @unusual_whales | - | BREAKING: OpenAI has told staff to prepare to operate as a public company and focus on revenue, per CNBC. | https://x.com/unusual_whales/status/2128945355668726177
+- 2026-12-04 14:55 ET | @MorningBrew | - | "Buffett gave away more wealth in his lifetime than 345 members of the Forbes 400 list of richest Americans combined." More here, via Forbes: https://t.co/E7ZnSMsZup | https://x.com/MorningBrew/status/2128941397550178704
+- 2026-12-04 14:55 ET | @MorningBrew | - | Warren Buffett died having donated more money than any human in history • Lifetime giving: $75 billion • % of net worth: 32.3% By comparison (inflation-adj.) • Andrew Carnegie - $7 billion • John D. Rockefeller - $13 billion RIP to the world's greatest philanthropist https://t.co/ves01WOJfT | https://x.com/MorningBrew/status/2128941272777760933
+- 2026-12-04 14:46 ET | @joinautopilot | - | @brentszklaruk &lt;3 | https://x.com/joinautopilot/status/2128938915411173549
+- 2026-12-04 14:45 ET | @burrytracker | - | Inverse Cramer outperforming every fund https://t.co/n2bFbJIE1l https://t.co/sphJJFnKqo | https://x.com/burrytracker/status/2128938792388370436
 - 2026-12-04 14:38 ET | @unusual_whales | - | JUST IN: Supreme Court allows for the Fort Hood shooter Nidal Hasan's firing squad execution Saturday. | https://x.com/unusual_whales/status/2128936920613040384
 - 2026-12-04 14:23 ET | @unusual_whales | $NVDA | JUST IN: Jensen Huang's odds of leaving Nvidia, $NVDA, are rapidly increasing. He is up to 42% chance to be removed again by December 31, 2027, per Polymarket. https://t.co/AIFCAYgxim | https://x.com/unusual_whales/status/2128933261942628853
 - 2026-12-04 14:19 ET | @burrytracker | - | And just like that, Fear &amp; Greed index returns to "Fear" https://t.co/uaC7MDVLdS https://t.co/MH97OZ7oL3 | https://x.com/burrytracker/status/2128932298393362863
