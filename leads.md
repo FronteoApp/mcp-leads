@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
+Last run: 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29 | pages: 1 | lookback: 1100 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29 | pages: 1 | lookback: 1100 min
 RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
@@ -18,6 +19,35 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 05:24 ET | @WhaleReceipts | - | Absolutely insane. He predicted EVERYTHING. This guy is the biggest insider in crypto. You better follow him now before he drops a new prediction… https://t.co/gpq6HYzlcj | https://x.com/WhaleReceipts/status/2128797652141609450
+- 2026-12-04 04:34 ET | @WhaleReceipts | $NVDA | Big deadline for $NVDA today. Nvidia has to file its quarterly report (10-Q) with the SEC by 5:30 PM ET. If it misses, it can ask for 5 more days, but that would be a HUGE red flag with an SEC probe into its accounting reportedly going on. Nvidia filed its last nine reports on | https://x.com/WhaleReceipts/status/2128785032919630192
+- 2026-12-04 04:14 ET | @NoLimitGains | - | Last bear market, Bitcoin bottomed about 21.5% below its previous cycle high from 2017. This time it's already 27% below its 2021 high. We're DEEPER than 2022 already. | https://x.com/NoLimitGains/status/2128779864039674168
+- 2026-12-04 02:57 ET | @NoLimitGains | - | 🚨 BITCOIN IS ABOUT TO BREAK BELOW $50,000 And I told you this would happen… over a year ago. When I think we've officially reached the bottom, I'll share it in The Assembly. Join from my bio before it's too late. https://t.co/SVE3SXaPvd https://t.co/D1xRFodDbh | https://x.com/NoLimitGains/status/2128760549441950088
+- 2026-12-04 01:47 ET | @NoLimitGains | - | XRP is going quantum-resistant, and faster than planned. Here's what it actually means for your XRP: Ripple CEO Brad Garlinghouse just moved the target for a quantum-resistant XRP Ledger from 2028 to 2027 and made it Ripple's #1 priority next year. The problem: XRPL signs | https://x.com/NoLimitGains/status/2128743036439933341
+- 2026-12-04 01:37 ET | @unusual_whales | - | Good night to everyone: https://t.co/q2WV0Pp9HM | https://x.com/unusual_whales/status/2128740333361996045
+- 2026-12-04 00:50 ET | @WhaleReceipts | - | Your electric bill shouldn't be paying for Big Tech's AI data centers. Now it's the law. Trump signed a bill yesterday that makes data centers and crypto miners cover their own cost of getting power delivered to their sites. Utilities also have to get financial guarantees from | https://x.com/WhaleReceipts/status/2128728532855517412
+- 2026-12-04 00:49 ET | @NoLimitGains | - | BREAKING: Trump just signed a law making AI data centers and crypto mining sites pay their own share of grid costs. It's called the Bipartisan American Affordability and Jobs Act. Regulators now have 90 days to write the rules. | https://x.com/NoLimitGains/status/2128728473577337082
+- 2026-12-04 00:26 ET | @unusual_whales | - | You find an AI stock that’s lowkey on the rise. Blowout earnings. A fraction of US AI valuations. You want in. But it’s listed in Asia and you need to register on a new brokerage app. | https://x.com/unusual_whales/status/2128722546929647863
+- 2026-12-03 23:54 ET | @WhaleReceipts | $NVDA | BREAKING: Trump says Republicans should feel "free" to investigate Jensen Huang and Nvidia, per NYT. "I want the total truth to come out." He still backs Huang as CEO, but says he could "very easily change my mind." $NVDA | https://x.com/WhaleReceipts/status/2128714437595148442
+- 2026-12-03 23:43 ET | @NoLimitGains | - | Please take 30 seconds out of your day to read this review from one of our members. We are literally changing the way people invest and helping them finally become successful. I added 2 stocks to my portfolio yesterday. Join The Assembly from my bio to see them. https://t.co/cqNPjxu2pm | https://x.com/NoLimitGains/status/2128711691768660326
+- 2026-12-03 21:06 ET | @joinautopilot | $ANT | Breaking: Anthropic joining the Nasdaq 100 on December 21st $ANT https://t.co/xPZlDb8L0O | https://x.com/joinautopilot/status/2128672139461173297
+- 2026-12-03 20:39 ET | @burrytracker | - | @kevinxu Buddy forgot some accounts huh | https://x.com/burrytracker/status/2128665443418120498
+- 2026-12-03 20:25 ET | @KawzInvests | - | @michaelsikand BOOTS ON GROUND BABY | https://x.com/KawzInvests/status/2128662013173743645
+- 2026-12-03 19:58 ET | @unusual_whales | - | Apple says in a new court filing that OpenAI took at least 481 of its trade secrets, up from 104 in August, and OpenAI denies the claims. Read more: https://t.co/oa03L20HDH | https://x.com/unusual_whales/status/2128655021214671218
+- 2026-12-03 19:48 ET | @unusual_whales | - | BREAKING: Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, giving him access to the nation's nuclear secrets, and maintained a top-level clearance as recently as March of this year when he was named to President Donald Trump's | https://x.com/unusual_whales/status/2128652654691979417
+- 2026-12-03 18:58 ET | @unusual_whales | - | Congress passed a permitting bill that shortens environmental reviews for pipelines, mines, power lines and data centers, and the bill now goes to President Trump. Read more: https://t.co/ydigZGe2PY | https://x.com/unusual_whales/status/2128639921627779293
+- 2026-12-03 18:31 ET | @unusual_whales | - | The House passed a second Epstein files bill 419 to 4 that would let survivors, lawmakers and state attorneys general sue the Justice Department over withheld records. Read more: https://t.co/TO7PhQm38B | https://x.com/unusual_whales/status/2128633127589618159
+- 2026-12-03 18:20 ET | @KawzInvests | $SVAQ | @aleabitoreddit $SVAQ https://t.co/JwcZX5wO5e | https://x.com/KawzInvests/status/2128630569206796771
+- 2026-12-03 17:58 ET | @unusual_whales | - | Nvidia healthcare executive Kimberly Powell is on leave and was removed from the speaker list at Nvidia's Washington conference this week, according to Bloomberg. Read more: https://t.co/AWpMMvrDTV | https://x.com/unusual_whales/status/2128624822204748255
+- 2026-12-03 17:11 ET | @unusual_whales | - | Trump just signed 63 pardons and commutations, including for drug charges and Clean Air Act violations. His second-term pardons now exceed his entire first-term total of 144. | https://x.com/unusual_whales/status/2128612994712227903
+- 2026-12-03 17:06 ET | @burrytracker | - | Michael Burry released his ranking for 60 companies The ranking weighs: • Price vs IV15 • Competitive position • Return on invested capital • Business quality • AI and competitive threat IV15 is the price where his model says a stock would return 15% a year for 15 years https://t.co/LEBzsxejBV | https://x.com/burrytracker/status/2128611952184205413
+- 2026-12-03 16:47 ET | @unusual_whales | - | BREAKING: Trump said in an interview with The New York Times that Republicans should feel free to investigate Nvidia and its CEO, Jensen Huang. | https://x.com/unusual_whales/status/2128606954549604432
+- 2026-12-03 16:18 ET | @unusual_whales | $TSLA | BREAKING: Tesla, $TSLA, shareholders voted in favor of Elon Musk's stock awards under the company's 2025 executive pay plan in an advisory vote. Tesla valued Musk's 2025 pay at $158.4 billion, mostly a share award that could be worth up to about $1 trillion if Tesla hits every | https://x.com/unusual_whales/status/2128599885092094153
+- 2026-12-03 16:09 ET | @KawzInvests | - | @bubbleboi Just got this text from my quantum friend 🤣 https://t.co/l0v28aFCWR | https://x.com/KawzInvests/status/2128597637175889929
+- 2026-12-03 16:07 ET | @unusual_whales | - | BREAKING: A bipartisan, bicameral deal has been reached to ban Chinese vehicles from the US. The ban would last until at least 2042, and Commerce could extend it. | https://x.com/unusual_whales/status/2128597054339604776
+- 2026-12-03 16:02 ET | @MorningBrew | - | Trying to act sincere after HR calls you in for making a bad joke on Slack https://t.co/07GWaY7XhW | https://x.com/MorningBrew/status/2128595694013521920
+- 2026-12-03 16:01 ET | @unusual_whales | - | At close: 🥗🥗🥗 https://t.co/lf2cyEiTtz https://t.co/AFg3eTtyak | https://x.com/unusual_whales/status/2128595627445817357
+- 2026-12-03 15:42 ET | @joinautopilot | $BYND | Fun Fact: Beyond Meat IPO’d in 2019 at $25 If you invested $10,000 in $BYND, you’d have $87 https://t.co/Am6XTruUdZ | https://x.com/joinautopilot/status/2128590847155347912
 - 2026-12-03 15:32 ET | @KawzInvests | - | @michaelsikand Great timing! | https://x.com/KawzInvests/status/2128588149488271483
 - 2026-12-03 15:29 ET | @unusual_whales | - | BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law. | https://x.com/unusual_whales/status/2128587325118746827
 - 2026-12-03 15:14 ET | @sunxliao | - | @wliang The most important theme of the year | https://x.com/sunxliao/status/2128583679488495706
