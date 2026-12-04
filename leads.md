@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
+Last run: 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
@@ -26,6 +27,9 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 16:30 ET | @unusual_whales | - | BREAKING: Bitcoin is no longer a $1 trillion asset, with its market capitalization falling to roughly $975 billion | https://x.com/unusual_whales/status/2128965258916286700
+- 2026-12-04 16:12 ET | @unusual_whales | - | Martin Shkreli reportedly claims OpenAI has disclosed a P=BQP breakthrough to US intelligence, citing unnamed sources. If true, ordinary computers could do what quantum computers can, including cracking much of today's encryption. The claim is unverified. | https://x.com/unusual_whales/status/2128960739260178890
+- 2026-12-04 15:56 ET | @joinautopilot | - | Inverse Cramer helping the people One wrong stock advice at a time https://t.co/lQjZfzVcxO | https://x.com/joinautopilot/status/2128956664292458496
 - 2026-12-04 15:30 ET | @unusual_whales | - | BREAKING: China likely responsible for recent US government hacks, per NYT | https://x.com/unusual_whales/status/2128950034263937269
 - 2026-12-04 15:11 ET | @unusual_whales | - | BREAKING: OpenAI has told staff to prepare to operate as a public company and focus on revenue, per CNBC. | https://x.com/unusual_whales/status/2128945355668726177
 - 2026-12-04 14:55 ET | @MorningBrew | - | "Buffett gave away more wealth in his lifetime than 345 members of the Forbes 400 list of richest Americans combined." More here, via Forbes: https://t.co/E7ZnSMsZup | https://x.com/MorningBrew/status/2128941397550178704
