@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
+Last run: 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 | new: 18 | pages: 1 | lookback: 1100 min
@@ -22,6 +23,10 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 12:27 ET | @unusual_whales | - | China has removed nearly 500,000 microdramas in a crackdown on addictive "brain rot" content, per BBC. Over 90% of microdramas are now made with AI, per regulators. Platforms must also stop paying people to watch them by the end of December. | https://x.com/unusual_whales/status/2128903911255736610
+- 2026-12-04 12:08 ET | @unusual_whales | - | Anthropic has gained 30.7% this week. It is now down 0.8% today. Volatility on ANT has eased this week. Implied volatility is now 81%, down from 87% last Friday. https://t.co/hGc8JWlcSE | https://x.com/unusual_whales/status/2128899129816281460
+- 2026-12-04 11:53 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, has dropped 7.7% this week. It is now down 7.8% today. Volatility on NVDA jumped today. Implied volatility is now 59%, down from 66% last Friday after sliding most of the week. | https://x.com/unusual_whales/status/2128895354833867117
+- 2026-12-04 11:48 ET | @sunxliao | - | @jeichner5 Exactly, they have so much cash too | https://x.com/sunxliao/status/2128894229078524156
 - 2026-12-04 11:39 ET | @MorningBrew | - | It's all a matter of perspective https://t.co/LOSS40N8Mc https://t.co/cdB1ydI0CZ | https://x.com/MorningBrew/status/2128891844843225185
 - 2026-12-04 11:37 ET | @unusual_whales | - | Canada's private sector has added 105,000 jobs since January, while the public sector has shed 126,000, per Build Canada. It comes as Canada added 23,900 jobs in November, beating expectations. | https://x.com/unusual_whales/status/2128891534523433153
 - 2026-12-04 11:36 ET | @sunxliao | $LAES $QBTS | Maybe $LAES plays out like $QBTS in December 2024... it's possible. And I'd say the reason for the rally now (urgent PQC migration) is much stronger than the reason in 2024 (Willow chip). https://t.co/e84C2WwDf1 | https://x.com/sunxliao/status/2128891130343522327
