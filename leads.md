@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
+Last run: 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 | new: 18 | pages: 1 | lookback: 1100 min
 RUN 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29 | pages: 1 | lookback: 1100 min
@@ -21,6 +22,23 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 11:39 ET | @MorningBrew | - | It's all a matter of perspective https://t.co/LOSS40N8Mc https://t.co/cdB1ydI0CZ | https://x.com/MorningBrew/status/2128891844843225185
+- 2026-12-04 11:37 ET | @unusual_whales | - | Canada's private sector has added 105,000 jobs since January, while the public sector has shed 126,000, per Build Canada. It comes as Canada added 23,900 jobs in November, beating expectations. | https://x.com/unusual_whales/status/2128891534523433153
+- 2026-12-04 11:36 ET | @sunxliao | $LAES $QBTS | Maybe $LAES plays out like $QBTS in December 2024... it's possible. And I'd say the reason for the rally now (urgent PQC migration) is much stronger than the reason in 2024 (Willow chip). https://t.co/e84C2WwDf1 | https://x.com/sunxliao/status/2128891130343522327
+- 2026-12-04 11:33 ET | @burrytracker | $PYPL | Update: It’s been 232 days since Michael Burry publicly went long PayPal $PYPL It’s up 16% since https://t.co/pWPICXN50l | https://x.com/burrytracker/status/2128890385548063210
+- 2026-12-04 11:29 ET | @MorningBrew | - | YouTube TV's monthly price has risen 157% since its debut: • 2017 $34.99 • 2019 $49.99 • 2022 $64.99 • 2023 $72.99 • 2025 $82.99 • 2027 $89.99 https://t.co/hGQonTW08M | https://x.com/MorningBrew/status/2128889362377044247
+- 2026-12-04 11:28 ET | @burrytracker | - | They really think we're stupid https://t.co/qJHvVoGt7j | https://x.com/burrytracker/status/2128889258572448130
+- 2026-12-04 11:26 ET | @joinautopilot | $PWR | Breaking: President Trump just signed a law that cuts permit delays for power plants, pipelines, and power lines, which unlocks up to $1.5T in new energy projects 4 stocks worth watching: • Quanta Services $PWR *Builds the power lines and substations this law made faster to https://t.co/f5R02B1GYG | https://x.com/joinautopilot/status/2128888731486584979
+- 2026-12-04 11:25 ET | @sunxliao | $S | $S cybersecurity and quantum theme remains incredibly strong today... some tickers are starting to flip green. https://t.co/le6R8L8N4n | https://x.com/sunxliao/status/2128888539995898193
+- 2026-12-04 11:25 ET | @MorningBrew | - | social admin still makes memes the old fashioned way | https://x.com/MorningBrew/status/2128888443602354539
+- 2026-12-04 11:25 ET | @MorningBrew | - | https://t.co/U0lSR3N4nD | https://x.com/MorningBrew/status/2128888389390983558
+- 2026-12-04 11:16 ET | @NoLimitGains | - | Over a year ago I told you this was coming. Not many people listened. Now I'm getting ready for the next move. Notifications on. https://t.co/r4Tz527zBe | https://x.com/NoLimitGains/status/2128886285586833715
+- 2026-12-04 11:15 ET | @MorningBrew | - | You're telling me these two aren't completely smitten? | https://x.com/MorningBrew/status/2128885876197642648
+- 2026-12-04 11:14 ET | @MorningBrew | - | I think Jensen perjured himself when he said they weren't in love https://t.co/r66fxnSVzY | https://x.com/MorningBrew/status/2128885772812161324
+- 2026-12-04 10:57 ET | @unusual_whales | - | Call your mother. https://t.co/GuLcda0UEB | https://x.com/unusual_whales/status/2128881275113263301
+- 2026-12-04 10:53 ET | @WhaleReceipts | $NVDA | BREAKING: Nvidia $NVDA is down 17% since Jensen Huang returned as CEO on Nov 23. That's roughly $690 BILLION in market value gone in under 2 weeks. | https://x.com/WhaleReceipts/status/2128880422234866010
+- 2026-12-04 10:52 ET | @MorningBrew | - | https://t.co/0HeCCBF42c https://t.co/IFbYlBue2j | https://x.com/MorningBrew/status/2128880182421590101
+- 2026-12-04 10:42 ET | @unusual_whales | $ANDD $ANUU | ANTHROPIC: TWO TICKERS TO WATCH $ANUU: 2x Long Anthropic $ANDD: 2x Short Anthropic One stock. Two directions. 2x daily. Built for short-term trading, not buy-and-hold. Access full risk disclosures at https://t.co/HQHaKvJEdK. https://t.co/AfYD06T7Ng | https://x.com/unusual_whales/status/2128877629625536997
 - 2026-12-04 10:36 ET | @joinautopilot | $NVDA | Breaking: Nvidia is plunging after delaying 10-Q filing again $NVDA lost ~$328,665,000,000 in market cap today https://t.co/D4A0AfN97v | https://x.com/joinautopilot/status/2128876222642090031
 - 2026-12-04 10:31 ET | @unusual_whales | - | Smoking cannabis probably causes cancer, per a WHO agency review that found evidence linking it to testicular tumors and cancer-related biological changes. It's the WHO's first formal cancer assessment of cannabis. | https://x.com/unusual_whales/status/2128874719575195978
 - 2026-12-04 10:20 ET | @MorningBrew | - | "LinkedIn's AI post percentage is in a league of its own, suggesting that many aspiring professionals are delegating the networking problem to their agents." More here, via GPTZero: https://t.co/bby7N8oDwo | https://x.com/MorningBrew/status/2128872064706552061
