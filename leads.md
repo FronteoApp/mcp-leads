@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 | new: 18 | pages: 1 | lookback: 1100 min
+Last run: 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 | new: 18 | pages: 1 | lookback: 1100 min
 RUN 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29 | pages: 1 | lookback: 1100 min
 RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
@@ -20,6 +21,18 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-04 10:36 ET | @joinautopilot | $NVDA | Breaking: Nvidia is plunging after delaying 10-Q filing again $NVDA lost ~$328,665,000,000 in market cap today https://t.co/D4A0AfN97v | https://x.com/joinautopilot/status/2128876222642090031
+- 2026-12-04 10:31 ET | @unusual_whales | - | Smoking cannabis probably causes cancer, per a WHO agency review that found evidence linking it to testicular tumors and cancer-related biological changes. It's the WHO's first formal cancer assessment of cannabis. | https://x.com/unusual_whales/status/2128874719575195978
+- 2026-12-04 10:20 ET | @MorningBrew | - | "LinkedIn's AI post percentage is in a league of its own, suggesting that many aspiring professionals are delegating the networking problem to their agents." More here, via GPTZero: https://t.co/bby7N8oDwo | https://x.com/MorningBrew/status/2128872064706552061
+- 2026-12-04 10:19 ET | @MorningBrew | - | Nearly 42% of LinkedIn posts are written by AI Share of posts flagged as AI— • LinkedIn 41.6% • Facebook 24.8% • X 13.1% • YouTube 5.1% • Reddit 4.4% Who could've seen this coming Source: GPTZero (Jul-Oct) https://t.co/7cGwwduqsd | https://x.com/MorningBrew/status/2128871844497228240
+- 2026-12-04 10:12 ET | @NoLimitGains | - | NEW STOCK IN MY PORTFOLIO It's an incredible business trading at a discount, and I can guarantee you that nobody on this app is talking about it. It's in The Assembly now. Join from my bio before it's too late… | https://x.com/NoLimitGains/status/2128870164531720483
+- 2026-12-04 10:12 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is expected to delay its 10-Q filing, which is due today, per Semafor. | https://x.com/unusual_whales/status/2128869982385926315
+- 2026-12-04 10:05 ET | @burrytracker | - | It's 2008 all over again https://t.co/RNOgO1N5z4 | https://x.com/burrytracker/status/2128868337853882552
+- 2026-12-04 10:04 ET | @joinautopilot | $AMD $ANT $ARM $CRWV $IREN $NBIS $NVDA $ORCL $WULF | Michael Burry was right about the AI bubble AI stocks getting hit after WSJ reported OpenAI revenue stalled below internal targets: • $CRWV: -11.8% • $WULF: -11.7% • $NBIS: -11.7% • $IREN: -10.1% • $ARM: -9.3% • $AMD: -8.5% • $NVDA: -7.7% • $ORCL: -6.9% • $ANT: -5.6% | https://x.com/joinautopilot/status/2128868147163984195
+- 2026-12-04 09:56 ET | @burrytracker | - | Breaking: Cliffwater Asset Management capped withdrawals on its $30B private credit fund for 4th consecutive quarter Here's what happened: • Investors asked to pull ~15% of their money • Cliffwater said no, capped withdrawals at 5% • Last quarter, investors tried to pull out https://t.co/om2il0qEVZ | https://x.com/burrytracker/status/2128866061458018663
+- 2026-12-04 09:56 ET | @unusual_whales | - | "JPMorgan warns more inflation shocks will eat into Americans’ wealth in 2027," per BI | https://x.com/unusual_whales/status/2128865910966370384
+- 2026-12-04 09:48 ET | @sunxliao | $SILC | $SILC on the move... Entering unchartered territory. 🍿 https://t.co/5pg96B8DTL https://t.co/RZbq7c5OcP | https://x.com/sunxliao/status/2128864123673047128
+- 2026-12-04 09:42 ET | @unusual_whales | - | U.S. payrolls unexpectedly fell by 6,000 in November, and unemployment rate hits 4%, per CNBC | https://x.com/unusual_whales/status/2128862508769522171
 - 2026-12-04 09:37 ET | @unusual_whales | - | "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September. His filings don’t explain why," per FORTUNE | https://x.com/unusual_whales/status/2128861129481044254
 - 2026-12-04 09:22 ET | @WhaleReceipts | - | 42.5% of recent US college grads are working jobs that don't even need a degree. That's the highest since 2020, per the NY Fed. And 5.2% of them can't find work at all, higher than the 4.0% rate for ALL workers. 4 years of school and a lot of money to end up in a job that never | https://x.com/WhaleReceipts/status/2128857590989783089
 - 2026-12-04 09:17 ET | @unusual_whales | - | Americans are refinancing their homes to pay off debt. 63% of cash-out refinance borrowers used the money to pay off other bills or debts in 2025, the highest share in at least a decade, per John Burns Research. | https://x.com/unusual_whales/status/2128856096274362804
