@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
+Last run: 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
@@ -33,6 +34,13 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-07 15:31 ET | @burrytracker | $ORCL | Update: It’s been 74 days since Michael Burry exposed Oracle’s accounting tricks $ORCL is down 32% since this post https://t.co/ZP7jSwqc1i https://t.co/H7e4kVnlaS | https://x.com/burrytracker/status/2130037562571894973
+- 2026-12-07 15:31 ET | @unusual_whales | - | Mexico is raising its minimum wage 10.5% for 2027, to 10,588 pesos (about $535) a month, per Reuters. The minimum wage nearly quadrupled between 2018 and 2026. Businesses warn the hikes could fuel inflation and hurt hiring. | https://x.com/unusual_whales/status/2130037380099011051
+- 2026-12-07 15:14 ET | @unusual_whales | - | The White House confirmed it's using $300 million TikTok paid to settle a children's privacy case to fund Trump's 250-foot arch and other DC projects, per NBC. The money went to a National Park Service account for Trump's projects, not the Treasury. | https://x.com/unusual_whales/status/2130033102042833338
+- 2026-12-07 14:53 ET | @MorningBrew | - | https://t.co/Bj7S2lvyVf https://t.co/1o07bvjAWI | https://x.com/MorningBrew/status/2130027977400365476
+- 2026-12-07 14:52 ET | @joinautopilot | $CRWD | Breaking: Federal Agency confirmed it’s responding to cyberattacks attacking US federal agencies, state governments, and critical infrastructure, and all hacks are powered by AI 5 stocks worth watching: • CrowdStrike $CRWD *Sells security software used by most Fortune 500 https://t.co/9ouufn1bVo | https://x.com/joinautopilot/status/2130027720268747174
+- 2026-12-07 14:52 ET | @unusual_whales | $ANT | Anthropic, $ANT, is down 7.6% today at $116.40. Gamma exposure on ANT is positive, unlike NVDA. GEX is now $54.1M, after briefly falling to $47M on the opening drop and then jumping to $63M. https://t.co/sfkxuoB9oH | https://x.com/unusual_whales/status/2130027565293154388
+- 2026-12-07 14:48 ET | @unusual_whales | - | JUST IN: The 17-year-old has been indicted on murder charges in the beating death of the chef in an NYC subway station, per AP | https://x.com/unusual_whales/status/2130026787224907965
 - 2026-12-07 14:37 ET | @unusual_whales | - | The US federal workforce has shrunk to about 2.67 million, its lowest level in about six decades. That's down roughly 340,000 jobs since Trump took office in January 2025. | https://x.com/unusual_whales/status/2130023790310502666
 - 2026-12-07 14:23 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is down 6.7% today. Gamma exposure on NVDA is deeply negative and getting worse. GEX has fallen to -$386M from about -$260M before the open. https://t.co/XA80YOv0Fq | https://x.com/unusual_whales/status/2130020404815393100
 - 2026-12-07 14:23 ET | @MorningBrew | - | Have a day, Jeff https://t.co/bHC8VHX6Sp | https://x.com/MorningBrew/status/2130020386427535539
