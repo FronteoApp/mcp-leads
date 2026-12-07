@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
+Last run: 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192 | new: 187 | pages: 2 | lookback: 4000 min
@@ -30,6 +31,19 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-07 12:38 ET | @burrytracker | $BBW | Burry explains why he buying more Build-A-Bear $BBW He explains: 1. Stock crashed 76% from $71 to $17 after Q3 earnings 2. 2026 guidance cut 23%, to $45-53M pre-tax profit 3. Stock worth $9/share if business shuts down and $15-17/share if growth stops 4. Says shorts have https://t.co/w0IzJhy0wV | https://x.com/burrytracker/status/2129993988987863461
+- 2026-12-07 12:36 ET | @unusual_whales | - | Jensen Huang has quietly moved about $26 billion in Nvidia stock into six LLCs, a strategy to cut his estate tax bill that stayed hidden from the public, per NYT. "It lets him get away with tax murder," one expert told the paper. | https://x.com/unusual_whales/status/2129993340263244047
+- 2026-12-07 12:30 ET | @insiderwave | $NVDA | 🚨BREAKING $NVDA had a “secret agreement” with the Chinese government since 2020 that helped Chinese state-controlled companies get around US export controls and buy thousands of its chips, per CBS. https://t.co/x9e6Xdu5zk | https://x.com/insiderwave/status/2129992020190265638
+- 2026-12-07 12:28 ET | @sunxliao | $NAUT | $NAUT very obvious wave 3. https://t.co/Yw7Uj1Lzm6 https://t.co/RnXYIbbKkF | https://x.com/sunxliao/status/2129991419863666706
+- 2026-12-07 12:17 ET | @sunxliao | $LAES | $LAES I specialize in finding stocks that go up in a straight line... though sometimes they go down in a straight line. 😂 STRENGTH AND HONOR! Thank you for your support. 😊🔷 https://t.co/HY54aDyDTo https://t.co/3Mg5l24a6d | https://x.com/sunxliao/status/2129988588544950656
+- 2026-12-07 12:17 ET | @unusual_whales | - | OpenAI's revenue has stalled at a roughly $50 billion run rate, flat for two months and about 20% below internal targets, per WSJ. | https://x.com/unusual_whales/status/2129988558769319996
+- 2026-12-07 12:17 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, made a "secret agreement" with Beijing in 2020 that helped Chinese state-controlled companies get around US export controls and buy thousands of its chips, per CBS. The deal was tied to China approving Nvidia's $7 billion purchase of Mellanox. | https://x.com/unusual_whales/status/2129988558366888060
+- 2026-12-07 12:08 ET | @joinautopilot | $META | Breaking: Meta spiking after launching Muse AI agent across European Union Morgan Stanley reiterated $720 price target $META $META added ~$72,000,000,000 in market cap today https://t.co/bZgCvgp86g | https://x.com/joinautopilot/status/2129986432726863987
+- 2026-12-07 12:04 ET | @WhaleReceipts | $GRAB | Another $GRAB insider is buying. Director Steven Tishman just bought 36,000 shares for about $100K at $2.78. The CEO bought $30 MILLION at $2.88 back in September. https://t.co/ucQBpGeFYl | https://x.com/WhaleReceipts/status/2129985306791481687
+- 2026-12-07 11:55 ET | @unusual_whales | - | Morgan Stanley's Mike Wilson is doubling down: the stock correction that began in June is over. He says Wednesday's Fed meeting is likely to "reverse the negative sentiment" and fuel a year-end rally. "We think it resolves in a bullish direction." | https://x.com/unusual_whales/status/2129983075304276441
+- 2026-12-07 11:48 ET | @MorningBrew | - | https://t.co/8UXohd7FQ1 | https://x.com/MorningBrew/status/2129981478574362772
+- 2026-12-07 11:48 ET | @MorningBrew | - | Uncle Nearest whiskey, a quick history The Good— &gt;2017: Founded by Fawn &amp; Keith Weaver &gt;2019: Selling in 50 states and 12 countries &gt;2022: Reached $100 million in revenue &gt;2024: Valued at $1.1 billion by Forbes The Bad— &gt;2025: Defaulted on $100+ million in loans &gt;2025: Company https://t.co/a2kIOFKImq | https://x.com/MorningBrew/status/2129981301478338842
+- 2026-12-07 11:46 ET | @NoLimitGains | - | @HenrikZeberg Henrik, respectfully, you're the best proof of my point lol January 2024: you said your recession signal had NEVER been wrong in 80 years and the recession would hit in 2024. Didn't happen. December 2025: you said a full-blown recession would hit by February or March 2026 and | https://x.com/NoLimitGains/status/2129980818395136484
 - 2026-12-07 11:38 ET | @unusual_whales | $SPCX $TSLA | Tesla, $TSLA, and SpaceX, $SPCX, have called off merger talks, per an SEC filing. Their special committees couldn't agree on terms, including valuation. It would have been the biggest corporate deal ever. Reports had pointed to a deal by Christmas. | https://x.com/unusual_whales/status/2129978762339201043
 - 2026-12-07 11:29 ET | @unusual_whales | - | Tune in now for a conversation with the CTO of Infleqtion about the future of quantum computing https://t.co/NfO9FSFAJu | https://x.com/unusual_whales/status/2129976519586107549
 - 2026-12-07 11:26 ET | @sunxliao | $SILC | $SILC almost 30% gain in 2 trading days... Thank you for supporting my charts! For now, I'm watching to see if that square combo will confirm... then maybe can get an entry again near the gold zone. Otherwise, bullish continuation. https://t.co/pR6bXEMCSO https://t.co/RZbq7c5OcP | https://x.com/sunxliao/status/2129975885885546904
