@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
+Last run: 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
@@ -31,6 +32,12 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-07 13:36 ET | @unusual_whales | - | China used a weapon in orbit to shoot down a missile fired from Earth, a "first ever," per US Indo-Pacific commander Adm. Samuel Paparo. "The veil has been taken off," he said, adding that China tried to disguise the October test as a surface-to-air launch. | https://x.com/unusual_whales/status/2130008439422095716
+- 2026-12-07 13:32 ET | @unusual_whales | - | Trump says the US will be "forced" to move troops out of Asia, Europe, Africa and elsewhere "if the Democrats force a shutdown." Funding runs out Friday. Democrats want limits on Iran war funding in any deal. | https://x.com/unusual_whales/status/2130007603539525965
+- 2026-12-07 13:26 ET | @WhaleReceipts | $NVDA | Every Nvidia $NVDA holder should be following him. If you don’t, you’ll regret later… https://t.co/b7EO1kSATY | https://x.com/WhaleReceipts/status/2130006065513484437
+- 2026-12-07 13:20 ET | @NoLimitGains | $NVDA | If you hold $NVDA, read this carefully. Jensen Huang just confirmed Nvidia has a "nonpublic" agreement with China. He refuses to call it secret. It goes back to 2020. China wanted conditions before approving Nvidia's $6.9B Mellanox deal. There were 7 of them, and 2 were never | https://x.com/NoLimitGains/status/2130004572731027940
+- 2026-12-07 13:11 ET | @unusual_whales | $NVDA | BREAKING: Nvidia's, $NVDA, board is being sued for rehiring Jensen Huang as CEO, per Bloomberg | https://x.com/unusual_whales/status/2130002318120882417
+- 2026-12-07 12:56 ET | @unusual_whales | - | China is demanding the US "severely" punish the attackers of a Chinese chef who died after being beaten on a New York subway train, per ABC. | https://x.com/unusual_whales/status/2129998372975128743
 - 2026-12-07 12:38 ET | @burrytracker | $BBW | Burry explains why he buying more Build-A-Bear $BBW He explains: 1. Stock crashed 76% from $71 to $17 after Q3 earnings 2. 2026 guidance cut 23%, to $45-53M pre-tax profit 3. Stock worth $9/share if business shuts down and $15-17/share if growth stops 4. Says shorts have https://t.co/w0IzJhy0wV | https://x.com/burrytracker/status/2129993988987863461
 - 2026-12-07 12:36 ET | @unusual_whales | - | Jensen Huang has quietly moved about $26 billion in Nvidia stock into six LLCs, a strategy to cut his estate tax bill that stayed hidden from the public, per NYT. "It lets him get away with tax murder," one expert told the paper. | https://x.com/unusual_whales/status/2129993340263244047
 - 2026-12-07 12:30 ET | @insiderwave | $NVDA | 🚨BREAKING $NVDA had a “secret agreement” with the Chinese government since 2020 that helped Chinese state-controlled companies get around US export controls and buy thousands of its chips, per CBS. https://t.co/x9e6Xdu5zk | https://x.com/insiderwave/status/2129992020190265638
