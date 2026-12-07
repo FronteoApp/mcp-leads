@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
+Last run: 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
@@ -32,6 +33,13 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-07 14:37 ET | @unusual_whales | - | The US federal workforce has shrunk to about 2.67 million, its lowest level in about six decades. That's down roughly 340,000 jobs since Trump took office in January 2025. | https://x.com/unusual_whales/status/2130023790310502666
+- 2026-12-07 14:23 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is down 6.7% today. Gamma exposure on NVDA is deeply negative and getting worse. GEX has fallen to -$386M from about -$260M before the open. https://t.co/XA80YOv0Fq | https://x.com/unusual_whales/status/2130020404815393100
+- 2026-12-07 14:23 ET | @MorningBrew | - | Have a day, Jeff https://t.co/bHC8VHX6Sp | https://x.com/MorningBrew/status/2130020386427535539
+- 2026-12-07 14:19 ET | @joinautopilot | - | Inverse Cramer's top position is up 50% in 2 months See the full holdings or trade alongside mate https://t.co/F7WNhw5Ms0 https://t.co/tdkRhlQvvT | https://x.com/joinautopilot/status/2130019502368735682
+- 2026-12-07 14:04 ET | @unusual_whales | - | WHAT COMPANIES MAY BENEFIT WHEN ANTHROPIC DOES WELL? Harbor Capital is trying to answer this question with the Harbor Anthropic AI Lab Ecosystem ETF which trades under the ticker ANTW They aim to provide exposure to Anthropic itself, along with companies Harbor believes are https://t.co/dXnhR1fonj | https://x.com/unusual_whales/status/2130015532325990402
+- 2026-12-07 13:55 ET | @unusual_whales | $NVDA | JUST IN: JD Vance says Nvidia, $NVDA, CEO Jensen Huang is not under investigation. "We don't try people in the court of public opinion. We don't try people based on anonymously sourced stories in the New York Times, we try people based on evidence." | https://x.com/unusual_whales/status/2130013251937386848
+- 2026-12-07 13:47 ET | @sunxliao | $META | If $META can reclaim daily gold resistance, the journey to the $1000 psychological level might start relatively soon. 🫡🔷 https://t.co/XAytixFhjK | https://x.com/sunxliao/status/2130011228550660230
 - 2026-12-07 13:36 ET | @unusual_whales | - | China used a weapon in orbit to shoot down a missile fired from Earth, a "first ever," per US Indo-Pacific commander Adm. Samuel Paparo. "The veil has been taken off," he said, adding that China tried to disguise the October test as a surface-to-air launch. | https://x.com/unusual_whales/status/2130008439422095716
 - 2026-12-07 13:32 ET | @unusual_whales | - | Trump says the US will be "forced" to move troops out of Asia, Europe, Africa and elsewhere "if the Democrats force a shutdown." Funding runs out Friday. Democrats want limits on Iran war funding in any deal. | https://x.com/unusual_whales/status/2130007603539525965
 - 2026-12-07 13:26 ET | @WhaleReceipts | $NVDA | Every Nvidia $NVDA holder should be following him. If you don’t, you’ll regret later… https://t.co/b7EO1kSATY | https://x.com/WhaleReceipts/status/2130006065513484437
