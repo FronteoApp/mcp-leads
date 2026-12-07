@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
+Last run: 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192 | new: 187 | pages: 2 | lookback: 4000 min
 RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
@@ -29,6 +30,15 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-07 11:38 ET | @unusual_whales | $SPCX $TSLA | Tesla, $TSLA, and SpaceX, $SPCX, have called off merger talks, per an SEC filing. Their special committees couldn't agree on terms, including valuation. It would have been the biggest corporate deal ever. Reports had pointed to a deal by Christmas. | https://x.com/unusual_whales/status/2129978762339201043
+- 2026-12-07 11:29 ET | @unusual_whales | - | Tune in now for a conversation with the CTO of Infleqtion about the future of quantum computing https://t.co/NfO9FSFAJu | https://x.com/unusual_whales/status/2129976519586107549
+- 2026-12-07 11:26 ET | @sunxliao | $SILC | $SILC almost 30% gain in 2 trading days... Thank you for supporting my charts! For now, I'm watching to see if that square combo will confirm... then maybe can get an entry again near the gold zone. Otherwise, bullish continuation. https://t.co/pR6bXEMCSO https://t.co/RZbq7c5OcP | https://x.com/sunxliao/status/2129975885885546904
+- 2026-12-07 11:23 ET | @sunxliao | $NUAI | $NUAI the future is bright for the strongest tickers in the right themes... most people sell their winners to chase losers and I think it's a big mistake. https://t.co/HMGZdSgN23 https://t.co/cyhJ6kStaa | https://x.com/sunxliao/status/2129974971917349160
+- 2026-12-07 11:18 ET | @MorningBrew | - | There's always a Forbes cover https://t.co/nla6QoTN3G https://t.co/95fBlpa8ce | https://x.com/MorningBrew/status/2129973870195327423
+- 2026-12-07 11:11 ET | @joinautopilot | $APP | Update: Jim Cramer did it again AppLovin up 50%+ since Cramer went bearish: • October 1st: “way too much market cap for me” • October 2nd: Inverse Cramer bought $APP at ~$270 Now the portfolio’s #1 holding on Autopilot https://t.co/vxnf2eiZOf | https://x.com/joinautopilot/status/2129972096491270247
+- 2026-12-07 11:10 ET | @unusual_whales | - | China is on course to sell more machinery to Germany than it buys for the first time this year, marking a symbolic shift in a sector that has long been a cornerstone of Europe’s largest economy, per Bloomberg | https://x.com/unusual_whales/status/2129971939024453992
+- 2026-12-07 11:10 ET | @NoLimitGains | - | Every time Germany turns bearish on Bitcoin, it rips. Deutsche Bank called it tacky at $39,700. It tripled. The government dumped 50,000 BTC at $57,900. It more than doubled. Now Deutsche Bank is bearish again... | https://x.com/NoLimitGains/status/2129971769326866666
+- 2026-12-07 10:40 ET | @MorningBrew | - | Standard-issue remote employee uniform https://t.co/SD7n3PN439 | https://x.com/MorningBrew/status/2129964371715805642
 - 2026-12-07 10:34 ET | @NoLimitGains | - | @SamTheCarpetMan Thank you. Feedback like this, good or bad, is literally what keeps me motivated to keep building. 🤝 | https://x.com/NoLimitGains/status/2129962827062325450
 - 2026-12-07 10:32 ET | @NoLimitGains | - | Elliott Wave theory is the biggest scam in trading. The theory says markets move in 5 waves up and 3 waves down, over and over, from minutes to decades. Sounds smart. Problem is, it can never actually be wrong. If price does what the analyst said, the theory "worked." If it | https://x.com/NoLimitGains/status/2129962178320933088
 - 2026-12-07 10:30 ET | @sunxliao | $NAUT | $NAUT welcome to wave 3. 🫡📈 Here are the fib targets for reference. Promised that I'd keep updating this. https://t.co/fpTeBgnZWq https://t.co/2cB58FVtnr | https://x.com/sunxliao/status/2129961704373252166
