@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192 | new: 187 | pages: 2 | lookback: 4000 min
+Last run: 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192 | new: 187 | pages: 2 | lookback: 4000 min
 RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
@@ -28,6 +29,20 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-07 10:34 ET | @NoLimitGains | - | @SamTheCarpetMan Thank you. Feedback like this, good or bad, is literally what keeps me motivated to keep building. 🤝 | https://x.com/NoLimitGains/status/2129962827062325450
+- 2026-12-07 10:32 ET | @NoLimitGains | - | Elliott Wave theory is the biggest scam in trading. The theory says markets move in 5 waves up and 3 waves down, over and over, from minutes to decades. Sounds smart. Problem is, it can never actually be wrong. If price does what the analyst said, the theory "worked." If it | https://x.com/NoLimitGains/status/2129962178320933088
+- 2026-12-07 10:30 ET | @sunxliao | $NAUT | $NAUT welcome to wave 3. 🫡📈 Here are the fib targets for reference. Promised that I'd keep updating this. https://t.co/fpTeBgnZWq https://t.co/2cB58FVtnr | https://x.com/sunxliao/status/2129961704373252166
+- 2026-12-07 10:27 ET | @unusual_whales | - | Anthropic head Dario Amodei says a global slowdown in AI development is realistic, even without China agreeing to a pause. | https://x.com/unusual_whales/status/2129960966544875705
+- 2026-12-07 10:26 ET | @unusual_whales | $SPCX $TSLA | As markets try to rebound, $TSLA is still down over 11% on news of $SPCX merger talks ending Our hosts are diving into the options flow and finding trades! https://t.co/x88jF9ndjn | https://x.com/unusual_whales/status/2129960656942375289
+- 2026-12-07 10:14 ET | @MorningBrew | - | We’ll see. https://t.co/vcotD13JEY https://t.co/8uUw5l6BCV | https://x.com/MorningBrew/status/2129957612036784527
+- 2026-12-07 10:13 ET | @MorningBrew | - | OpenAI CEO Sam Altman says that humanity is “on the eve of the singularity” https://t.co/yJMZMaqZfs | https://x.com/MorningBrew/status/2129957482390839369
+- 2026-12-07 10:09 ET | @unusual_whales | $ANDD $ANUU | HOW 2X DAILY WORKS: LEVERAGE SHARES ANTHROPIC ETFs Anthropic up 5% in a day? $ANUU targets +10%. Anthropic down 5% in a day? $ANDD targets +10%. Before fees and expenses. Resets daily. https://t.co/xdGtg6RSqZ | https://x.com/unusual_whales/status/2129956445169029231
+- 2026-12-07 09:57 ET | @unusual_whales | - | Global markets are bracing for interest rates to stay high through at least 2031, per Bloomberg. Futures show traders expect the Fed, ECB and Bank of England to keep hiking until the end of 2027, then hold rates elevated for years with little easing. | https://x.com/unusual_whales/status/2129953326552739906
+- 2026-12-07 09:55 ET | @burrytracker | $BTC | Michael Burry bearish on Bitcoin Big Short says despite selloff, $BTC remains at "laughable valuation" https://t.co/NZzJFHhdbk | https://x.com/burrytracker/status/2129952889841848394
+- 2026-12-07 09:54 ET | @MorningBrew | - | Waiting to form an opinion on Bitcoin's quantum resistance until the Rizzler weighs in | https://x.com/MorningBrew/status/2129952796384616802
+- 2026-12-07 09:51 ET | @joinautopilot | $SPCX $TSLA | Breaking: Tesla and SpaceX end merger talks Committees were unable to reach agreement on terms, including valuation $TSLA $SPCX https://t.co/OsBV0v6A8d | https://x.com/joinautopilot/status/2129951951362097391
+- 2026-12-07 09:49 ET | @MorningBrew | - | https://t.co/0jq0zZW2M9 https://t.co/o2r59NLERG | https://x.com/MorningBrew/status/2129951316126380508
+- 2026-12-07 09:42 ET | @joinautopilot | - | AI Stocks in 2026: https://t.co/nCI0H2C6WT | https://x.com/joinautopilot/status/2129949787269288156
 - 2026-12-07 09:39 ET | @MorningBrew | - | Tesla getting pummeled at the opening (-12.6%) Failure to launch. https://t.co/z1ZsPXEByp https://t.co/1HM3f38Zx6 | https://x.com/MorningBrew/status/2129948853470138532
 - 2026-12-07 09:39 ET | @unusual_whales | $SPCX $TSLA | $TSLA and $SPCX merger talks have fallen through @WhaleWatch_UW is live now, covering options flows and taking live trades! What are you trading? https://t.co/chgsiuW8hT | https://x.com/unusual_whales/status/2129948847560646670
 - 2026-12-07 09:37 ET | @unusual_whales | - | "Unless you build data centers or run a side hustle, you're likely worse off than last year," per Fortune | https://x.com/unusual_whales/status/2129948293149151459
