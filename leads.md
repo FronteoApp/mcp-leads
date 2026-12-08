@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
+Last run: 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
@@ -41,6 +42,17 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-08 15:33 ET | @KawzInvests | - | For example: https://t.co/bnVMfFY8YQ | https://x.com/KawzInvests/status/2130400325701935341
+- 2026-12-08 15:24 ET | @unusual_whales | - | Morgan Stanley's Mike Wilson is doubling down: the stock correction that began in June is over. He says Wednesday's Fed meeting is likely to "reverse the negative sentiment" and fuel a year-end rally. "We think it resolves in a bullish direction." | https://x.com/unusual_whales/status/2130398134128025722
+- 2026-12-08 15:20 ET | @KawzInvests | - | @vorbian More like 14.1T | https://x.com/KawzInvests/status/2130397067742969935
+- 2026-12-08 15:19 ET | @KawzInvests | - | I swear this post got shadowbanned. Never seen engagement ratios like this with so little reach. Weird. | https://x.com/KawzInvests/status/2130396985844989984
+- 2026-12-08 15:06 ET | @KawzInvests | - | @mikeaxolotl Time to boot up kimi https://t.co/iuC2X2otb3 | https://x.com/KawzInvests/status/2130393504841187340
+- 2026-12-08 15:00 ET | @burrytracker | $ADBE $BBW $BIRK $BYDDF $CRWD $DECK $PANW $TCEHY | Breaking: Michael Burry has updated positions He: • Shorted Palo Alto Networks $PANW • Shorted Crowdstrike $CRWD • Added to Adobe $ADBE • Added to Build-A-Bear $BBW • Added to Birkenstock $BIRK • Sold BYD $BYDDF • Added to Tencent $TCEHY • Added to Deckers $DECK • https://t.co/sxHAAULc80 | https://x.com/burrytracker/status/2130391971260756082
+- 2026-12-08 14:59 ET | @sunxliao | $ZCSH $ZEC | $ZEC and $ZCSH are starting to look extremely appealing here... lots of confluence. Let's go back to $1K and beyond. https://t.co/ztPNY9l4VG | https://x.com/sunxliao/status/2130391733397815564
+- 2026-12-08 14:56 ET | @unusual_whales | $ANT | Anthropic, $ANT, is down 0.3% today at $115.29. It's still up 12% this month. Options traders are leaning slightly defensive. The put/call ratio is 0.97, above its 30-day average of 0.90. The put wall and max pain both sit at $110, and the call wall is at $125. https://t.co/5AEas1pWai | https://x.com/unusual_whales/status/2130390959687082243
+- 2026-12-08 14:53 ET | @KawzInvests | - | @narekzograbian 🤣🤣🤣 | https://x.com/KawzInvests/status/2130390356697010684
+- 2026-12-08 14:52 ET | @insiderwave | - | 🚨BREAKING Republicans are making a last-ditch effort to pass legislation banning members of Congress from trading individual stocks before Democrats control the House, per CNBC. A House-passed version stalled in the Senate earlier this year after Democrats blocked it. | https://x.com/insiderwave/status/2130390175847157888
+- 2026-12-08 14:47 ET | @KawzInvests | - | God forbid a man tries to research quantum cyber stocks. These AI guardrails are getting ridiculous. https://t.co/lA4asXprrZ https://t.co/vd5CtxAz7o | https://x.com/KawzInvests/status/2130388890297262379
 - 2026-12-08 14:32 ET | @KawzInvests | $APP $NVDA | @CulperResearch, the same people who were early on the $NVDA China problem, are now short $APP. They claim 64% of the stores carrying AppLovin's AXON pixel are scams, shells or dead sites. But CEO Adam Foroughi already addressed part of this on the Q3 call a month ago. On why https://t.co/WuV2Tjenec | https://x.com/KawzInvests/status/2130385115830428117
 - 2026-12-08 14:32 ET | @NoLimitGains | - | @wytcab Buffett would have looked at most of these companies and laughed his ass off. | https://x.com/NoLimitGains/status/2130385006237544926
 - 2026-12-08 14:29 ET | @unusual_whales | - | BREAKING: Sen. Josh Hawley says he'll force a Senate vote this week on his stock trading ban, per CNBC. It would bar Congress, the president and VP from buying stocks and make them divest at the start of their next term. | https://x.com/unusual_whales/status/2130384165027885537
