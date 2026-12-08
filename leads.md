@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
+Last run: 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
@@ -34,6 +35,9 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-07 21:51 ET | @unusual_whales | - | Come follow our founder @unusual_founder and start using our trading journal today. Get a breakdown of how well you trade, what risks you are taking, broken down by every single asset you trade! Get updates on Unusual Whales, too. Follow here: https://t.co/opELmpizs1 | https://x.com/unusual_whales/status/2130133089213153655
+- 2026-12-07 21:31 ET | @unusual_whales | - | Warren Buffett said a quarter of the 2,700 calories he ate each day came from Coca-Cola, with five Cokes a day split between the office and home. Read more: https://t.co/lReYJECzuM | https://x.com/unusual_whales/status/2130127977266692362
+- 2026-12-07 20:58 ET | @unusual_whales | - | US stock trading to run 23 hours a day as Nasdaq and NYSE Arca extend their sessions. Read more: https://t.co/sNgWsyGuO0 | https://x.com/unusual_whales/status/2130119672175771955
 - 2026-12-07 15:31 ET | @burrytracker | $ORCL | Update: It’s been 74 days since Michael Burry exposed Oracle’s accounting tricks $ORCL is down 32% since this post https://t.co/ZP7jSwqc1i https://t.co/H7e4kVnlaS | https://x.com/burrytracker/status/2130037562571894973
 - 2026-12-07 15:31 ET | @unusual_whales | - | Mexico is raising its minimum wage 10.5% for 2027, to 10,588 pesos (about $535) a month, per Reuters. The minimum wage nearly quadrupled between 2018 and 2026. Businesses warn the hikes could fuel inflation and hurt hiring. | https://x.com/unusual_whales/status/2130037380099011051
 - 2026-12-07 15:14 ET | @unusual_whales | - | The White House confirmed it's using $300 million TikTok paid to settle a children's privacy case to fund Trump's 250-foot arch and other DC projects, per NBC. The money went to a National Park Service account for Trump's projects, not the Treasury. | https://x.com/unusual_whales/status/2130033102042833338
