@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
+Last run: 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
@@ -39,6 +40,16 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-08 13:37 ET | @WhaleReceipts | $NVDA | Nvidia $NVDA only fixed its SEC filings on Jensen Huang's $26B in stock AFTER the New York Times started asking questions. The filings said his family trust owned the LLCs holding the shares. Wrong. Most of them are owned by trusts set up in 2025 to cut his estate tax bill. Not | https://x.com/WhaleReceipts/status/2130371234118705409
+- 2026-12-08 13:30 ET | @insiderwave | - | 🚨BREAKING Crypto market cap rises ~$300 billion on news that Anthropic bans Claude from work on breaking cryptography https://t.co/4bXXruAJ13 | https://x.com/insiderwave/status/2130369477309092084
+- 2026-12-08 13:21 ET | @KawzInvests | - | @NickGnesda 700B a year in interest... | https://x.com/KawzInvests/status/2130367128612327638
+- 2026-12-08 13:19 ET | @unusual_whales | $MSFT | Microsoft's, $MSFT, Brad Smith says by 2029, AI compute should maybe be "in a national lab rather than at a company like Microsoft, or AWS or Anthropic," per CNBC. He wants AI that breaks encryption off limits. | https://x.com/unusual_whales/status/2130366548862808463
+- 2026-12-08 13:16 ET | @KawzInvests | - | @Frenchie_ 💯💯💯 | https://x.com/KawzInvests/status/2130365855322288536
+- 2026-12-08 13:12 ET | @NoLimitGains | - | @AlBatazz 12 months early. Receipts are right there. Anything else to say? https://t.co/D1xRFodDbh | https://x.com/NoLimitGains/status/2130364968080154839
+- 2026-12-08 13:07 ET | @unusual_whales | $ANT | BREAKING: Anthropic, $ANT, to ban Claude from work on breaking cryptography | https://x.com/unusual_whales/status/2130363725370818798
+- 2026-12-08 13:06 ET | @unusual_whales | $TSLA | Look at this. The stock market is now 23 hours. You can see all stocks on Unusual Whales. For example, yesterday TSLA, $TSLA, was up 70% trading overnight compared to 5% buy and hold over the past year. https://t.co/au6uGwkBCJ | https://x.com/unusual_whales/status/2130363368150352056
+- 2026-12-08 13:03 ET | @KawzInvests | - | @kevinxu 🫂 | https://x.com/KawzInvests/status/2130362562013261917
+- 2026-12-08 12:54 ET | @sunxliao | $BB | $BB has rallied hard after each of the previous 3 earnings... maybe this time isn't different? Fun times ahead IMO. 🍿 https://t.co/AMk4KNVk5y | https://x.com/sunxliao/status/2130360383173243180
 - 2026-12-08 12:39 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, admits its SEC filings on Jensen Huang's $26 billion in stock were wrong, per FORTUNE They said the LLCs holding it were owned by his family trust. They're actually owned by new trusts built to cut his estate tax bill, per NYT. | https://x.com/unusual_whales/status/2130356482516636041
 - 2026-12-08 12:27 ET | @MorningBrew | - | https://t.co/NW89SGqSwq | https://x.com/MorningBrew/status/2130353528208314846
 - 2026-12-08 12:24 ET | @MorningBrew | - | By 2035 only two languages will remain https://t.co/E2nePkrgLm | https://x.com/MorningBrew/status/2130352908206010801
