@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
+Last run: 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
@@ -40,6 +41,18 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-08 14:32 ET | @KawzInvests | $APP $NVDA | @CulperResearch, the same people who were early on the $NVDA China problem, are now short $APP. They claim 64% of the stores carrying AppLovin's AXON pixel are scams, shells or dead sites. But CEO Adam Foroughi already addressed part of this on the Q3 call a month ago. On why https://t.co/WuV2Tjenec | https://x.com/KawzInvests/status/2130385115830428117
+- 2026-12-08 14:32 ET | @NoLimitGains | - | @wytcab Buffett would have looked at most of these companies and laughed his ass off. | https://x.com/NoLimitGains/status/2130385006237544926
+- 2026-12-08 14:29 ET | @unusual_whales | - | BREAKING: Sen. Josh Hawley says he'll force a Senate vote this week on his stock trading ban, per CNBC. It would bar Congress, the president and VP from buying stocks and make them divest at the start of their next term. | https://x.com/unusual_whales/status/2130384165027885537
+- 2026-12-08 14:22 ET | @sunxliao | $NABL | $NABL (cybersecurity theme) really starting to run in the past few minutes... pay attention. 📈 https://t.co/985EoSqAee https://t.co/dtOm6yWUbM | https://x.com/sunxliao/status/2130382440804048946
+- 2026-12-08 14:16 ET | @burrytracker | $CRWD $PANW | Breaking: Michael Burry just opened bearish positions in Crowdstrike and Palo Alto Networks He said cybersecurity stocks got a valuation boost from post-quantum crypto fears as $PANW went from under 10x sales to 30x this year and $CRWD from under 20x to 46x https://t.co/1rnPO6hLcW | https://x.com/burrytracker/status/2130381124929216805
+- 2026-12-08 14:14 ET | @KawzInvests | - | @JonahLupton @MhaMitchell Investigate it all.. | https://x.com/KawzInvests/status/2130380592281747464
+- 2026-12-08 14:13 ET | @unusual_whales | - | BREAKING: House Republicans are making a last-ditch push to ban stock trading by Congress, the president and the Supreme Court, per CNBC. A vote could come Wednesday, but it needs two-thirds. Members could keep their stocks, and Democrats say that's not real reform. | https://x.com/unusual_whales/status/2130380373574197342
+- 2026-12-08 14:10 ET | @joinautopilot | $APP | Breaking: Short seller who called Nvidia's China spy scandal 6 months early now shorting AppLovin $APP is down -44% from its 52-week high @CulperResearch says $APP surge is tied to scam storefronts linked to China, Hong Kong and Southeast Asia’s scam economy https://t.co/RnlAp4py8p https://t.co/WuaJEcnokX | https://x.com/joinautopilot/status/2130379409630634061
+- 2026-12-08 14:06 ET | @unusual_whales | - | As AI agents take on increasingly complex tasks, the cost of running them is becoming a major competitive factor. Canva has introduced Cora, a new AI agent that handles entire creative projects. Its rebuilt infrastructure has cut costs per task by up to 95% since April. https://t.co/kQbWnJY0xF | https://x.com/unusual_whales/status/2130378601627595261
+- 2026-12-08 14:02 ET | @MorningBrew | - | I don’t even have a joke for this one https://t.co/R56HQZIqmt | https://x.com/MorningBrew/status/2130377404300341699
+- 2026-12-08 14:00 ET | @NoLimitGains | - | Since this post: BSY: +36% VNT: +35% TMDX: +31% ROL: +16% OTIS: +5% Meanwhile the S&amp;P is DOWN 5%. 5 for 5. Not a single loser, and all GREEN while the market is RED. Best part? It's all public. Anyone can check it in 30 seconds. Haters will hate like always haha. But I'm https://t.co/N8PC2bH6lM https://t.co/JcfZ68WJKi | https://x.com/NoLimitGains/status/2130376911930974713
+- 2026-12-08 13:42 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is flat today at $130.63, down 0.2%. It's still down 14.2% this month, falling from $152 on Dec. 1. The steepest drop came on Dec. 4. Implied volatility on NVDA has climbed all month. It's now 68%, up from about 53% at the start of December. https://t.co/9Fw9yHpR6j | https://x.com/unusual_whales/status/2130372371877957933
 - 2026-12-08 13:37 ET | @WhaleReceipts | $NVDA | Nvidia $NVDA only fixed its SEC filings on Jensen Huang's $26B in stock AFTER the New York Times started asking questions. The filings said his family trust owned the LLCs holding the shares. Wrong. Most of them are owned by trusts set up in 2025 to cut his estate tax bill. Not | https://x.com/WhaleReceipts/status/2130371234118705409
 - 2026-12-08 13:30 ET | @insiderwave | - | 🚨BREAKING Crypto market cap rises ~$300 billion on news that Anthropic bans Claude from work on breaking cryptography https://t.co/4bXXruAJ13 | https://x.com/insiderwave/status/2130369477309092084
 - 2026-12-08 13:21 ET | @KawzInvests | - | @NickGnesda 700B a year in interest... | https://x.com/KawzInvests/status/2130367128612327638
