@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
+Last run: 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
 RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
@@ -36,6 +37,11 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-08 10:32 ET | @joinautopilot | $BE $BTDR $CLSK $IREN $NBIS $SNDK | Breaking: Leopold Aschenbrenner’s positions dumping today • $BE Bloom Energy: -4.9% • $SNDK SanDisk: -3.7% • $CLSK CleanSpark: -3.7% • $BTDR Bitdeer: -3.3% • $NBIS Nebius: -2.8% • $IREN IREN: -2.5% https://t.co/TwqQlEtFA2 | https://x.com/joinautopilot/status/2130324768830128390
+- 2026-12-08 10:25 ET | @unusual_whales | $ANT $INTU | Intuit, $INTU, and Anthropic, $ANT, have expanded their partnership to make QuickBooks and Intuit Accountant Suite available as plugins within Anthropic's Claude AI platform | https://x.com/unusual_whales/status/2130322770051694934
+- 2026-12-08 10:13 ET | @burrytracker | $GOOGL $META $MSFT | Michael Burry says Big Tech burning more than it earns He tracks “owners’ earnings,” then checks how much of that gets consumed by growth spending How much each reinvests per dollar earned: • Microsoft $MSFT: 83 cents • Alphabet $GOOGL: 99 cents • Meta $META: 103 cents • https://t.co/IUfnPvcvIF | https://x.com/burrytracker/status/2130319942335529453
+- 2026-12-08 09:58 ET | @NoLimitGains | - | One of the developers behind SegWit and Taproot just proposed how Bitcoin could switch to quantum-proof cryptography. His name is Pieter Wuille, and when he proposes something, Bitcoin developers listen. The idea is a new type of Bitcoin address with 2 separate ways to spend | https://x.com/NoLimitGains/status/2130316194221617562
+- 2026-12-08 09:57 ET | @unusual_whales | $GRND | Grindr, $GRND, CEO George Arison has defended the dating app's new $120 per month AI-powered subscription: "I think we're a capitalist society, and everything hinges on whether you can afford it or not." Test prices ran as high as $500 a month. | https://x.com/unusual_whales/status/2130315714166698279
 - 2026-12-08 09:37 ET | @unusual_whales | - | Islam is projected to overtake Christianity as the world's largest religion by 2035, per Pew. That's 2.57 billion Muslims to 2.52 billion Christians, driven mainly by birth rates, not conversion. Pew's prior estimate was around 2070. | https://x.com/unusual_whales/status/2130310680876106051
 - 2026-12-08 09:17 ET | @unusual_whales | - | Americans fear running out of money more than death, per HousingWire. Fear of having no money is above public speaking, sharks and dying. 86% report financial shame. | https://x.com/unusual_whales/status/2130305647937765791
 - 2026-12-08 09:10 ET | @WhaleReceipts | - | Morgan Stanley's CIO Mike Wilson says the correction that started in June is OVER. His words: "the next leg of the bull market is beginning." | https://x.com/WhaleReceipts/status/2130304018714898609
