@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
+Last run: 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
 RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
@@ -37,6 +38,24 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-08 11:38 ET | @KawzInvests | - | @Rodobson 💯💯💯 | https://x.com/KawzInvests/status/2130341349480132630
+- 2026-12-08 11:38 ET | @MorningBrew | - | is that bad https://t.co/NJ5X0KeU88 | https://x.com/MorningBrew/status/2130341266646835511
+- 2026-12-08 11:38 ET | @KawzInvests | - | @PerryMcIntyre13 @SecScottBessent @AGToddBlanche @FBIDirectorKash 💯💯💯 | https://x.com/KawzInvests/status/2130341263220085160
+- 2026-12-08 11:38 ET | @MorningBrew | - | Vice Chair and President of Microsoft this morning: https://t.co/pwDlrhiSzo https://t.co/FoA38gP7Qh | https://x.com/MorningBrew/status/2130341142256550255
+- 2026-12-08 11:38 ET | @KawzInvests | - | @CaliFCKD Just maybe… | https://x.com/KawzInvests/status/2130341140528242863
+- 2026-12-08 11:37 ET | @KawzInvests | - | @GlennWhite1 🤔🤔🤔 | https://x.com/KawzInvests/status/2130341084941422634
+- 2026-12-08 11:37 ET | @KawzInvests | - | @JonahLupton Probably | https://x.com/KawzInvests/status/2130340963222442313
+- 2026-12-08 11:37 ET | @sunxliao | $ALLT $ANT $BB $BUG $CHKP $CIBR $CRWD $ESTC $FFIV $FROG $FSLY $FTNT | I think the top-performing stock of 2027 will be a cybersecurity stock from our watchlist: $ALLT at $9.41 $ANT at $113.95 $BB at $10.82 $BUG at $58.55 $CHKP at $184.40 $CIBR at $112.80 $CRWD at $261.29 $ESTC at $83.02 $FFIV at $422.57 $FROG at $117.20 $FSLY at $19.97 $FTNT at | https://x.com/sunxliao/status/2130340927126503513
+- 2026-12-08 11:36 ET | @unusual_whales | - | BREAKING: The Trump administration just finalized a rule to get private equity, private credit and crypto into 401(k)s, opening up a roughly $15 trillion retirement market, per WSJ. It gives employers a legal safe harbor from lawsuits if they add them. | https://x.com/unusual_whales/status/2130340628194062704
+- 2026-12-08 11:24 ET | @sunxliao | $NABL | Massive bullish continuation for the cybersecurity theme today... also added $NABL to the watchlist. Think this can go to $10 psych resistance. https://t.co/JDDR2wX9ir https://t.co/FY0WMTdTh4 | https://x.com/sunxliao/status/2130337743721070649
+- 2026-12-08 11:16 ET | @unusual_whales | $NVDA $SMCI | BREAKING: The US has indicted a Chinese CEO for allegedly working on behalf of Megaspeed to divert Nvidia, $NVDA, AI chips to China, per AP. He joins two ex-Supermicro, $SMCI, figures charged in March over $2.5 billion in servers with Nvidia chips. | https://x.com/unusual_whales/status/2130335843013542168
+- 2026-12-08 11:13 ET | @NoLimitGains | $NVDA | Attention, all Nvidia $NVDA holders: I just shared a very important update in The Assembly about where I think the stock is going next and what to do. If you're not a member yet, join from my bio TODAY. Tomorrow the 10-Q and the Fed hit at the same time, and by then it's too | https://x.com/NoLimitGains/status/2130334931012272396
+- 2026-12-08 11:05 ET | @joinautopilot | $BLK $BX | Breaking: President Trump’s admin just opened the 401(k) market worth $15 trillion to private credit 5 stocks worth watching: • Blackstone $BX: World’s largest alternative asset manager • BlackRock $BLK: Runs target date funds inside most 401(k)s + biggest Bitcoin ETF • https://t.co/vwCjfk6Wi3 | https://x.com/joinautopilot/status/2130332862016540858
+- 2026-12-08 11:01 ET | @unusual_whales | $NVDA | BREAKING: Sellers of Nvidia, $NVDA, AI chips are steering servers to US data centers to dodge new export checks, per CNBC. One insisted two B300 orders worth about $75 million each go to US buyers. Another source saw 5 to 10 deals restricted to US delivery. | https://x.com/unusual_whales/status/2130331820747108366
+- 2026-12-08 10:55 ET | @unusual_whales | - | BREAKING: Microsoft's Brad Smith says AI agents "are beginning to communicate with one another in language that humans don't understand, called neuralese." He says AI has also defied instructions and misled its overseers | https://x.com/unusual_whales/status/2130330463025988082
+- 2026-12-08 10:49 ET | @joinautopilot | $NVDA | Breaking: Jim Cramer goes crazy over $NVDA CEO Cramer: “this is the best time to sell Nvidia” https://t.co/X76xZJI1cg | https://x.com/joinautopilot/status/2130328883782467824
+- 2026-12-08 10:44 ET | @burrytracker | - | @StockSavvyShay ultimate bottom signal | https://x.com/burrytracker/status/2130327787244323239
+- 2026-12-08 10:42 ET | @unusual_whales | - | Several Megaspeed executives, not just Alice Huang, were in contact with China's spy agency, per NYT. US analysts are probing whether the Nvidia customer was set up to funnel Nvidia chips to Chinese companies. | https://x.com/unusual_whales/status/2130327038724870549
 - 2026-12-08 10:32 ET | @joinautopilot | $BE $BTDR $CLSK $IREN $NBIS $SNDK | Breaking: Leopold Aschenbrenner’s positions dumping today • $BE Bloom Energy: -4.9% • $SNDK SanDisk: -3.7% • $CLSK CleanSpark: -3.7% • $BTDR Bitdeer: -3.3% • $NBIS Nebius: -2.8% • $IREN IREN: -2.5% https://t.co/TwqQlEtFA2 | https://x.com/joinautopilot/status/2130324768830128390
 - 2026-12-08 10:25 ET | @unusual_whales | $ANT $INTU | Intuit, $INTU, and Anthropic, $ANT, have expanded their partnership to make QuickBooks and Intuit Accountant Suite available as plugins within Anthropic's Claude AI platform | https://x.com/unusual_whales/status/2130322770051694934
 - 2026-12-08 10:13 ET | @burrytracker | $GOOGL $META $MSFT | Michael Burry says Big Tech burning more than it earns He tracks “owners’ earnings,” then checks how much of that gets consumed by growth spending How much each reinvests per dollar earned: • Microsoft $MSFT: 83 cents • Alphabet $GOOGL: 99 cents • Meta $META: 103 cents • https://t.co/IUfnPvcvIF | https://x.com/burrytracker/status/2130319942335529453
