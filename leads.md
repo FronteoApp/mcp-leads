@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
+Last run: 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
@@ -38,6 +39,20 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-08 12:39 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, admits its SEC filings on Jensen Huang's $26 billion in stock were wrong, per FORTUNE They said the LLCs holding it were owned by his family trust. They're actually owned by new trusts built to cut his estate tax bill, per NYT. | https://x.com/unusual_whales/status/2130356482516636041
+- 2026-12-08 12:27 ET | @MorningBrew | - | https://t.co/NW89SGqSwq | https://x.com/MorningBrew/status/2130353528208314846
+- 2026-12-08 12:24 ET | @MorningBrew | - | By 2035 only two languages will remain https://t.co/E2nePkrgLm | https://x.com/MorningBrew/status/2130352908206010801
+- 2026-12-08 12:23 ET | @NoLimitGains | - | THIS IS INSANE… this guy shared a list of 14 stocks. I'm not going to name him, but you can check the list below. I went to check the prices. Absolutely EVERY stock on that list is down since he said they were at "generational bottoms” except one. I'm being honest here and I https://t.co/KRg8XMLyzV https://t.co/xdJtPKGNnM | https://x.com/NoLimitGains/status/2130352705155579934
+- 2026-12-08 12:22 ET | @unusual_whales | $DOW | A Dow, $DOW, plant outside New Orleans released more than 40 tons of 1,4-dioxane, a likely carcinogen, into the air and Mississippi River, per Floodlight and the Guardian. It's upstream from where about a million Louisianans get their drinking water. | https://x.com/unusual_whales/status/2130352204456542230
+- 2026-12-08 12:07 ET | @unusual_whales | - | BREAKING: NYC Mayor Zohran Mamdani wants to raise the city income tax on millionaires. Those making $1 million to $2.5 million would go from 3.876% to 5.876%. Over $2.5 million, 6.876%. He says it'd raise more than $8 billion a year, but Albany has to approve it. | https://x.com/unusual_whales/status/2130348429675012308
+- 2026-12-08 12:00 ET | @WhaleReceipts | - | BREAKING: Argentina's peso just crashed to a new record low of $0.000617 1 US dollar now buys about 1,620 pesos. That means a single peso is worth less than a TENTH of one cent lol | https://x.com/WhaleReceipts/status/2130346742348701699
+- 2026-12-08 11:56 ET | @sunxliao | $CRWD $FFIV $NET $OKTA $PANW $ZS | $NET race to $1000 begins... Who gets there first? $CRWD $FFIV $OKTA $PANW $ZS https://t.co/RfcTCKKNwr | https://x.com/sunxliao/status/2130345758583107964
+- 2026-12-08 11:55 ET | @KawzInvests | - | @retail_mourinho You can’t compare these companies… | https://x.com/KawzInvests/status/2130345571294863380
+- 2026-12-08 11:54 ET | @NoLimitGains | $UBER | Uber $UBER does more trips in 16 minutes than Waymo does paid rides in an entire WEEK. And yet the market now values them at the exact same $126B. Sure robotaxis are a real threat and Waymo is pulling its exclusive Uber deal in Austin and Atlanta. But Uber just grew bookings https://t.co/FqEw1LxgQx | https://x.com/NoLimitGains/status/2130345356370305311
+- 2026-12-08 11:51 ET | @KawzInvests | $SPCX | @Frenchie_ Best thing that could have happened to $SPCX | https://x.com/KawzInvests/status/2130344538057142467
+- 2026-12-08 11:51 ET | @unusual_whales | $NVDA | BREAKING: Trump's stakes in Nvidia, $NVDA, and 24 linked companies lost up to $104 million on paper before he helped reinstate Jensen Huang, per CNBC. They gained up to $38.5 million the day Huang returned. | https://x.com/unusual_whales/status/2130344403239882881
+- 2026-12-08 11:50 ET | @MorningBrew | - | Me and the boys speaking Neuralese: https://t.co/p9vsWSXOMj https://t.co/zSA3FvWgdf | https://x.com/MorningBrew/status/2130344385334177837
+- 2026-12-08 11:43 ET | @KawzInvests | - | Probably nothing… https://t.co/EdnfhanVdO https://t.co/JBKiXciqcF | https://x.com/KawzInvests/status/2130342511012987269
 - 2026-12-08 11:38 ET | @KawzInvests | - | @Rodobson 💯💯💯 | https://x.com/KawzInvests/status/2130341349480132630
 - 2026-12-08 11:38 ET | @MorningBrew | - | is that bad https://t.co/NJ5X0KeU88 | https://x.com/MorningBrew/status/2130341266646835511
 - 2026-12-08 11:38 ET | @KawzInvests | - | @PerryMcIntyre13 @SecScottBessent @AGToddBlanche @FBIDirectorKash 💯💯💯 | https://x.com/KawzInvests/status/2130341263220085160
