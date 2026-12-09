@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
+Last run: 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
@@ -42,6 +43,14 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-08 19:14 ET | @KawzInvests | $NET | Pretty confident this Cloudflare rumor is false. prediction: $NET up tomorrow. (if I'm wrong, I will delete this post) https://t.co/FyZZrg1ABG | https://x.com/KawzInvests/status/2130456057160032258
+- 2026-12-08 18:58 ET | @unusual_whales | - | Accenture fired its Americas CEO John Walsh for cause over an undisclosed relationship with an employee, and he leaves with no severance and his unvested stock forfeited. Read more: https://t.co/DraveTdfL2 | https://x.com/unusual_whales/status/2130451861027033172
+- 2026-12-08 18:28 ET | @sunxliao | $BTC $ZCSH $ZEC | I did get some $ZCSH (ETF) again today for the first time in a long while. Just getting the same feeling as the $BTC buy from the other day. Let's go team $ZEC Zcash! https://t.co/gPpAZJG6LV https://t.co/iz9x1mlEON | https://x.com/sunxliao/status/2130444487042502979
+- 2026-12-08 18:18 ET | @KawzInvests | - | @OInvests I think people are just capitalizing on these rumors | https://x.com/KawzInvests/status/2130441940470820908
+- 2026-12-08 18:17 ET | @KawzInvests | - | @Brownmoose Which one? | https://x.com/KawzInvests/status/2130441712564949365
+- 2026-12-08 18:17 ET | @KawzInvests | - | @athuinvests super | https://x.com/KawzInvests/status/2130441621917569215
+- 2026-12-08 17:58 ET | @unusual_whales | $TSLA | Odds of a Tesla, $TSLA, and SpaceX merger being announced by the end of 2027 crashed from about 93% to about 25% after Tesla said talks had ended, per Polymarket. They've since rebounded to 54%. https://t.co/QlLTVSW0BL | https://x.com/unusual_whales/status/2130436770538070087
+- 2026-12-08 17:52 ET | @KawzInvests | - | @optionscjp @jpinsights can't say. but you will find out soon... | https://x.com/KawzInvests/status/2130435268864094345
 - 2026-12-08 15:33 ET | @KawzInvests | - | For example: https://t.co/bnVMfFY8YQ | https://x.com/KawzInvests/status/2130400325701935341
 - 2026-12-08 15:24 ET | @unusual_whales | - | Morgan Stanley's Mike Wilson is doubling down: the stock correction that began in June is over. He says Wednesday's Fed meeting is likely to "reverse the negative sentiment" and fuel a year-end rally. "We think it resolves in a bullish direction." | https://x.com/unusual_whales/status/2130398134128025722
 - 2026-12-08 15:20 ET | @KawzInvests | - | @vorbian More like 14.1T | https://x.com/KawzInvests/status/2130397067742969935
