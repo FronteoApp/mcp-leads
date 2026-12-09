@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
+Last run: 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
@@ -48,6 +49,19 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-09 14:38 ET | @unusual_whales | - | Fed's Chair Warsh: Inflation is too high... We at Fed are working to do something about inflation. Advances in Super Intelligence having a significant effect. | https://x.com/unusual_whales/status/2130748837405061384
+- 2026-12-09 14:26 ET | @WhaleReceipts | - | JUST IN: The Federal Reserve raises rates by 0.25% to 4.00%-4.25% and projects 2 MORE hikes in 2027. Nearly half of Fed officials actually see 3. | https://x.com/WhaleReceipts/status/2130745843997372732
+- 2026-12-09 14:25 ET | @KawzInvests | - | @FundamentalSage Nice! | https://x.com/KawzInvests/status/2130745695933960687
+- 2026-12-09 14:23 ET | @KawzInvests | - | Everyone on X seems to have forgotten about Muse. Meanwhile, its daily downloads are quietly hitting all-time highs. Global daily downloads just hit a new ATH of ~750K, with international markets now accounting for ~70% of downloads. More importantly, retention is improving https://t.co/3y2b0U3L8j https://t.co/EAaMbjmq2N | https://x.com/KawzInvests/status/2130745117086552359
+- 2026-12-09 14:18 ET | @NoLimitGains | $NVDA | BREAKING: Nvidia $NVDA now has only a few hours left to file its delayed quarterly report with the SEC. The deadline is 5:30pm ET TODAY. If it misses it: - It's officially delinquent with the SEC - Nasdaq sends a deficiency notice - It loses fast-track access to raising money | https://x.com/NoLimitGains/status/2130743897802396044
+- 2026-12-09 14:16 ET | @unusual_whales | - | JUST IN: The Fed has hiked rates. Warsh is about to speak in 14 minutes. Listen in live: https://t.co/PjiAU3PYAk | https://x.com/unusual_whales/status/2130743470449127705
+- 2026-12-09 14:16 ET | @MorningBrew | - | The Fed's latest dot plot: 17 of 18 officials project at least two rate hikes in 2027 • 8 see 75 bps hike • 9 see 50 bps hike • 1 sees 50 bps cut Hawkish. https://t.co/jP8N3funhv | https://x.com/MorningBrew/status/2130743421698781248
+- 2026-12-09 14:05 ET | @MorningBrew | - | Kevin Warsh: https://t.co/SLMEiGUuMb | https://x.com/MorningBrew/status/2130740759553040494
+- 2026-12-09 14:05 ET | @unusual_whales | - | BREAKING: Fed officials now see two more rate hikes in 2027, per their new projections. The median forecast puts rates 0.50% higher by the end of next year. In September, they saw no hikes in 2027. | https://x.com/unusual_whales/status/2130740602157613119
+- 2026-12-09 14:04 ET | @MorningBrew | - | BREAKING: The Federal Reserve raises rates by 25 basis points, the second hike of 2026 Unanimous decision. https://t.co/yh9tY5LS3w | https://x.com/MorningBrew/status/2130740373894856944
+- 2026-12-09 14:04 ET | @sunxliao | $SHAZ | Still really bullish on $SHAZ here, overall this is looking like a massive double bottom. https://t.co/eun0hdUu3z | https://x.com/sunxliao/status/2130740283629535303
+- 2026-12-09 14:00 ET | @unusual_whales | - | BREAKING: The Fed has raised rates by 25BPS. | https://x.com/unusual_whales/status/2130739448853991865
+- 2026-12-09 13:46 ET | @unusual_whales | - | BREAKING: House passes bill to avert government shutdown | https://x.com/unusual_whales/status/2130735949927829722
 - 2026-12-09 13:39 ET | @burrytracker | - | @BullTheoryio Burry licking his lips rn | https://x.com/burrytracker/status/2130734188911640700
 - 2026-12-09 13:33 ET | @KawzInvests | - | @WheelieInvestor Legend | https://x.com/KawzInvests/status/2130732565568823629
 - 2026-12-09 13:25 ET | @unusual_whales | - | BREAKING: The House is expected to vote today on banning Congress, the president, the VP and federal judges from buying stocks or betting on prediction markets. | https://x.com/unusual_whales/status/2130730614588682424
