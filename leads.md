@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
+Last run: 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
@@ -47,6 +48,14 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-09 13:39 ET | @burrytracker | - | @BullTheoryio Burry licking his lips rn | https://x.com/burrytracker/status/2130734188911640700
+- 2026-12-09 13:33 ET | @KawzInvests | - | @WheelieInvestor Legend | https://x.com/KawzInvests/status/2130732565568823629
+- 2026-12-09 13:25 ET | @unusual_whales | - | BREAKING: The House is expected to vote today on banning Congress, the president, the VP and federal judges from buying stocks or betting on prediction markets. | https://x.com/unusual_whales/status/2130730614588682424
+- 2026-12-09 13:05 ET | @unusual_whales | - | JUST IN: FOMC is in an hour. Will the Fed hike rates? Listen in live as we discuss: https://t.co/PjiAU3PYAk | https://x.com/unusual_whales/status/2130725651863003503
+- 2026-12-09 12:59 ET | @MorningBrew | - | Warsh getting ready to defy Trump and raise rates again https://t.co/uYFc1CVmYx | https://x.com/MorningBrew/status/2130723995016138833
+- 2026-12-09 12:56 ET | @joinautopilot | - | Wall Street's S&amp;P 500 targets for 2027: https://t.co/FshqGyRYQf | https://x.com/joinautopilot/status/2130723181719958011
+- 2026-12-09 12:55 ET | @unusual_whales | - | FOMC, with Unusual Whales https://t.co/PjiAU3PYAk | https://x.com/unusual_whales/status/2130722905466319299
+- 2026-12-09 12:48 ET | @MorningBrew | - | Coworker just ordered oysters at the power lunch https://t.co/lJlAKDCaHR | https://x.com/MorningBrew/status/2130721134945464764
 - 2026-12-09 12:33 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is up 2.1% today. Gamma exposure on NVDA is still negative. GEX is now -$86.5M, about where it was before the open, after dipping to -$130M on the opening drop. https://t.co/N4sQWl8ZQ2 | https://x.com/unusual_whales/status/2130717360793571776
 - 2026-12-09 12:12 ET | @unusual_whales | $MU | Micron, $MU, is up 10.1% today. Gamma exposure on MU has jumped with it. GEX is now $470M, up from about $80M before the open. https://t.co/Rr17MSrZtG | https://x.com/unusual_whales/status/2130712129863045559
 - 2026-12-09 12:02 ET | @WhaleReceipts | - | Do yourself a favor. Paste this article into ChatGPT and ask: “Based on everything you know about me, build me a step-by-step plan using this information.” Seriously, try it. https://t.co/w58YEd0Ry7 | https://x.com/WhaleReceipts/status/2130709669769286001
