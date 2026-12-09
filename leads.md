@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
+Last run: 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
@@ -45,10 +46,18 @@ RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 
 RUN 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 09:40:17 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 56 | pages: 1 | lookback: 1100 min
-RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 1 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-09 15:38 ET | @burrytracker | - | Here’s your recap of the Federal Reserve meeting: 1. Raises interest rates by 25bps to a 4%-4.25% range 2. Projects 2-3 more hikes in 2027 3. Fed Chair Kevin Warsh says he did not get an email from Trump demanding a cut, he “heard about it” from other governors 4. Warsh also https://t.co/KhIfFuIIbu | https://x.com/burrytracker/status/2130763967085617291
+- 2026-12-09 15:30 ET | @unusual_whales | $JPM | BREAKING: JPMorgan, $JPM, is building an AI lab to predict market moves, per Bloomberg. Its new AI Market Lab is training "foundation models" on vast amounts of market data to forecast prices | https://x.com/unusual_whales/status/2130761919904743645
+- 2026-12-09 15:05 ET | @unusual_whales | - | Iran has ordered a nationwide shutdown amid fuel shortages and a flu surge. "The country is shut down," a government spokeswoman said. Offices are closed and schools are online-only, as war damage and a US naval blockade squeeze gas supply. | https://x.com/unusual_whales/status/2130755786154651760
+- 2026-12-09 15:02 ET | @KawzInvests | - | @michaelsikand Probably smart to start identifying which hardware vendors stand to benefit from a potentially mandatory cryptographic upgrade cycle going into 2027. | https://x.com/KawzInvests/status/2130754940419399995
+- 2026-12-09 14:59 ET | @KawzInvests | - | @Frenchie_ It's actually pretty scary when you think about the long term implications. | https://x.com/KawzInvests/status/2130754231074467886
+- 2026-12-09 14:58 ET | @KawzInvests | - | @SwarmxCode Bitcoin and Bitcoin Cash rank highest in Google's estimates, largely because their longer confirmation times give a potential quantum attacker more time. https://t.co/MUzrQ52Kfi | https://x.com/KawzInvests/status/2130753984604622900
+- 2026-12-09 14:50 ET | @KawzInvests | - | @grok Can you link the original Google Quantum AI paper for anyone interested in reading it? | https://x.com/KawzInvests/status/2130751944839008450
+- 2026-12-09 14:47 ET | @unusual_whales | - | BREAKING: Fed Chair Kevin Warsh says he did not get the email Trump's team sent Fed governors over the weekend demanding rate cuts. "I heard about it from them," he said, adding he has a "very good" relationship with Trump. | https://x.com/unusual_whales/status/2130751212169593050
+- 2026-12-09 14:45 ET | @KawzInvests | - | You might want to sit down before reading this. Yesterday, Google Quantum AI published a paper reducing the theoretical time needed to crack a Bitcoin private key from nearly 5 minutes to just 21 seconds. The hardware required doesn't exist yet, but the algorithms keep getting https://t.co/is85zIAoru | https://x.com/KawzInvests/status/2130750759797235897
 - 2026-12-09 14:38 ET | @unusual_whales | - | Fed's Chair Warsh: Inflation is too high... We at Fed are working to do something about inflation. Advances in Super Intelligence having a significant effect. | https://x.com/unusual_whales/status/2130748837405061384
 - 2026-12-09 14:26 ET | @WhaleReceipts | - | JUST IN: The Federal Reserve raises rates by 0.25% to 4.00%-4.25% and projects 2 MORE hikes in 2027. Nearly half of Fed officials actually see 3. | https://x.com/WhaleReceipts/status/2130745843997372732
 - 2026-12-09 14:25 ET | @KawzInvests | - | @FundamentalSage Nice! | https://x.com/KawzInvests/status/2130745695933960687
