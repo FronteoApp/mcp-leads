@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
+Last run: 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
@@ -46,6 +47,12 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-09 12:33 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is up 2.1% today. Gamma exposure on NVDA is still negative. GEX is now -$86.5M, about where it was before the open, after dipping to -$130M on the opening drop. https://t.co/N4sQWl8ZQ2 | https://x.com/unusual_whales/status/2130717360793571776
+- 2026-12-09 12:12 ET | @unusual_whales | $MU | Micron, $MU, is up 10.1% today. Gamma exposure on MU has jumped with it. GEX is now $470M, up from about $80M before the open. https://t.co/Rr17MSrZtG | https://x.com/unusual_whales/status/2130712129863045559
+- 2026-12-09 12:02 ET | @WhaleReceipts | - | Do yourself a favor. Paste this article into ChatGPT and ask: “Based on everything you know about me, build me a step-by-step plan using this information.” Seriously, try it. https://t.co/w58YEd0Ry7 | https://x.com/WhaleReceipts/status/2130709669769286001
+- 2026-12-09 11:58 ET | @NoLimitGains | - | https://t.co/ky8ZXqCf05 | https://x.com/NoLimitGains/status/2130708744694632482
+- 2026-12-09 11:49 ET | @unusual_whales | - | US existing home sales plunged 14.7% from a year ago in November, to a 3.49 million annual pace, the slowest since July 2010, per NAR. The median home price slipped 0.1% to $409,400. NAR's chief economist says 2026 will be the worst year for sales since 1995. | https://x.com/unusual_whales/status/2130706287482855790
+- 2026-12-09 11:42 ET | @burrytracker | - | Sam Altman funded his college expenses playing poker CEO of OpenAI claims poker taught him about the "world and business and psychology" https://t.co/BpmzzTQKhk | https://x.com/burrytracker/status/2130704664652042541
 - 2026-12-09 11:32 ET | @unusual_whales | - | American workers are getting the smallest slice of the pie ever recorded, per Axios Their share of US output just hit 52.7%, the lowest since records began in 1947. Productivity is booming, but real pay rose just 1%. | https://x.com/unusual_whales/status/2130702009548365832
 - 2026-12-09 11:25 ET | @KawzInvests | - | @ariaradnia To 0 | https://x.com/KawzInvests/status/2130700434050318737
 - 2026-12-09 11:22 ET | @KawzInvests | - | @Frenchie_ Nice breakdown | https://x.com/KawzInvests/status/2130699514679865468
