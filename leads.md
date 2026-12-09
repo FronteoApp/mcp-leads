@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
+Last run: 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
 RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
@@ -45,6 +46,21 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-09 11:32 ET | @unusual_whales | - | American workers are getting the smallest slice of the pie ever recorded, per Axios Their share of US output just hit 52.7%, the lowest since records began in 1947. Productivity is booming, but real pay rose just 1%. | https://x.com/unusual_whales/status/2130702009548365832
+- 2026-12-09 11:25 ET | @KawzInvests | - | @ariaradnia To 0 | https://x.com/KawzInvests/status/2130700434050318737
+- 2026-12-09 11:22 ET | @KawzInvests | - | @Frenchie_ Nice breakdown | https://x.com/KawzInvests/status/2130699514679865468
+- 2026-12-09 11:19 ET | @MorningBrew | - | is that bad https://t.co/pH3zpjkoOf | https://x.com/MorningBrew/status/2130698746816238005
+- 2026-12-09 11:16 ET | @KawzInvests | - | @ariaradnia 😂😂😂 | https://x.com/KawzInvests/status/2130698221273944568
+- 2026-12-09 11:16 ET | @joinautopilot | - | Jim Cramer’s worst calls in 2026: https://t.co/H1whGCVoaX | https://x.com/joinautopilot/status/2130698087849197630
+- 2026-12-09 11:15 ET | @unusual_whales | - | Ask Claude about a stock and it starts from zero. Baseline has already done the research on 3,800 of them: pricing power, key debates, comps, bull and bear valuation. Plug it into Claude or read it directly. See more: https://t.co/xNBup3AEvM https://t.co/0SJigxGzhi | https://x.com/unusual_whales/status/2130697780519944431
+- 2026-12-09 11:04 ET | @NoLimitGains | - | We can all agree that rich people who talk nonstop about everything they bought ("hey, just got this, cost me X") are some of the WORST people on earth to talk to. Being wealthy is great, nothing wrong with it at all. But NOBODY cares what car you drive or that your new | https://x.com/NoLimitGains/status/2130695188414697767
+- 2026-12-09 11:02 ET | @joinautopilot | $MU | Breaking: Micron is skyrocketing today after CHIPS Act buyback ban expired, freeing up $35B in repurchases $MU added ~$78,000,000,000 in market cap today https://t.co/NHEUGg3cpl | https://x.com/joinautopilot/status/2130694693386371204
+- 2026-12-09 10:59 ET | @unusual_whales | - | The Bank of Canada hiked its key policy rate to 2.75% | https://x.com/unusual_whales/status/2130693704562483500
+- 2026-12-09 10:55 ET | @burrytracker | $ADBE | Breaking: Michael Burry added to Adobe He says: • $ADBE now top 4 largest positions in his portfolio • AI copycats have pressured the stock • Bearish narrative has lasted 5 years Burry still says the valuation is attractive here https://t.co/0QgBVIwGpX | https://x.com/burrytracker/status/2130692772667777487
+- 2026-12-09 10:44 ET | @joinautopilot | $COHR $CRWV $INTC $NVDA $SNPS $SPCX | Update: Nvidia’s holdings are flying today • $SNPS Synopsys: +6.3% • $CRWV CoreWeave: +5.4% • $COHR Coherent: +5.3% • $INTC Intel: +2.3% • $SPCX SpaceX: +2.1% $NVDA has stock portfolio tracked on Autopilot https://t.co/o6Mbn5OHTc | https://x.com/joinautopilot/status/2130690012266275256
+- 2026-12-09 10:43 ET | @NoLimitGains | - | @epg_trades Double the S&amp;P since launching in April. | https://x.com/NoLimitGains/status/2130689722913546686
+- 2026-12-09 10:43 ET | @unusual_whales | $SPOT | Spotify, $SPOT, to cut 5% of its workforce, sees more reductions in 2027 | https://x.com/unusual_whales/status/2130689679511200054
+- 2026-12-09 10:40 ET | @NoLimitGains | - | I find it funny that everyone calling The Assembly a scam has never even tried it. Meanwhile, the people who are actually members have nothing negative to say, and most of them are up WAY more than what they paid to get in. "If he had so much money he wouldn't be selling | https://x.com/NoLimitGains/status/2130689013660917916
 - 2026-12-09 10:36 ET | @unusual_whales | $SPX | $SPX has reversed off of a rejection of positive gamma at $7280 WhaleWatch is live now, taking GEX trades and breaking down options flow pre-FOMC! What're you watching? X: https://t.co/Fz0R4ieCqM YouTube: https://t.co/Jt67BcrFZf | https://x.com/unusual_whales/status/2130687922357842144
 - 2026-12-09 10:17 ET | @unusual_whales | - | Fourteen US sailors took their lives during Iran war, Pentagon has confirmed. Another 124 sailors on carrier groups attempted suicide in same period, per the Guardian. | https://x.com/unusual_whales/status/2130683135641657618
 - 2026-12-09 10:12 ET | @NoLimitGains | - | Told you. Those 2 stocks are now up 20.4% and 17.1%. All you had to do was join The Assembly and you would be up. Now you decide if you want to be there next time or not. https://t.co/R8iYl6WAlj https://t.co/2vUP1jxsO4 https://t.co/T3N52fxbUb | https://x.com/NoLimitGains/status/2130682106330411360
