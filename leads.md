@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
+Last run: 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
 RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
@@ -44,6 +45,14 @@ RUN 2026-12-02 16:06:06 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 
 ## Leads (newest first)
 
+- 2026-12-09 10:36 ET | @unusual_whales | $SPX | $SPX has reversed off of a rejection of positive gamma at $7280 WhaleWatch is live now, taking GEX trades and breaking down options flow pre-FOMC! What're you watching? X: https://t.co/Fz0R4ieCqM YouTube: https://t.co/Jt67BcrFZf | https://x.com/unusual_whales/status/2130687922357842144
+- 2026-12-09 10:17 ET | @unusual_whales | - | Fourteen US sailors took their lives during Iran war, Pentagon has confirmed. Another 124 sailors on carrier groups attempted suicide in same period, per the Guardian. | https://x.com/unusual_whales/status/2130683135641657618
+- 2026-12-09 10:12 ET | @NoLimitGains | - | Told you. Those 2 stocks are now up 20.4% and 17.1%. All you had to do was join The Assembly and you would be up. Now you decide if you want to be there next time or not. https://t.co/R8iYl6WAlj https://t.co/2vUP1jxsO4 https://t.co/T3N52fxbUb | https://x.com/NoLimitGains/status/2130682106330411360
+- 2026-12-09 10:08 ET | @NoLimitGains | - | @chris24eth @InTheAssembly 🫡 | https://x.com/NoLimitGains/status/2130680895505928412
+- 2026-12-09 10:03 ET | @joinautopilot | $NVDA | Breaking: NVIDIA expected to file 10-Q by 5:30 PM deadline today $NVDA https://t.co/sEdiInRWi8 | https://x.com/joinautopilot/status/2130679803628126670
+- 2026-12-09 09:58 ET | @burrytracker | - | the GOAT is retiring https://t.co/MSKs3vXEC3 https://t.co/sZmfF3fm2F | https://x.com/burrytracker/status/2130678516748255386
+- 2026-12-09 09:57 ET | @unusual_whales | - | Today's retirees get far more from the state than they ever paid in, per FT. In 1979, Americans 85+ got a net of about $20,000 a year in benefits and care. By 2024, it was about $45,000. In the UK, it roughly tripled. | https://x.com/unusual_whales/status/2130678102409834579
+- 2026-12-09 09:42 ET | @joinautopilot | $AMD $NVDA | Breaking: Jim Cramer bullish on AMD Cramer favors $AMD over $NVDA and said, “I feel very strongly that AMD should be bought” https://t.co/OJ5MqapASW | https://x.com/joinautopilot/status/2130674486508966291
 - 2026-12-09 09:37 ET | @unusual_whales | - | Households with no kids now buy more than half of all US toys. Adult-only households made up 55% of toy sales in the first half of 2026, with spending up 16%, per Circana. | https://x.com/unusual_whales/status/2130673068783907021
 - 2026-12-09 09:36 ET | @sunxliao | $CYPH $ZCSH $ZEC | Think this is a very high probability spot for a major $CYPH bounce, this should run just as hard as $ZCSH IMO. Biggest and only $ZEC ZCash treasury stock. https://t.co/DbDQuhWgwt https://t.co/iz9x1mlEON | https://x.com/sunxliao/status/2130673024747835402
 - 2026-12-09 09:31 ET | @unusual_whales | - | With FOMC on the horizon, @WhaleWatch_UW is live now! Breaking down options flow and taking trades in real time, using Unusual Whales tools! What do you want to see? https://t.co/Jt67BcrFZf | https://x.com/unusual_whales/status/2130671575355863544
