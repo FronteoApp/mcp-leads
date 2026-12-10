@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
+Last run: 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 | new: 90 | pages: 1 | lookback: 1100 min
 RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
@@ -45,10 +46,13 @@ RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 
 RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
-RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-10 11:24 ET | @unusual_whales | $AMC | Someone bought about 16,500 $AMC $4 calls expiring in March on Dec. 3, paying about $509,000 at $0.31 each. The stock was at $3.05 then, 31% below the strike. Those calls are now up over 100%. https://t.co/cq9OgYKEqK | https://x.com/unusual_whales/status/2131062384018276726
+- 2026-12-10 11:07 ET | @unusual_whales | - | China says it will "resolutely take countermeasures" if the US keeps new chip curbs in its annual defense bill. The provisions would further tighten exports of advanced chips and AI computing power to China, Beijing says. It didn't say what it would do. | https://x.com/unusual_whales/status/2131058105882644872
+- 2026-12-10 10:49 ET | @unusual_whales | $NVDA | Megaspeed says it never employed Shuwei "Sam" Shao, the Chinese CEO charged with helping it smuggle Nvidia, $NVDA, AI servers into China. It says he never had authority to act for it and is threatening to sue. Shao is believed to be in China. | https://x.com/unusual_whales/status/2131053576109596854
+- 2026-12-10 10:47 ET | @NoLimitGains | - | Bitcoin just crashed further below its 200 week moving average than at ANY point in its history. I went back through every past drop below that line, and they all point to the same thing. The 200 week moving average is bitcoin's average price over roughly the last 4 years. https://t.co/Vlvxk39FKA | https://x.com/NoLimitGains/status/2131053285440106600
 - 2026-12-10 10:30 ET | @WhaleReceipts | - | A few weeks ago Trump was calling Jensen Huang the Babe Ruth of tech and getting Nvidia to reinstate him as CEO. Today: "there are always limits on support." And Huang is back in front of Congress this week. | https://x.com/WhaleReceipts/status/2131049038245945440
 - 2026-12-10 10:29 ET | @unusual_whales | - | Trump: We are all working to have no shutdown... we'll see what happens. | https://x.com/unusual_whales/status/2131048695961678323
 - 2026-12-10 10:21 ET | @sunxliao | $LAES $SHAZ | $LAES and $SHAZ maybe? 👀 Crazy strength today... just wow... https://t.co/T5DjugBtLw | https://x.com/sunxliao/status/2131046618137051262
