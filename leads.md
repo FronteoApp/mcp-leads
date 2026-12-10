@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
+Last run: 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
@@ -45,10 +46,18 @@ RUN 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 
 RUN 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29 | pages: 1 | lookback: 1100 min
 RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
-RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-10 13:32 ET | @unusual_whales | - | Give a factory robot a part it's never seen and it needs months of programming. Instinct Robotics' AI learns it in under 10 minutes. It scans the part in 3D, plans its own path and grinds it. Already running in 4 factories. https://t.co/HmvGU4qurF | https://x.com/unusual_whales/status/2131094692125376972
+- 2026-12-10 13:26 ET | @MorningBrew | - | Quick everyone check the women’s bathroom at your work to see if there’s an alien Home planet - @StitchHQ #Sponsored https://t.co/AgvnQXPZBN | https://x.com/MorningBrew/status/2131093184197374078
+- 2026-12-10 13:23 ET | @unusual_whales | $NVDA | BREAKING: Nvidia, $NVDA, CEO Jensen Huang faces a closed-door, classified hearing with the House Intelligence Committee today on China's access to Nvidia chips and secrets, per FT Senator Elizabeth Warren says his credibility "stands as zero." | https://x.com/unusual_whales/status/2131092331281645767
+- 2026-12-10 13:10 ET | @sunxliao | $LAES $TXN | $LAES just got validated by a giant. $TXN became a customer yesterday... Seems like the whole industry got the NSA memo: move to post-quantum ASAP. Every chipmaker now has to build or buy it. $TXN just chose buy. 😅 Others are watching closely IMO. Everyone's on the same https://t.co/n1jHwvTcqY | https://x.com/sunxliao/status/2131089122014245344
+- 2026-12-10 13:07 ET | @MorningBrew | - | "Can't blame me" - Broadcom https://t.co/9yXaOcBynr | https://x.com/MorningBrew/status/2131088492927320284
+- 2026-12-10 13:06 ET | @unusual_whales | - | Citi expects the Fed to hike rates again in January, then pivot and cut 75 basis points later in 2027, in June, September and November. That would leave rates at 3.50%–3.75% by year-end. "Hawkish policy now means a dovish pivot later," Citi wrote. | https://x.com/unusual_whales/status/2131088053217456456
+- 2026-12-10 12:52 ET | @NoLimitGains | - | Of course I'm going to say The Assembly is great. It's mine lol So here's what the members say instead 👇 https://t.co/ZfpFSGSG1o | https://x.com/NoLimitGains/status/2131084631512322178
+- 2026-12-10 12:47 ET | @unusual_whales | - | Bank of America still sees two more Fed rate hikes, in January and March, taking rates to 4.50%–4.75%. It says Warsh sounded dovish, but the Fed's projections were "unabashedly hawkish." "We think the hawks will prevail." | https://x.com/unusual_whales/status/2131083271526388050
+- 2026-12-10 12:44 ET | @burrytracker | - | House of cards collapsing https://t.co/gvuGaII95r https://t.co/YV5TqMUxIw | https://x.com/burrytracker/status/2131082703600603479
 - 2026-12-10 12:33 ET | @NoLimitGains | - | If you own ANY stocks right now, read this before it’s too late. The Dow just dumped over 1,000 points and broke under 50,000. Here's what's actually going on, and the stocks I'd be buying while everyone panics: The Fed hiked yesterday and then said more hikes are probably | https://x.com/NoLimitGains/status/2131079818653667388
 - 2026-12-10 12:32 ET | @burrytracker | $NVDA | New $NVDA bull case just dropped https://t.co/rh8W4e2wEk https://t.co/L2009qM3I1 | https://x.com/burrytracker/status/2131079645613150273
 - 2026-12-10 12:29 ET | @joinautopilot | $NVDA | Breaking: Jensen Huang will work for $1 Salary as NVIDIA CEO Deal includes: • No cash bonus • No new stock awards • Annual salary reduced from $1.5M • Giving up ~$189M in unvested $NVDA https://t.co/L8TCGhia8a | https://x.com/joinautopilot/status/2131078871793738229
