@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
+Last run: 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
@@ -45,10 +46,17 @@ RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 
 RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 | new: 18 | pages: 1 | lookback: 1100 min
 RUN 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29 | pages: 1 | lookback: 1100 min
-RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-10 15:39 ET | @KawzInvests | - | @ZbynekDrab hence why I think we should place more weight on operational capacity and actual revenue rather than contracted backlog. As we're seeing, securing customer demand alone isn't enough to guarantee the financing needed to deliver that capacity... | https://x.com/KawzInvests/status/2131126738923204645
+- 2026-12-10 15:38 ET | @KawzInvests | - | @ZbynekDrab Yeah, I agree. I don't necessarily think this reduces aggregate compute capacity in the long run, but financing constraints will likely delay deployments, which has meaningful implications for project economics, revenue realization and valuation multiples etc etc | https://x.com/KawzInvests/status/2131126409263219051
+- 2026-12-10 15:23 ET | @KawzInvests | - | Elon is touching on the same point I made yesterday, but I think there's a much more interesting second order implication here. If even investment grade companies with substantial cash flows are struggling to secure financing, how much of the announced compute capacity over the https://t.co/hravlwjkER https://t.co/uAeIcw6jee | https://x.com/KawzInvests/status/2131122724252660203
+- 2026-12-10 15:20 ET | @unusual_whales | - | JUST IN: Gadi Eisenkot has become Israel's Prime Minister, replacing Netanyahu. | https://x.com/unusual_whales/status/2131121839837684129
+- 2026-12-10 15:17 ET | @burrytracker | - | Breaking: Fear &amp; Greed Index drops to “Extreme Fear” https://t.co/Ck9exWWwh2 | https://x.com/burrytracker/status/2131121197077369055
+- 2026-12-10 15:06 ET | @unusual_whales | - | BREAKING: Canada is creating its first foreign spy agency, like the CIA or MI6, and it's already operating overseas, PM Mark Carney says. It'll spy on trade, diplomacy and global politics. It comes a day after Canada unveiled a plan to cut its reliance on the US. | https://x.com/unusual_whales/status/2131118252147560815
+- 2026-12-10 14:53 ET | @sunxliao | $LAES | $LAES bullish consolidation at the purple (hourly)... if it breaks, $4+ next IMO. https://t.co/lUYVLKAnom https://t.co/UGYzk3WqcF | https://x.com/sunxliao/status/2131114993571729503
+- 2026-12-10 14:49 ET | @unusual_whales | $NVDA | BREAKING: Nvidia, $NVDA, has given back its entire Jensen Huang comeback rally. The stock is down 4.8% today at $126.39. That's right back where it was before Huang was reinstated as CEO on November 23, when shares jumped more than 30% overnight https://t.co/epDNeLL7iB | https://x.com/unusual_whales/status/2131114081134481455
 - 2026-12-10 14:26 ET | @unusual_whales | - | BREAKING: House Democrats introduced a bill to raise the federal minimum wage from $7.25 to $25 an hour within about two and a half years. The minimum wage hasn't gone up since 2009. | https://x.com/unusual_whales/status/2131108394451038633
 - 2026-12-10 14:18 ET | @NoLimitGains | - | True https://t.co/aLwmPQaju2 | https://x.com/NoLimitGains/status/2131106243553161521
 - 2026-12-10 14:16 ET | @joinautopilot | $HE | Breaking: Trump administration committed $3B in loans to upgrade Hawaii’s power grid Loan to rebuild their power plant and fund new battery system 3 stocks worth watching: • Hawaiian Electric Industries $HE *Owns the power plants and grid getting rebuilt through the loan • https://t.co/4cMytDgAHE | https://x.com/joinautopilot/status/2131105845190492507
