@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 | new: 90 | pages: 1 | lookback: 1100 min
+Last run: 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 | new: 90 | pages: 1 | lookback: 1100 min
 RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
@@ -45,10 +46,17 @@ RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 
 RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
-RUN 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-10 10:30 ET | @WhaleReceipts | - | A few weeks ago Trump was calling Jensen Huang the Babe Ruth of tech and getting Nvidia to reinstate him as CEO. Today: "there are always limits on support." And Huang is back in front of Congress this week. | https://x.com/WhaleReceipts/status/2131049038245945440
+- 2026-12-10 10:29 ET | @unusual_whales | - | Trump: We are all working to have no shutdown... we'll see what happens. | https://x.com/unusual_whales/status/2131048695961678323
+- 2026-12-10 10:21 ET | @sunxliao | $LAES $SHAZ | $LAES and $SHAZ maybe? 👀 Crazy strength today... just wow... https://t.co/T5DjugBtLw | https://x.com/sunxliao/status/2131046618137051262
+- 2026-12-10 10:18 ET | @NoLimitGains | - | BREAKING: Less than 40 hours until the US government runs out of money. Funding ends at midnight Friday. The House passed a bill to keep it open until March. The Senate still hasn't. If they don't, much of the government shuts down Saturday. | https://x.com/NoLimitGains/status/2131045898696487298
+- 2026-12-10 10:12 ET | @unusual_whales | - | TIME’s Person of the Year is Dario Amodei, the CEO of the world’s leading AI company Anthropic | https://x.com/unusual_whales/status/2131044284887630296
+- 2026-12-10 09:57 ET | @unusual_whales | - | Austin, Texas, has the worst-performing housing market of America's 50 largest metros, per Zillow. Home values are down 4.1% over the past year, and 26.7% from their 2022 peak. | https://x.com/unusual_whales/status/2131040490409587040
+- 2026-12-10 09:57 ET | @unusual_whales | - | 2027 S&amp;P 500 targets: BofA: 7,800 JPMorgan: 8,200 Consensus: 8,471 Goldman Sachs: 8,700 Morgan Stanley: 8,700 Deutsche Bank: 9,000 | https://x.com/unusual_whales/status/2131040489923084668
+- 2026-12-10 09:44 ET | @sunxliao | $LAES | $LAES plan never changed. 🫡 https://t.co/BpaPSyLxfm https://t.co/3Mg5l24a6d | https://x.com/sunxliao/status/2131037444279787906
 - 2026-12-10 09:37 ET | @unusual_whales | - | People in Britian will have 26% jump in energy bills starting January, per Ofgem. From January, the typical household will pay £2,166 a year, up from £1,723. That's £443 more, | https://x.com/unusual_whales/status/2131035456783409205
 - 2026-12-10 09:26 ET | @MorningBrew | - | Sorry brotha got no RAM https://t.co/gFW7kWnuzo | https://x.com/MorningBrew/status/2131032729160503757
 - 2026-12-10 09:17 ET | @unusual_whales | - | Deutsche Bank sees the S&amp;P 500 hitting 9,000 by the end of 2027, a 25% rally, tied for the most bullish call on Wall Street. Strategist Binky Chadha says the tech selloff should fade within 6 to 8 weeks, with earnings up 19% next year. | https://x.com/unusual_whales/status/2131030423790596149
