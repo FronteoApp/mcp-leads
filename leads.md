@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
+Last run: 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 | new: 90 | pages: 1 | lookback: 1100 min
@@ -45,10 +46,20 @@ RUN 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29
 RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
-RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-10 12:33 ET | @NoLimitGains | - | If you own ANY stocks right now, read this before it’s too late. The Dow just dumped over 1,000 points and broke under 50,000. Here's what's actually going on, and the stocks I'd be buying while everyone panics: The Fed hiked yesterday and then said more hikes are probably | https://x.com/NoLimitGains/status/2131079818653667388
+- 2026-12-10 12:32 ET | @burrytracker | $NVDA | New $NVDA bull case just dropped https://t.co/rh8W4e2wEk https://t.co/L2009qM3I1 | https://x.com/burrytracker/status/2131079645613150273
+- 2026-12-10 12:29 ET | @joinautopilot | $NVDA | Breaking: Jensen Huang will work for $1 Salary as NVIDIA CEO Deal includes: • No cash bonus • No new stock awards • Annual salary reduced from $1.5M • Giving up ~$189M in unvested $NVDA https://t.co/L8TCGhia8a | https://x.com/joinautopilot/status/2131078871793738229
+- 2026-12-10 12:24 ET | @burrytracker | - | Michael Burry talks Birkenstock being down -22% "Let's Chat about Birkenstock. Getting taken to the cleaners today. North America is the problem, the US in particular. But the company controls its supply chain, owns its factories, and can adjust quickly. The company books https://t.co/sePz9yMH7x | https://x.com/burrytracker/status/2131077629596066300
+- 2026-12-10 12:24 ET | @unusual_whales | - | UBS now sees a much higher risk the Fed hikes rates again in January, with a second hike in the first half of 2027. It comes after the Fed raised rates to 4.00%–4.25%, and 17 of 18 officials see rates at 4.63% or higher by the end of 2027. | https://x.com/unusual_whales/status/2131077483491721655
+- 2026-12-10 12:18 ET | @joinautopilot | $AVGO | Breaking: Jim Cramer calls Broadcom “amazing” Cramer says “Broadcom. Amazing.” $AVGO https://t.co/exJYHUthkj | https://x.com/joinautopilot/status/2131076114647003253
+- 2026-12-10 12:13 ET | @joinautopilot | $BIRK $DECK $FISV $LULU $MOH $QXO | Michael Burry's holdings are getting hit hard today • Birkenstock $BIRK: -22.0% • QXO $QXO: -5.9% • Lululemon $LULU: -5.5% • Deckers $DECK: -5.2% • Molina Healthcare $MOH: -4.1% • Fiserv $FISV: -4.1% 10 of his long positions are down 2% or more today https://t.co/JUnmdhN7gA | https://x.com/joinautopilot/status/2131074871811793106
+- 2026-12-10 11:58 ET | @unusual_whales | $GME | Traders keep piling into GameStop, $GME, $35 calls expiring in March. Open interest has exploded from 3,549 contracts on Dec. 1 to 92,152 today, with over $10 million in premium traded. Today alone: 20,588 contracts, $1.26 million, mostly at the ask. https://t.co/VLBJFHRIYy | https://x.com/unusual_whales/status/2131070940238987457
+- 2026-12-10 11:56 ET | @MorningBrew | - | market update: https://t.co/Gh80pJ82io | https://x.com/MorningBrew/status/2131070483072266322
+- 2026-12-10 11:44 ET | @joinautopilot | - | Biggest IPOs in 2026 performed: https://t.co/j2JkiW9jKv | https://x.com/joinautopilot/status/2131067481204588618
+- 2026-12-10 11:41 ET | @unusual_whales | - | BREAKING: US Cyber Command, the military's own cyberwarfare unit, was recently hacked by a foreign adversary, per NBC. | https://x.com/unusual_whales/status/2131066806530142535
 - 2026-12-10 11:24 ET | @unusual_whales | $AMC | Someone bought about 16,500 $AMC $4 calls expiring in March on Dec. 3, paying about $509,000 at $0.31 each. The stock was at $3.05 then, 31% below the strike. Those calls are now up over 100%. https://t.co/cq9OgYKEqK | https://x.com/unusual_whales/status/2131062384018276726
 - 2026-12-10 11:07 ET | @unusual_whales | - | China says it will "resolutely take countermeasures" if the US keeps new chip curbs in its annual defense bill. The provisions would further tighten exports of advanced chips and AI computing power to China, Beijing says. It didn't say what it would do. | https://x.com/unusual_whales/status/2131058105882644872
 - 2026-12-10 10:49 ET | @unusual_whales | $NVDA | Megaspeed says it never employed Shuwei "Sam" Shao, the Chinese CEO charged with helping it smuggle Nvidia, $NVDA, AI servers into China. It says he never had authority to act for it and is threatening to sue. Shao is believed to be in China. | https://x.com/unusual_whales/status/2131053576109596854
