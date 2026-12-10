@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
+Last run: 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
@@ -45,10 +46,12 @@ RUN 2026-12-03 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 23 
 RUN 2026-12-03 12:40:22 ET | trigger: workflow_dispatch | status: ok | read: 25 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 29 | new: 20 | pages: 1 | lookback: 90 min
 RUN 2026-12-03 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 19 | pages: 1 | lookback: 90 min
-RUN 2026-12-03 09:40:17 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 56 | pages: 1 | lookback: 1100 min
 
 ## Leads (newest first)
 
+- 2026-12-09 22:58 ET | @unusual_whales | - | The Trump administration has finalized a rule that lets 401(k) plans add private equity, private credit and crypto. Read more: https://t.co/c72buCDkBG | https://x.com/unusual_whales/status/2130874647000527237
+- 2026-12-09 22:31 ET | @unusual_whales | - | Mayor Mamdani wants to raise New York City's income tax on people earning over $1 million, up to 6.876% at the top. Read more: https://t.co/jsthDHh042 | https://x.com/unusual_whales/status/2130867852387463437
+- 2026-12-09 22:01 ET | @burrytracker | - | Give me what Deutsche Bank having https://t.co/Ph2ckwBeC5 | https://x.com/burrytracker/status/2130860435238781277
 - 2026-12-09 15:38 ET | @burrytracker | - | Here’s your recap of the Federal Reserve meeting: 1. Raises interest rates by 25bps to a 4%-4.25% range 2. Projects 2-3 more hikes in 2027 3. Fed Chair Kevin Warsh says he did not get an email from Trump demanding a cut, he “heard about it” from other governors 4. Warsh also https://t.co/KhIfFuIIbu | https://x.com/burrytracker/status/2130763967085617291
 - 2026-12-09 15:30 ET | @unusual_whales | $JPM | BREAKING: JPMorgan, $JPM, is building an AI lab to predict market moves, per Bloomberg. Its new AI Market Lab is training "foundation models" on vast amounts of market data to forecast prices | https://x.com/unusual_whales/status/2130761919904743645
 - 2026-12-09 15:05 ET | @unusual_whales | - | Iran has ordered a nationwide shutdown amid fuel shortages and a flu surge. "The country is shut down," a government spokeswoman said. Offices are closed and schools are online-only, as war damage and a US naval blockade squeeze gas supply. | https://x.com/unusual_whales/status/2130755786154651760
