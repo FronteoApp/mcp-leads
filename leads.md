@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
+Last run: 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
@@ -45,10 +46,21 @@ RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 
 RUN 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 | new: 18 | pages: 1 | lookback: 1100 min
 RUN 2026-12-04 05:25:19 ET | trigger: schedule | status: ok | read: 87 | new: 29 | pages: 1 | lookback: 1100 min
 RUN 2026-12-03 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 6 | pages: 1 | lookback: 90 min
-RUN 2026-12-03 14:55:19 ET | trigger: schedule | status: ok | read: 13 | new: 0 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-10 14:26 ET | @unusual_whales | - | BREAKING: House Democrats introduced a bill to raise the federal minimum wage from $7.25 to $25 an hour within about two and a half years. The minimum wage hasn't gone up since 2009. | https://x.com/unusual_whales/status/2131108394451038633
+- 2026-12-10 14:18 ET | @NoLimitGains | - | True https://t.co/aLwmPQaju2 | https://x.com/NoLimitGains/status/2131106243553161521
+- 2026-12-10 14:16 ET | @joinautopilot | $HE | Breaking: Trump administration committed $3B in loans to upgrade Hawaii’s power grid Loan to rebuild their power plant and fund new battery system 3 stocks worth watching: • Hawaiian Electric Industries $HE *Owns the power plants and grid getting rebuilt through the loan • https://t.co/4cMytDgAHE | https://x.com/joinautopilot/status/2131105845190492507
+- 2026-12-10 14:13 ET | @unusual_whales | - | BREAKING: Trump has said: The Federal Reserve Board just drove down the stock market 1500 points, or $2.3 trillion | https://x.com/unusual_whales/status/2131105149368336582
+- 2026-12-10 14:12 ET | @unusual_whales | $SUI | Sui, $SUI, just switched on post-quantum signatures on its mainnet, using ML-DSA-65, a NIST-standard scheme. All eyes on the Sui PQ roadmap https://t.co/I6Aq54QDDn | https://x.com/unusual_whales/status/2131104794727383218
+- 2026-12-10 14:08 ET | @KawzInvests | - | @iamfabian BILL!!! | https://x.com/KawzInvests/status/2131103889592037511
+- 2026-12-10 14:06 ET | @KawzInvests | - | Interesting... https://t.co/XSDcoGMRQw | https://x.com/KawzInvests/status/2131103392860643342
+- 2026-12-10 14:01 ET | @unusual_whales | - | Representative Maxine Waters, 88, says that her "career will be over when I die." She said she will not step down from Congress. She said it minutes after winning the top Democratic spot on the House Financial Services Committee again. | https://x.com/unusual_whales/status/2131101894626234498
+- 2026-12-10 14:00 ET | @MorningBrew | - | @TeamCrafters_fb Thank you for your service 🫡 | https://x.com/MorningBrew/status/2131101866930974950
+- 2026-12-10 13:48 ET | @unusual_whales | $NVDA | BREAKING: Jensen Huang to admit 'Nvidia, $NVDA, chips have been diverted to China' before House Intelligence Committee, per NYP | https://x.com/unusual_whales/status/2131098815222731253
+- 2026-12-10 13:41 ET | @unusual_whales | - | FIFA won't award its peace prize this year after the backlash over giving it to Trump, per the Guardian. He remains its only winner. A decision on the prize's future has been pushed to 2027, and it may be reworked as a football-only award. | https://x.com/unusual_whales/status/2131096861087805577
+- 2026-12-10 13:40 ET | @NoLimitGains | - | 2008 was mortgages. 2026 could be AI. And the numbers are honestly SCARY. I'll show you exactly why. Back then banks gave home loans to people who could never pay them back. Everyone said houses only go up. They didn't. Now it's the biggest tech companies on earth borrowing | https://x.com/NoLimitGains/status/2131096678585217047
 - 2026-12-10 13:32 ET | @unusual_whales | - | Give a factory robot a part it's never seen and it needs months of programming. Instinct Robotics' AI learns it in under 10 minutes. It scans the part in 3D, plans its own path and grinds it. Already running in 4 factories. https://t.co/HmvGU4qurF | https://x.com/unusual_whales/status/2131094692125376972
 - 2026-12-10 13:26 ET | @MorningBrew | - | Quick everyone check the women’s bathroom at your work to see if there’s an alien Home planet - @StitchHQ #Sponsored https://t.co/AgvnQXPZBN | https://x.com/MorningBrew/status/2131093184197374078
 - 2026-12-10 13:23 ET | @unusual_whales | $NVDA | BREAKING: Nvidia, $NVDA, CEO Jensen Huang faces a closed-door, classified hearing with the House Intelligence Committee today on China's access to Nvidia chips and secrets, per FT Senator Elizabeth Warren says his credibility "stands as zero." | https://x.com/unusual_whales/status/2131092331281645767
