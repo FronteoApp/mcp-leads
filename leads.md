@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 12 | pages: 1 | lookback: 90 min
+Last run: 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
@@ -45,10 +46,13 @@ RUN 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192
 RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
-RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-11 13:33 ET | @unusual_whales | - | Texas just bought $500 million in gold bars with its rainy day fund, per Bloomberg. Comptroller Don Huffines: "I don't trust US fiat currency, and neither should anyone else. Texas needs insurance, and this gold will help protect Texans as the currency is debased." | https://x.com/unusual_whales/status/2131457235783999590
+- 2026-12-11 13:25 ET | @unusual_whales | - | JUST IN: The Senate has advanced a stripped-down temporary spending measure to keep the US government open | https://x.com/unusual_whales/status/2131455410024689708
+- 2026-12-11 13:14 ET | @unusual_whales | - | Elon Musk is reportedly planning a 64-foot wall around his Mississippi data center to quiet neighbors' noise complaints, per WSJ | https://x.com/unusual_whales/status/2131452454210285657
+- 2026-12-11 12:52 ET | @unusual_whales | $NVDA | Nvidia's, $NVDA, Jensen Huang "was focused on one thing: cash over country," Rep. Josh Gottheimer says, after Huang's chip-export testimony before Congress. | https://x.com/unusual_whales/status/2131446917699604745
 - 2026-12-11 12:32 ET | @unusual_whales | - | You can learn more and start trading 7 days a week here: https://t.co/y5VZjp9bdy New customers only. Deposit at least $5,000 in net deposits within 30 days of opening your account. The $250 bonus is credited after 90 days, and the funds must stay in your account for one year to | https://x.com/unusual_whales/status/2131441923034648993
 - 2026-12-11 12:30 ET | @unusual_whales | - | Clear Street is LIVE on day one of 24/7 trading for stocks, ETFs, and ADRs. No more waiting for Monday to act on weekend news. They’ve also got an offer for Unusual Whales audience; open an account using the link below and fund it with $5,000 or more to be eligible for a $250 https://t.co/WK6qmecJsI | https://x.com/unusual_whales/status/2131441568754405504
 - 2026-12-11 12:17 ET | @unusual_whales | - | BREAKING: Trend-following funds are short US stocks and will keep selling unless the S&amp;P 500 climbs above 7,400, per Wells Fargo. They dumped $4 billion of US stocks last week while buying $19 billion of European stocks. | https://x.com/unusual_whales/status/2131438109745135831
