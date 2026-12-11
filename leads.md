@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
+Last run: 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
@@ -45,10 +46,19 @@ RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 
 RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
-RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-11 11:39 ET | @unusual_whales | - | BREAKING: Four Senate Democrats are probing how at least $300 million TikTok paid to settle a children's privacy suit ended up funding Trump's proposed triumphal arch in DC, per Reuters. "The United States Treasury is not a slush fund for the president," they wrote. | https://x.com/unusual_whales/status/2131428546677551362
+- 2026-12-11 11:21 ET | @unusual_whales | $NVDA | Congress is widening its Nvidia, $NVDA, probe to the Trump administration's handling of chip exports to China, per WSJ. | https://x.com/unusual_whales/status/2131424016925958593
+- 2026-12-11 11:20 ET | @joinautopilot | $ANT | Breaking: Anthropic Co-Founder gifts $ANT to every American child born between 2022-2026 through Trump Accounts https://t.co/lT4enCueJy https://t.co/AXKXeQr9q3 | https://x.com/joinautopilot/status/2131423864987263459
+- 2026-12-11 11:20 ET | @sunxliao | - | @NathanLeverette Yes daily, you are right 🫡 | https://x.com/sunxliao/status/2131423819080618222
+- 2026-12-11 11:11 ET | @joinautopilot | $NVDA | NVIDIA ($NVDA) Monthly Closes Beginning of year (Q3 FY26): • Revenue: $57.0B • Net income: $31.9B • Data Center revenue: $51.2B • Gross margin: 73.4% Current (Q3 FY27): • Revenue: $115.8B • Net income: $65.3B • Data Center revenue: $107.6B • Gross margin: 74.8% https://t.co/aqBL3XF3sK | https://x.com/joinautopilot/status/2131421742421656005
+- 2026-12-11 11:06 ET | @sunxliao | $NUAI | $NUAI would love to see a bounce off the 4H gold zone today... watching closely! https://t.co/CBsbIiytCS | https://x.com/sunxliao/status/2131420345832001559
+- 2026-12-11 11:04 ET | @unusual_whales | $NVDA | BREAKING: Representative Maxine Waters is asking the SEC to investigate Nvidia's, $NVDA, decision to reinstate Jensen Huang as CEO, per WSJ. In a letter, she raises concerns about Trump's role in Huang's return, and about Trump owning Nvidia stock. | https://x.com/unusual_whales/status/2131419740086087796
+- 2026-12-11 10:53 ET | @burrytracker | - | https://t.co/Bq65yWyfDN https://t.co/6bK3iVhcgG | https://x.com/burrytracker/status/2131417218692907316
+- 2026-12-11 10:49 ET | @unusual_whales | - | Texas' grid operator has reportedly thrown out 18 data center projects that couldn't prove financing or land ownership, per Bloomberg. It follows Governor Abbott's freeze on new data center grid hookups pending an audit. Requests total about 474 gigawatts. | https://x.com/unusual_whales/status/2131415963908358570
+- 2026-12-11 10:43 ET | @burrytracker | - | @NotTomBrown @_vltn Amazing! | https://x.com/burrytracker/status/2131414556328993252
 - 2026-12-11 10:32 ET | @unusual_whales | $GS | Goldman Sachs, $GS, is weighing cutting junior banker hiring by at least 10% as AI makes bankers more productive, per Bloomberg. That means fewer hires from rivals and fewer 2028 summer intern spots. | https://x.com/unusual_whales/status/2131411824700776803
 - 2026-12-11 10:26 ET | @joinautopilot | $GME | Breaking: GameStop crashes -10% after filing to sell up to 600,000,000 new shares $GME lost ~$1,300,000,000 market cap today https://t.co/bhNrWoU56N | https://x.com/joinautopilot/status/2131410182395609152
 - 2026-12-11 10:24 ET | @NoLimitGains | - | Very true https://t.co/DT2tERQNnq | https://x.com/NoLimitGains/status/2131409725401018466
