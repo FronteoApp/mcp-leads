@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
+Last run: 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
 RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
@@ -45,10 +46,16 @@ RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 
 RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
-RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-11 10:32 ET | @unusual_whales | $GS | Goldman Sachs, $GS, is weighing cutting junior banker hiring by at least 10% as AI makes bankers more productive, per Bloomberg. That means fewer hires from rivals and fewer 2028 summer intern spots. | https://x.com/unusual_whales/status/2131411824700776803
+- 2026-12-11 10:26 ET | @joinautopilot | $GME | Breaking: GameStop crashes -10% after filing to sell up to 600,000,000 new shares $GME lost ~$1,300,000,000 market cap today https://t.co/bhNrWoU56N | https://x.com/joinautopilot/status/2131410182395609152
+- 2026-12-11 10:24 ET | @NoLimitGains | - | Very true https://t.co/DT2tERQNnq | https://x.com/NoLimitGains/status/2131409725401018466
+- 2026-12-11 10:17 ET | @unusual_whales | - | US racks up $587 billion deficit for first two months of fiscal 2027, per Reuters | https://x.com/unusual_whales/status/2131407911049904259
+- 2026-12-11 10:10 ET | @burrytracker | $PFG | One of America’s largest 401(k) providers has now been offline for 9 days Principal Financial says it took systems offline after detecting “suspicious activity” • Users unable to access their accounts or loans • $PFG is down ~7% today • Principal manages $785B in AUM and https://t.co/rMtr1te5vn | https://x.com/burrytracker/status/2131406247949644084
+- 2026-12-11 09:57 ET | @unusual_whales | - | About 1 in 11 US adults is now a millionaire, per UBS. That's 23.6 million Americans, more than 40% of the world's millionaires. The US added over 440,000 new millionaires in 2025, about 1,200 a day. Home equity and 401(k)s are included in the count. | https://x.com/unusual_whales/status/2131402877792846110
+- 2026-12-11 09:54 ET | @NoLimitGains | - | Obviously I think The Assembly is great. I BUILT it lol So don't take my word for it. Here's what the people inside actually say 👇 https://t.co/cqNPjxuAeU | https://x.com/NoLimitGains/status/2131402332323840232
 - 2026-12-11 09:37 ET | @unusual_whales | - | The US has 5,159 data centers, more than the next 9 countries combined, per Data Center Map. That's 38.5% of the world's 13,384, including planned and under-construction sites. Next: UK at 608, Germany at 583 and China at 488. Virginia alone has 728. | https://x.com/unusual_whales/status/2131397844456362122
 - 2026-12-11 09:21 ET | @joinautopilot | - | Big banking stocks in 2026: https://t.co/zk0E281ZzE | https://x.com/joinautopilot/status/2131394027668836800
 - 2026-12-11 09:17 ET | @unusual_whales | - | Average 401(k) balances fell 2% to $152,500 last quarter, and IRAs fell 1% to $142,261, per Fidelity. Hardship withdrawals rose to 2.17% of workers, and 19.6% now have an outstanding 401(k) loan. Both balances hit records just a quarter earlier. | https://x.com/unusual_whales/status/2131392811417342285
