@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
+Last run: 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
@@ -45,10 +46,15 @@ RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 
 RUN 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192 | new: 187 | pages: 2 | lookback: 4000 min
 RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
-RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-11 14:38 ET | @unusual_whales | - | JUST IN: Stripe, Revolut and Ramp pre-IPO trading is now live on Polymarket. These new markets give global traders access to private fintech valuations that have historically been largely limited to VCs, institutions and accredited investors. https://t.co/NhVKtPZOr2 | https://x.com/unusual_whales/status/2131473630655861054
+- 2026-12-11 14:16 ET | @sunxliao | $MU | $MU monthly triple pink played out and it refuses to break the gold zone... watch for a bounce here. https://t.co/lmqHlf7bnd | https://x.com/sunxliao/status/2131468209782133035
+- 2026-12-11 14:16 ET | @unusual_whales | - | BREAKING: Anthropic says the risk of AI causing catastrophic harm has risen since August, based on its latest internal model. It now rates the risk from AI automating AI research "uncertain," up from "low." | https://x.com/unusual_whales/status/2131468056954273833
+- 2026-12-11 14:05 ET | @KawzInvests | $IBM | @BlackPantherCap Yeah, I should’ve worded that better. I meant government agencies and major banks are now “dead serious” about PQC adoption, as $IBM’s CEO put it. | https://x.com/KawzInvests/status/2131465475666153821
+- 2026-12-11 13:57 ET | @unusual_whales | - | Ed Yardeni thinks the bottom is in. He calls Thursday's selloff capitulation and says stocks will hold their November 20 lows: "Capitulation selloffs usually make bottoms, and so does widespread bearishness." | https://x.com/unusual_whales/status/2131463275443576974
+- 2026-12-11 13:41 ET | @sunxliao | $AGLT | $AGLT can't forget about robotics... Some resistance up ahead, but probably goes higher. https://t.co/xsBsIBkmHK | https://x.com/sunxliao/status/2131459344407666873
 - 2026-12-11 13:33 ET | @unusual_whales | - | Texas just bought $500 million in gold bars with its rainy day fund, per Bloomberg. Comptroller Don Huffines: "I don't trust US fiat currency, and neither should anyone else. Texas needs insurance, and this gold will help protect Texans as the currency is debased." | https://x.com/unusual_whales/status/2131457235783999590
 - 2026-12-11 13:25 ET | @unusual_whales | - | JUST IN: The Senate has advanced a stripped-down temporary spending measure to keep the US government open | https://x.com/unusual_whales/status/2131455410024689708
 - 2026-12-11 13:14 ET | @unusual_whales | - | Elon Musk is reportedly planning a 64-foot wall around his Mississippi data center to quiet neighbors' noise complaints, per WSJ | https://x.com/unusual_whales/status/2131452454210285657
