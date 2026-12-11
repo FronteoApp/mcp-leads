@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
+Last run: 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
 
 ## Run log (newest first)
 
+RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
 RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
@@ -45,10 +46,30 @@ RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 
 RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 17 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 10:40:18 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 12 | pages: 1 | lookback: 90 min
-RUN 2026-12-04 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 49 | new: 18 | pages: 1 | lookback: 1100 min
 
 ## Leads (newest first)
 
+- 2026-12-11 09:37 ET | @unusual_whales | - | The US has 5,159 data centers, more than the next 9 countries combined, per Data Center Map. That's 38.5% of the world's 13,384, including planned and under-construction sites. Next: UK at 608, Germany at 583 and China at 488. Virginia alone has 728. | https://x.com/unusual_whales/status/2131397844456362122
+- 2026-12-11 09:21 ET | @joinautopilot | - | Big banking stocks in 2026: https://t.co/zk0E281ZzE | https://x.com/joinautopilot/status/2131394027668836800
+- 2026-12-11 09:17 ET | @unusual_whales | - | Average 401(k) balances fell 2% to $152,500 last quarter, and IRAs fell 1% to $142,261, per Fidelity. Hardship withdrawals rose to 2.17% of workers, and 19.6% now have an outstanding 401(k) loan. Both balances hit records just a quarter earlier. | https://x.com/unusual_whales/status/2131392811417342285
+- 2026-12-11 09:12 ET | @NoLimitGains | - | Would you buy a house at 7.23%? That's the average 30-year mortgage rate in the US right now. A full point higher than a year ago. And the Fed still wants 2 more hikes next year… | https://x.com/NoLimitGains/status/2131391655273996781
+- 2026-12-11 09:03 ET | @NoLimitGains | - | REMEMBER THIS TWEET https://t.co/eEuuVFLMFi | https://x.com/NoLimitGains/status/2131389503021760918
+- 2026-12-11 08:57 ET | @unusual_whales | - | Remote workers get the job done, but workplace culture is shifting from "we" to "me," per WSJ. In a study of about 760 workers, helping colleagues and mentoring new hires faded. At one team, new hires took 3 months longer to get up to speed. | https://x.com/unusual_whales/status/2131387778235568322
+- 2026-12-11 08:37 ET | @unusual_whales | - | Fewer than two-thirds of US newborns are getting the hepatitis B shot at birth, per a study in NEJM Evidence. The rate fell to 65.6% in the first half of 2026, down from about 80% in 2022. | https://x.com/unusual_whales/status/2131382745041453227
+- 2026-12-11 08:17 ET | @unusual_whales | - | Google wants to turn your life into a never-ending AI TV show, per 404 Media. A new patent describes "My Channel," a 24/7 stream starring you, built from your YouTube history, photos and even your voice, with ads stitched into every episode. | https://x.com/unusual_whales/status/2131377712006934812
+- 2026-12-11 07:57 ET | @unusual_whales | - | 63% of working-age Americans put groceries on a credit card last year, per the Urban Institute. More than 1 in 4 couldn't pay it off in full, and 8.7% missed minimum payments, up from 7.1% two years earlier. Food prices are up 32% in five years. | https://x.com/unusual_whales/status/2131372678636576901
+- 2026-12-11 07:37 ET | @unusual_whales | - | Pensioners now have higher living standards than working-age people, per FT. In the UK and US, the 60+ consume more per person than any other age group. Under-30s have fallen furthest behind. | https://x.com/unusual_whales/status/2131367645522075817
+- 2026-12-11 07:22 ET | @NoLimitGains | - | Bitcoin isn't "undervalued". It probably never will be, same as gold. But look at the replies under this. Hundreds of sheep all agreeing it's going to ZERO. This is EXACTLY what I keep saying. When everyone agrees something is dead, most of them already sold. And when everyone https://t.co/Z3Tf1Sm0nv | https://x.com/NoLimitGains/status/2131364017532756153
+- 2026-12-11 07:17 ET | @unusual_whales | - | Pension spending has exploded in parts of Europe, per FT. Italy now spends about 16% of GDP on public pensions, France about 14% and Spain about 12%, double its level in 1980. | https://x.com/unusual_whales/status/2131362612478878096
+- 2026-12-11 06:57 ET | @unusual_whales | - | BREAKING: Nancy Pelosi voted against both stock trading bans in the House on Wednesday, per SFGate. She opposed Luna's broader ban, which failed, and Steil's, which passed 296-126. | https://x.com/unusual_whales/status/2131357579091779987
+- 2026-12-11 06:24 ET | @WhaleReceipts | - | この精度は、常軌を逸している……。 本気で稼ぎたいのなら、この人物に注目しておくべきだ。 https://t.co/1aBmI0DnVI | https://x.com/WhaleReceipts/status/2131349428481274020
+- 2026-12-11 05:57 ET | @NoLimitGains | - | The Fed thinks it can pull off a second round of hikes without a recession. They tried that in the 80s and the 90s. A recession followed BOTH times. https://t.co/Jbl0w38tQB | https://x.com/NoLimitGains/status/2131342594726887653
+- 2026-12-11 04:57 ET | @NoLimitGains | - | This guy is an absolute fucking joke. "I'm 100% out of crypto." A few days later: "I save selected crypto." https://t.co/6x5G8yxTLy https://t.co/aiQvuoIDsm | https://x.com/NoLimitGains/status/2131327610604921203
+- 2026-12-11 04:05 ET | @NoLimitGains | - | Social media RUINED investing. A study of 29,000 finance influencers found that more than half of them would make you LOSE money if you followed them. And they had the most followers. Check this out: The researchers called them "antiskilled". Following their picks lost about | https://x.com/NoLimitGains/status/2131314391647682630
+- 2026-12-11 03:48 ET | @WhaleReceipts | $MELI | $MELI insiders only buy when the stock crashes... 2020: COVID 2022: US inflation hits 9.1% 2026: right now A director just bought $5 MILLION worth of shares this week. https://t.co/PXEUzOHMuo | https://x.com/WhaleReceipts/status/2131310118675640436
+- 2026-12-11 03:27 ET | @NoLimitGains | - | Every time you panic on a red day, someone richer is buying what you just sold. You know that, right? | https://x.com/NoLimitGains/status/2131304752210477441
+- 2026-12-11 02:33 ET | @NoLimitGains | - | Honestly, I find it funny that when I post something that goes against most people's opinions, it's always the same thing. They hate in the replies, then a few weeks or months go by, my prediction comes true, and the people who hated are nowhere to be found. Completely gone. | https://x.com/NoLimitGains/status/2131291258496655612
+- 2026-12-11 02:06 ET | @NoLimitGains | - | Remember when everyone called me stupid for this? Yeah. Not so stupid now huh? Retail keeps losing money for the same reasons I keep explaining. The people who actually listened are doing just fine. So am I. https://t.co/ZqfOVJe3aP | https://x.com/NoLimitGains/status/2131284551527764386
 - 2026-12-11 01:18 ET | @NoLimitGains | - | A 27 year old unemployed guy in Japan made $17 MILLION because a bank employee made a typo. And that's not even the craziest part… He started with $13,600 he saved from part-time jobs. Here's how he turned it into an estimated $150M: His name is Takashi Kotegawa. Online he https://t.co/NY9EnovhFZ | https://x.com/NoLimitGains/status/2131272497517474245
 - 2026-12-11 00:58 ET | @unusual_whales | - | Adults without kids at home now account for 55% of US toy sales, and their spending rose 16% in the first half of 2026. Read more: https://t.co/p5UkDJHwYU | https://x.com/unusual_whales/status/2131267233703678385
 - 2026-12-11 00:31 ET | @unusual_whales | - | Navy figures given to Senator Duckworth's office show 14 sailors died by suicide and 124 attempted it across the carrier groups since the war began. Read more: https://t.co/Vo1U9nWtAy | https://x.com/unusual_whales/status/2131260439191568555
