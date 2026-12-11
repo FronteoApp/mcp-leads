@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
+Last run: 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 12 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
@@ -45,10 +46,21 @@ RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 |
 RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-04 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 90 min
-RUN 2026-12-04 12:40:18 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 4 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-11 12:32 ET | @unusual_whales | - | You can learn more and start trading 7 days a week here: https://t.co/y5VZjp9bdy New customers only. Deposit at least $5,000 in net deposits within 30 days of opening your account. The $250 bonus is credited after 90 days, and the funds must stay in your account for one year to | https://x.com/unusual_whales/status/2131441923034648993
+- 2026-12-11 12:30 ET | @unusual_whales | - | Clear Street is LIVE on day one of 24/7 trading for stocks, ETFs, and ADRs. No more waiting for Monday to act on weekend news. They’ve also got an offer for Unusual Whales audience; open an account using the link below and fund it with $5,000 or more to be eligible for a $250 https://t.co/WK6qmecJsI | https://x.com/unusual_whales/status/2131441568754405504
+- 2026-12-11 12:17 ET | @unusual_whales | - | BREAKING: Trend-following funds are short US stocks and will keep selling unless the S&amp;P 500 climbs above 7,400, per Wells Fargo. They dumped $4 billion of US stocks last week while buying $19 billion of European stocks. | https://x.com/unusual_whales/status/2131438109745135831
+- 2026-12-11 12:15 ET | @MorningBrew | - | Fox Sports, which finished 2nd in the bidding, blasted the move to put the event behind a streaming paywall: We are disappointed by the decision, as we firmly believe that when you’re entrusted with a global event as special as the FIFA World Cup, your job is to leave it better https://t.co/DAWyjk5Fb3 https://t.co/ShzqrTyxSp | https://x.com/MorningBrew/status/2131437818182242701
+- 2026-12-11 12:10 ET | @unusual_whales | - | JUST IN: Trump says Putin agreed to a holiday ceasefire in Ukraine on December 31-January 2nd. | https://x.com/unusual_whales/status/2131436436151001347
+- 2026-12-11 12:03 ET | @unusual_whales | - | Independent restaurants are shrinking. Since 2021, the US has lost more than 35,000 independent restaurants, about 8% of them, per Technomic. Median pre-tax margin at a full-service restaurant: 4.0% in 2019. 2.8% in 2025. https://t.co/IyiHsH8FoT https://t.co/mkKq4KQKbC | https://x.com/unusual_whales/status/2131434822405071139
+- 2026-12-11 11:56 ET | @MorningBrew | - | https://t.co/Od6YZ6fezf https://t.co/lJOAsc4TMl | https://x.com/MorningBrew/status/2131433026773246237
+- 2026-12-11 11:56 ET | @unusual_whales | - | Bill Gates says AI will drive a wave of cyberattacks next year: "In the next year, the amount of cyberattacks will be at a heightened level. There'll be something happening every week." He warned companies could lose sensitive data or be forced to shut down. | https://x.com/unusual_whales/status/2131432824901140499
+- 2026-12-11 11:47 ET | @NoLimitGains | - | This is the most important post you'll read before 2027. I went through 18 of the BIGGEST bank outlooks to find out exactly where the big money plans to invest next year... and the one asset JPMorgan put at the TOP of its return forecasts for the first time ever. Goldman, https://t.co/5X3nfGROwL | https://x.com/NoLimitGains/status/2131430779515175223
+- 2026-12-11 11:47 ET | @burrytracker | $CRWD | Update: It’s been 3 days since Michael Burry shorted Crowdstrike $CRWD It’s down -7% since https://t.co/wl5Bf4uD4d | https://x.com/burrytracker/status/2131430661118697834
+- 2026-12-11 11:43 ET | @MorningBrew | - | More here, from the New York Post: https://t.co/YX2XQlNLds | https://x.com/MorningBrew/status/2131429782571393218
+- 2026-12-11 11:43 ET | @MorningBrew | - | Netflix has reportedly won the battle for the rights to the 2030 AND 2034 FIFA World Cups The deal is rumored to be for between $3.75 billion and $4 billion It is the first time the tournament will be behind a streaming paywall https://t.co/OX7VK2XgT8 | https://x.com/MorningBrew/status/2131429677101433173
 - 2026-12-11 11:39 ET | @unusual_whales | - | BREAKING: Four Senate Democrats are probing how at least $300 million TikTok paid to settle a children's privacy suit ended up funding Trump's proposed triumphal arch in DC, per Reuters. "The United States Treasury is not a slush fund for the president," they wrote. | https://x.com/unusual_whales/status/2131428546677551362
 - 2026-12-11 11:21 ET | @unusual_whales | $NVDA | Congress is widening its Nvidia, $NVDA, probe to the Trump administration's handling of chip exports to China, per WSJ. | https://x.com/unusual_whales/status/2131424016925958593
 - 2026-12-11 11:20 ET | @joinautopilot | $ANT | Breaking: Anthropic Co-Founder gifts $ANT to every American child born between 2022-2026 through Trump Accounts https://t.co/lT4enCueJy https://t.co/AXKXeQr9q3 | https://x.com/joinautopilot/status/2131423864987263459
