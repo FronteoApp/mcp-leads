@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 6 | pages: 1 | lookback: 90 min
+Last run: 2026-12-11 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 
 ## Run log (newest first)
 
+RUN 2026-12-11 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 12 | pages: 1 | lookback: 90 min
@@ -45,10 +46,14 @@ RUN 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 
 RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192 | new: 187 | pages: 2 | lookback: 4000 min
 RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
-RUN 2026-12-04 15:40:19 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-11 15:18 ET | @unusual_whales | - | Elon Musk on Bill Gates: "Gates is such an evil liar." It came hours after Gates told CNBC that Musk-led cuts to USAID will cause "a lot more kids" to die in Africa. | https://x.com/unusual_whales/status/2131483659911958907
+- 2026-12-11 15:15 ET | @unusual_whales | $NVDA $SPY | FLEX options are a significant (and increasing) amount of market activity, over 10% of options open interest!! Most platforms don't have FLEX on $SPY, $NVDA, or any ticker, but Unusual Whales does! Take a read of @unusual_founder breakdown for FLEX options and how they are https://t.co/fDoOoPW9ct | https://x.com/unusual_whales/status/2131483125259940108
+- 2026-12-11 14:59 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is up 2.2% today. It's still roughly where it was before Jensen Huang was reinstated as CEO. Shares are 22% below where they closed on Nov. 23, the day he came back. https://t.co/1Mge85XRor | https://x.com/unusual_whales/status/2131479069284061401
+- 2026-12-11 14:53 ET | @burrytracker | - | https://t.co/105TFkz0lI https://t.co/AvAZ4W3Vqh | https://x.com/burrytracker/status/2131477428480467272
+- 2026-12-11 14:52 ET | @joinautopilot | - | Inverse Cramer vs Michael Burry 2026 performance: https://t.co/VuefSppdpk | https://x.com/joinautopilot/status/2131477318572941698
 - 2026-12-11 14:38 ET | @unusual_whales | - | JUST IN: Stripe, Revolut and Ramp pre-IPO trading is now live on Polymarket. These new markets give global traders access to private fintech valuations that have historically been largely limited to VCs, institutions and accredited investors. https://t.co/NhVKtPZOr2 | https://x.com/unusual_whales/status/2131473630655861054
 - 2026-12-11 14:16 ET | @sunxliao | $MU | $MU monthly triple pink played out and it refuses to break the gold zone... watch for a bounce here. https://t.co/lmqHlf7bnd | https://x.com/sunxliao/status/2131468209782133035
 - 2026-12-11 14:16 ET | @unusual_whales | - | BREAKING: Anthropic says the risk of AI causing catastrophic harm has risen since August, based on its latest internal model. It now rates the risk from AI automating AI research "uncertain," up from "low." | https://x.com/unusual_whales/status/2131468056954273833
