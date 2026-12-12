@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-11 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
+Last run: 2026-12-12 01:44:02 ET | trigger: schedule | status: ok | read: 84 | new: 31 | pages: 1 | lookback: 1100 min
 
 ## Run log (newest first)
 
+RUN 2026-12-12 01:44:02 ET | trigger: schedule | status: ok | read: 84 | new: 31 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
@@ -45,10 +46,40 @@ RUN 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 
 RUN 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 09:40:19 ET | trigger: workflow_dispatch | status: ok | read: 192 | new: 187 | pages: 2 | lookback: 4000 min
-RUN 2026-12-04 16:36:50 ET | trigger: schedule | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-12 00:58 ET | @unusual_whales | - | Jensen Huang told the House Intelligence Committee in a closed hearing that Nvidia chips have been diverted to China. Read more: https://t.co/iRnRbFE7xB | https://x.com/unusual_whales/status/2131629621661548867
+- 2026-12-12 00:34 ET | @KawzInvests | - | @Willspower4 🤐 | https://x.com/KawzInvests/status/2131623686838833628
+- 2026-12-12 00:32 ET | @unusual_whales | - | Maxine Waters beat Sean Casten 153-107 to lead the Financial Services Committee again and said she will not retire. Read more: https://t.co/KRlPr1TH1d | https://x.com/unusual_whales/status/2131623078572470432
+- 2026-12-12 00:11 ET | @NoLimitGains | - | BREAKING: OpenAI's enterprise business is running 42% BEHIND its own Q4 revenue target, per the WSJ November missed in almost every part of the company, ads included Total revenue is stuck around $50B a year, about where it was 2 months ago | https://x.com/NoLimitGains/status/2131617958518792248
+- 2026-12-11 23:58 ET | @unusual_whales | - | Trump blamed the Federal Reserve Board for Thursday's selloff after the Dow closed down 1,586 points. Read more: https://t.co/nIa9cBjKm6 | https://x.com/unusual_whales/status/2131614522037190992
+- 2026-12-11 22:58 ET | @unusual_whales | - | House Democrats introduced a bill that would raise the federal minimum wage from $7.25 to $25 over two years. Read more: https://t.co/iHrvLp8q3K | https://x.com/unusual_whales/status/2131599422719168573
+- 2026-12-11 22:31 ET | @unusual_whales | - | Canada has built its first foreign intelligence service inside CSIS, and Carney says its officers are already working overseas. Read more: https://t.co/sR9NiqfPsz | https://x.com/unusual_whales/status/2131592628151943402
+- 2026-12-11 22:00 ET | @KawzInvests | $BB | Who would've thought BlackBerry would be a robotics and post-quantum cybersecurity play going into 2027? $BB https://t.co/Sdp0oUleON | https://x.com/KawzInvests/status/2131584836431384739
+- 2026-12-11 21:58 ET | @unusual_whales | - | Gadi Eisenkot was sworn in as Israel's prime minister after the Knesset approved his government 58-50, ending Netanyahu's term. Read more: https://t.co/dj9eV8PFM5 | https://x.com/unusual_whales/status/2131584323124154622
+- 2026-12-11 21:31 ET | @unusual_whales | - | Dana Williamson, Newsom's former chief of staff, got two years in federal prison for taking $225,000 from Xavier Becerra's dormant campaign account. Read more: https://t.co/eB0dINFSGT | https://x.com/unusual_whales/status/2131577528531968074
+- 2026-12-11 20:58 ET | @unusual_whales | - | The House voted 213-208 to direct Trump to remove US forces from hostilities with Iran, the fourth war powers vote since the war began in February. Read more: https://t.co/idRlhWFLvW | https://x.com/unusual_whales/status/2131569223566565580
+- 2026-12-11 20:52 ET | @KawzInvests | - | @MPhuong609 👀 | https://x.com/KawzInvests/status/2131567896451014677
+- 2026-12-11 20:48 ET | @KawzInvests | - | @StocksMathPoker Always! Check out the national security memo the White House dropped today. Some pretty interesting implications for PQC that barely anyone’s talking about. I’ve got something written up but I’m waiting until tomorrow to post it. | https://x.com/KawzInvests/status/2131566935464702287
+- 2026-12-11 20:31 ET | @unusual_whales | - | A record 25.2 million Americans aged 18 to 34 lived with their parents in 2025, about one in three young adults. Read more: https://t.co/3ME75ARZm4 | https://x.com/unusual_whales/status/2131562429079302285
+- 2026-12-11 20:15 ET | @KawzInvests | $NOK | @marsrocc Yeah, $NOK has some interesting PQC exposure through optical networking and IP routing, but I think the upside is more diluted given the scale of its other businesses. I’ll have to take another look though. | https://x.com/KawzInvests/status/2131558645804744823
+- 2026-12-11 20:06 ET | @KawzInvests | - | NIST validation: https://t.co/Zgxfpe7t4a Full technical document: https://t.co/Wr5fXtW05T | https://x.com/KawzInvests/status/2131556139867226366
+- 2026-12-11 20:05 ET | @KawzInvests | $BB | $BB might be one of the most overlooked beneficiaries of the PQC upgrade cycle. On December 8, BlackBerry received FIPS 140-3 validation for its cryptographic software supporting the new PQC standards, just days after the NSA urged national security systems to accelerate their https://t.co/1HVqRIR47c https://t.co/BqgInYQ68P | https://x.com/KawzInvests/status/2131556135970680848
+- 2026-12-11 19:58 ET | @unusual_whales | - | A Harris Poll found 44% of Gen Z bet on sports in the past year, compared with 29% who invested. Read more: https://t.co/HVBp8bzDJx | https://x.com/unusual_whales/status/2131554124173050007
+- 2026-12-11 19:31 ET | @unusual_whales | - | The CIA has set up a unit to brief US AI companies with classified intelligence on China's AI programs, according to the Washington Post. Read more: https://t.co/Fr6ugcCncI | https://x.com/unusual_whales/status/2131547329643823402
+- 2026-12-11 18:58 ET | @unusual_whales | - | Fed Governor Christopher Waller on the email Trump's team sent Fed governors demanding rate cuts: "I read it and deleted it." He says it had nothing new and didn't change "anybody's thinking about anything." Trump appointed Waller to the Fed. | https://x.com/unusual_whales/status/2131539024573583842
+- 2026-12-11 18:40 ET | @unusual_whales | - | BREAKING: A Brooklyn judge is considering releasing the 15-year-old girl charged in connection with the subway beatdown death of Jacky Liang, per NYP | https://x.com/unusual_whales/status/2131534586060624182
+- 2026-12-11 18:31 ET | @unusual_whales | - | Anthropic co-founder Tom Brown will give one of his Anthropic shares to every US child born from 2022 to 2026 via Trump Accounts. That's nearly 20 million shares, worth about $2.4 billion. | https://x.com/unusual_whales/status/2131532229981749564
+- 2026-12-11 17:58 ET | @unusual_whales | - | There is a lot of talk on Bitcoin and quantum threats. Gabe Marshank discusses his Unusual Bet on our podcast. He says that quantum's real risk isn't bitcoin; it's the banking system. Listen in: https://t.co/Ch7Aginef4 https://t.co/i7R34Jj6Mz | https://x.com/unusual_whales/status/2131523925410709847
+- 2026-12-11 17:31 ET | @unusual_whales | $NVDA $SPY | FLEX options are a significant (and increasing) amount of market activity, over 10% of options open interest!! Most platforms don't have FLEX on $SPY, $NVDA, or any ticker, but Unusual Whales does! Take a read of @unusual_founder breakdown for FLEX options and how they are https://t.co/fDoOoPW9ct | https://x.com/unusual_whales/status/2131517130734702736
+- 2026-12-11 17:05 ET | @joinautopilot | - | See Inverse Cramer's portfolio or holdings below https://t.co/F7WNhw5Ms0 https://t.co/kK1syzRWzb | https://x.com/joinautopilot/status/2131510829220499519
+- 2026-12-11 17:04 ET | @unusual_whales | - | BREAKING: OpenAI is looking to IPO in early 2027, per BI | https://x.com/unusual_whales/status/2131510508708831275
+- 2026-12-11 17:02 ET | @burrytracker | - | Check out Burry's portfolio and holdings https://t.co/QU8ARRmvl4 https://t.co/kU2f7PBsDD | https://x.com/burrytracker/status/2131509987922837874
+- 2026-12-11 16:58 ET | @unusual_whales | - | Bill Gates says AI can now break into Bitcoin's cryptography: "The crypto algorithms, you know, the one used in Bitcoin, the AIs have made it possible to break into that." | https://x.com/unusual_whales/status/2131508825723453594
+- 2026-12-11 16:31 ET | @unusual_whales | - | Fundstrat's Tom Lee says investors are on a "buyers' strike," wary of AI financing, a hawkish Fed, cyberattacks and parallels with 2018. History says a 95% win rate could follow, per MarketWatch. | https://x.com/unusual_whales/status/2131502031022276829
+- 2026-12-11 16:11 ET | @MorningBrew | - | Jamie Dimon when it's finished: https://t.co/wPCvDjIAdV https://t.co/MDP3Bi5K5y | https://x.com/MorningBrew/status/2131497239419981878
+- 2026-12-11 16:01 ET | @unusual_whales | - | Call your weekend. https://t.co/ZsXkwCp0s0 | https://x.com/unusual_whales/status/2131494594546479129
 - 2026-12-11 15:18 ET | @unusual_whales | - | Elon Musk on Bill Gates: "Gates is such an evil liar." It came hours after Gates told CNBC that Musk-led cuts to USAID will cause "a lot more kids" to die in Africa. | https://x.com/unusual_whales/status/2131483659911958907
 - 2026-12-11 15:15 ET | @unusual_whales | $NVDA $SPY | FLEX options are a significant (and increasing) amount of market activity, over 10% of options open interest!! Most platforms don't have FLEX on $SPY, $NVDA, or any ticker, but Unusual Whales does! Take a read of @unusual_founder breakdown for FLEX options and how they are https://t.co/fDoOoPW9ct | https://x.com/unusual_whales/status/2131483125259940108
 - 2026-12-11 14:59 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is up 2.2% today. It's still roughly where it was before Jensen Huang was reinstated as CEO. Shares are 22% below where they closed on Nov. 23, the day he came back. https://t.co/1Mge85XRor | https://x.com/unusual_whales/status/2131479069284061401
