@@ -15,8 +15,6 @@ concurrency:
 
 jobs:
   leads:
-    # Collection paused for both scheduled and dispatched runs. Retain prior records.
-    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -32,7 +30,7 @@ jobs:
         run: |
           git config user.name "mcp-leads-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add leads.md
+          git add leads.md state.json
           git diff --cached --quiet || git commit -m "Update leads"
           git pull --rebase --autostash
           git push
