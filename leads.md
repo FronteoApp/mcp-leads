@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-25 17:28:07 ET | trigger: workflow_dispatch | status: ok | read: 169 | new: 169 | pages: 2 | lookback: 4000 min | month: 169 reads, about $0.84
+Last run: 2026-12-25 18:31:54 ET | trigger: schedule | status: ok | read: 2 | new: 2 | pages: 1 | lookback: 73 min | month: 171 reads, about $0.85
 
 ## Run log (newest first)
 
+RUN 2026-12-25 18:31:54 ET | trigger: schedule | status: ok | read: 2 | new: 2 | pages: 1 | lookback: 73 min | month: 171 reads, about $0.85
 RUN 2026-12-25 17:28:07 ET | trigger: workflow_dispatch | status: ok | read: 169 | new: 169 | pages: 2 | lookback: 4000 min | month: 169 reads, about $0.84
 RUN 2026-12-12 01:44:02 ET | trigger: schedule | status: ok | read: 84 | new: 31 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
@@ -45,10 +46,11 @@ RUN 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 
 RUN 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
-RUN 2026-12-07 10:40:15 ET | trigger: workflow_dispatch | status: ok | read: 22 | new: 14 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-25 18:01 ET | @unusual_whales | - | Americans may be living through the most expensive December in at least 20 years, a Johns Hopkins economist told the NY Post. He blames the war in Iran and tariffs for pushing up fuel, airfare and grocery prices. | https://x.com/unusual_whales/status/2136598110847799517
+- 2026-12-25 17:39 ET | @KawzInvests | - | @RJCcapital @kevinxu And they said money glitches don’t exist @kevinxu | https://x.com/KawzInvests/status/2136592582163718363
 - 2026-12-25 17:01 ET | @unusual_whales | - | 97% of messages in Anthropic's public internal Slack channels are now written by AI agents, up from 41% in March, per BI. Agent-to-agent messages jumped from 3% to 88%. | https://x.com/unusual_whales/status/2136583011198255137
 - 2026-12-25 16:01 ET | @unusual_whales | - | For the bottom 99.9% of Americans to regain their 2019 share of wealth, their net worth would need to rise by about $38 trillion, per WSJ. | https://x.com/unusual_whales/status/2136567911665762499
 - 2026-12-25 15:25 ET | @burrytracker | $NFLX | Breaking: Michael Burry says easy Netflix growth is over Burry claims: • $NFLX hit 325M+ paid memberships • It stopped reporting the metric after that • Netflix says it reached ~40% of potential market Burry says next leg for Netflix is focusing on ads and price hikes https://t.co/1s71iBe1aI | https://x.com/burrytracker/status/2136559061730779268
