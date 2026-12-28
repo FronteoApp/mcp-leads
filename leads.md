@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-28 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 6 | pages: 1 | lookback: 69 min | month: 325 reads, about $1.62
+Last run: 2026-12-28 15:40:17 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 7 | pages: 1 | lookback: 69 min | month: 332 reads, about $1.66
 
 ## Run log (newest first)
 
+RUN 2026-12-28 15:40:17 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 7 | pages: 1 | lookback: 69 min | month: 332 reads, about $1.66
 RUN 2026-12-28 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 6 | pages: 1 | lookback: 69 min | month: 325 reads, about $1.62
 RUN 2026-12-28 13:40:27 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 318 reads, about $1.59
 RUN 2026-12-28 12:40:39 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 10 | pages: 1 | lookback: 70 min | month: 307 reads, about $1.54
@@ -45,10 +46,16 @@ RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 
 RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
-RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
 
 ## Leads (newest first)
 
+- 2026-12-28 15:37 ET | @unusual_whales | - | JUST IN: Oil stocks in US strategic petroleum reserve fall to lowest level on record, per Reuters | https://x.com/unusual_whales/status/2137649034919833747
+- 2026-12-28 15:34 ET | @burrytracker | - | “IPOs need hype & puffery; ‘we are so awesome it could become dangerous’ is hype & puffery.” — Michael J. Burry https://t.co/Iozr2dZwBe | https://x.com/burrytracker/status/2137648358810366156
+- 2026-12-28 15:26 ET | @unusual_whales | - | JUST IN: Salesforce CEO Marc Benioff calls for businesses and governments to accelerate their adoption of post-quantum encryption and harness frontier AI to defend against cyberattacks. “We should not fear frontier AI. We should welcome it with our eyes open.” https://t.co/R883QPk8wT | https://x.com/unusual_whales/status/2137646344324124719
+- 2026-12-28 15:19 ET | @unusual_whales | $ANT | BREAKING: Anthropic, $ANT, confirmed Claude Desktop ran an undisclosed check on some users' computers, gathering hardware, network and system data. | https://x.com/unusual_whales/status/2137644579335889189
+- 2026-12-28 14:57 ET | @unusual_whales | $ANT | Anthropic, $ANT, disabled a hidden Claude Desktop module, "Umber Finch," after developers found it could scan users' devices. Anthropic says it was a test to catch account farms. | https://x.com/unusual_whales/status/2137638968661340487
+- 2026-12-28 14:47 ET | @sunxliao | $GME $GPRO | $GPRO could start doing some pretty irrational things (like $GME in January 2021), just be VERY careful as this is basically musical chairs... https://t.co/bTNF5unMmh https://t.co/EskjfaF7hh | https://x.com/sunxliao/status/2137636655624507506
+- 2026-12-28 14:41 ET | @unusual_whales | - | President Trump on Cuba: "We may go all the way." "It's ready to collapse... We don't have to, but we are prepared to go. Cuba will be free." Trump also said he "hadn't heard" claims the strike violated international law, and accused Cuba of violating it instead. | https://x.com/unusual_whales/status/2137634942251086322
 - 2026-12-28 14:30 ET | @KawzInvests | - | @CKCapitalxx oh god | https://x.com/KawzInvests/status/2137632314582610427
 - 2026-12-28 14:29 ET | @unusual_whales | - | BREAKING: President Trump acknowledged US intelligence didn't show Cuba was preparing an imminent attack before he ordered strikes on Cuba. "Something would have happened at some point," he said, defending strikes on what he called Cuba's drone and missile program. | https://x.com/unusual_whales/status/2137631922335678663
 - 2026-12-28 14:26 ET | @sunxliao | - | @GerritHorsen Will take a look today 🫡 | https://x.com/sunxliao/status/2137631378011475995
