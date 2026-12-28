@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-28 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 103 | new: 103 | pages: 2 | lookback: 3798 min | month: 274 reads, about $1.37
+Last run: 2026-12-28 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 285 reads, about $1.43
 
 ## Run log (newest first)
 
+RUN 2026-12-28 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 285 reads, about $1.43
 RUN 2026-12-28 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 103 | new: 103 | pages: 2 | lookback: 3798 min | month: 274 reads, about $1.37
 RUN 2026-12-25 18:31:54 ET | trigger: schedule | status: ok | read: 2 | new: 2 | pages: 1 | lookback: 73 min | month: 171 reads, about $0.85
 RUN 2026-12-25 17:28:07 ET | trigger: workflow_dispatch | status: ok | read: 169 | new: 169 | pages: 2 | lookback: 4000 min | month: 169 reads, about $0.84
@@ -45,10 +46,19 @@ RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 |
 RUN 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
-RUN 2026-12-07 12:40:28 ET | trigger: workflow_dispatch | status: ok | read: 20 | new: 13 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-28 10:38 ET | @sunxliao | $CRML $USAR $UUUU | $UUUU, $USAR, and $CRML all look early. All very far from daily silver resistance. Like 2-3X away... https://t.co/sJIz6dLJeE https://t.co/5GK53j5XOS | https://x.com/sunxliao/status/2137573818403324407
+- 2026-12-28 10:37 ET | @unusual_whales | - | France’s President Macron: Condemns US strikes against Cuba | https://x.com/unusual_whales/status/2137573538236137616
+- 2026-12-28 10:37 ET | @unusual_whales | - | AI could eat into Europe's tax revenues as automation hits workers, experts warned in the FT. The EU raises 51.5% of its taxes from labor. In the UK, a think tank warns AI could cost up to £110 billion a year in tax by 2036. | https://x.com/unusual_whales/status/2137573537577922762
+- 2026-12-28 10:17 ET | @unusual_whales | - | Canada's exports to countries other than the US are at their highest share in over 40 years. The US took 69% of Canada's exports in the first 10 months of 2026, down from 76.5% in 2024. | https://x.com/unusual_whales/status/2137568505255854381
+- 2026-12-28 10:17 ET | @unusual_whales | - | U.S. life expectancy rises as death rates and overdoses drop, per BYP | https://x.com/unusual_whales/status/2137568504652177439
+- 2026-12-28 09:57 ET | @unusual_whales | $AMZN | Amazon $AMZN CEO Andy Jassy says backers of "more socialist strategies" can't "name one economy, one municipality where it's worked." He was pushing back on a Mamdani-backed NYC delivery bill he says would make operating there "untenable." | https://x.com/unusual_whales/status/2137563472011403539
+- 2026-12-28 09:56 ET | @unusual_whales | - | Trump is holding a press conference on Cuba Watch now on @WhaleWatch_UW; live trading and options education to follow! https://t.co/UYhpTuaZyJ https://t.co/TGkuiNNCNc | https://x.com/unusual_whales/status/2137563467695694006
+- 2026-12-28 09:51 ET | @sunxliao | $CRML | $CRML looks pretty good here. Triple blue, above gold, and silver far away. What else should I chart in rare earths? https://t.co/x2gCNq3i4W https://t.co/nQOi31o1rN | https://x.com/sunxliao/status/2137562030320312702
+- 2026-12-28 09:43 ET | @MorningBrew | - | Visiting the office between Christmas and New Year's https://t.co/qUyLS6YV33 | https://x.com/MorningBrew/status/2137559963568627921
+- 2026-12-28 09:41 ET | @insiderwave | - | 🚨JUST IN Trump says not looking to strike Cuba again, per WSJ | https://x.com/insiderwave/status/2137559595455492298
 - 2026-12-28 09:37 ET | @unusual_whales | $ACI $DIS | Companies like Disney, $DIS, and Albertsons, $ACI, are dropping spouses from employee health plans if they can get coverage through their own jobs, per Bloomberg. Employer health costs are set to rise about 8% to 9% in 2027. | https://x.com/unusual_whales/status/2137558438167343217
 - 2026-12-28 09:30 ET | @unusual_whales | - | The final market week of 2026 is here, and @WhaleWatch_UW is live! Breaking down options flow and taking live trades. What flows are you watching? https://t.co/U1oHzswmWV | https://x.com/unusual_whales/status/2137556875092934986
 - 2026-12-28 09:17 ET | @NoLimitGains | - | Google might be the greatest investor of ALL TIME: – Android: $50M → runs 7 out of 10 phones on earth (2005) – YouTube: $1.65B → $500B+ (2006) – Uber: $258M → $3.5B in 3 years (2013) – DeepMind: $500M → the team behind Gemini (2014) – SpaceX: $900M → $86B (2015) – Anthropic: $33B → $278B (since 2023) How does one company get ALL of these right?? | https://x.com/NoLimitGains/status/2137553445246636183
