@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-28 13:40:27 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 318 reads, about $1.59
+Last run: 2026-12-28 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 6 | pages: 1 | lookback: 69 min | month: 325 reads, about $1.62
 
 ## Run log (newest first)
 
+RUN 2026-12-28 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 6 | pages: 1 | lookback: 69 min | month: 325 reads, about $1.62
 RUN 2026-12-28 13:40:27 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 318 reads, about $1.59
 RUN 2026-12-28 12:40:39 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 10 | pages: 1 | lookback: 70 min | month: 307 reads, about $1.54
 RUN 2026-12-28 11:40:28 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 70 min | month: 297 reads, about $1.49
@@ -45,10 +46,15 @@ RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 
 RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
-RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-28 14:30 ET | @KawzInvests | - | @CKCapitalxx oh god | https://x.com/KawzInvests/status/2137632314582610427
+- 2026-12-28 14:29 ET | @unusual_whales | - | BREAKING: President Trump acknowledged US intelligence didn't show Cuba was preparing an imminent attack before he ordered strikes on Cuba. "Something would have happened at some point," he said, defending strikes on what he called Cuba's drone and missile program. | https://x.com/unusual_whales/status/2137631922335678663
+- 2026-12-28 14:26 ET | @sunxliao | - | @GerritHorsen Will take a look today 🫡 | https://x.com/sunxliao/status/2137631378011475995
+- 2026-12-28 14:25 ET | @sunxliao | $GPRO | $GPRO as requested... Have fun, but beware volatility! Triple blue daily, above gold. 🫡🔷 https://t.co/EFriQdxELv | https://x.com/sunxliao/status/2137630983105184252
+- 2026-12-28 14:12 ET | @unusual_whales | - | Russia has denounced the US strikes on Cuba as 'act of unprovoked aggression' | https://x.com/unusual_whales/status/2137627889944436958
+- 2026-12-28 13:55 ET | @unusual_whales | - | United Nations have said that US strikes on Cuba violated international law, per BBC | https://x.com/unusual_whales/status/2137623374868423069
 - 2026-12-28 13:37 ET | @KawzInvests | - | @michaelsikand Means a lot. Crazy that a photocopier company is one of my best plays of the year lol. | https://x.com/KawzInvests/status/2137619027858174370
 - 2026-12-28 13:29 ET | @NoLimitGains | - | BREAKING: Trump admits the US had NO evidence Cuba was about to attack when he ordered the strikes on Havana. He says Cuba's missiles and drones were reason enough, because "something would have happened at some point." | https://x.com/NoLimitGains/status/2137616890205798825
 - 2026-12-28 13:25 ET | @burrytracker | - | This can't be good for AI stocks https://t.co/ivkPTAR6Hc https://t.co/Mw9UZKPh0r | https://x.com/burrytracker/status/2137615958948688373
