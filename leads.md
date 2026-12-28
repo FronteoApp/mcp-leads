@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-28 15:40:17 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 7 | pages: 1 | lookback: 69 min | month: 332 reads, about $1.66
+Last run: 2026-12-28 18:29:39 ET | trigger: schedule | status: ok | read: 11 | new: 9 | pages: 1 | lookback: 179 min | month: 343 reads, about $1.72
 
 ## Run log (newest first)
 
+RUN 2026-12-28 18:29:39 ET | trigger: schedule | status: ok | read: 11 | new: 9 | pages: 1 | lookback: 179 min | month: 343 reads, about $1.72
 RUN 2026-12-28 15:40:17 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 7 | pages: 1 | lookback: 69 min | month: 332 reads, about $1.66
 RUN 2026-12-28 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 6 | pages: 1 | lookback: 69 min | month: 325 reads, about $1.62
 RUN 2026-12-28 13:40:27 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 318 reads, about $1.59
@@ -45,10 +46,18 @@ RUN 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 
 RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 | new: 18 | pages: 1 | lookback: 90 min
-RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-28 18:00 ET | @joinautopilot | $MU | Wall Street's Micron $MU price targets: https://t.co/lStdfrenga | https://x.com/joinautopilot/status/2137685036262739993
+- 2026-12-28 17:34 ET | @burrytracker | - | Only need one big win https://t.co/xf4xlf2Uk1 https://t.co/Rg97nx403H | https://x.com/burrytracker/status/2137678528930033747
+- 2026-12-28 17:32 ET | @unusual_whales | - | Builder confidence fell to 24 in December, the weakest reading since 2011, and the builders' trade group now expects single-family construction to shrink further in 2027. Read more: https://t.co/9EtXombNMe | https://x.com/unusual_whales/status/2137678028683813234
+- 2026-12-28 17:31 ET | @unusual_whales | - | Michael Burry on his reputation: "I am now a meme for the number of times I have called a crash. I have become the boy who cried wolf." His defense: "Still, I got it right in 2000, got it right in 2007... I called the bank stock run in 2023." | https://x.com/unusual_whales/status/2137677724357636467
+- 2026-12-28 16:58 ET | @unusual_whales | - | Canada will fast-track visitor visas for some Indian business travelers, with most decisions within 14 days starting in early 2027, per CTV The pilot is limited to employees of selected companies operating in India. Standard processing from India currently takes 36 days. | https://x.com/unusual_whales/status/2137669419312550297
+- 2026-12-28 16:31 ET | @unusual_whales | - | Trump claims Cuba funded Black Lives Matter and unrest in Minnesota. "They spent a lot of money in a place called Minnesota trying to stir up trouble. A lot of money on Black Lives Matter trying to stir up trouble." | https://x.com/unusual_whales/status/2137662624733220938
+- 2026-12-28 16:20 ET | @NoLimitGains | - | Why are so many billionaires building bunkers? | https://x.com/NoLimitGains/status/2137659999501369822
+- 2026-12-28 15:47 ET | @unusual_whales | - | JUST IN: You can now build and preview iPhone apps from your iPhone with OpenAI's Codex. Just describe the app you want, then test and tweak a live preview right in the chat, with no Xcode setup required. It's live for ChatGPT Plus, Pro and Business users. | https://x.com/unusual_whales/status/2137651613502455950
+- 2026-12-28 15:45 ET | @sunxliao | $ZCSH | $ZCSH quietly reclaiming daily gold... 👀 First time since the summer! https://t.co/u9myOIT8Bl https://t.co/eLp9LQtevW | https://x.com/sunxliao/status/2137651220928164070
 - 2026-12-28 15:37 ET | @unusual_whales | - | JUST IN: Oil stocks in US strategic petroleum reserve fall to lowest level on record, per Reuters | https://x.com/unusual_whales/status/2137649034919833747
 - 2026-12-28 15:34 ET | @burrytracker | - | “IPOs need hype & puffery; ‘we are so awesome it could become dangerous’ is hype & puffery.” — Michael J. Burry https://t.co/Iozr2dZwBe | https://x.com/burrytracker/status/2137648358810366156
 - 2026-12-28 15:26 ET | @unusual_whales | - | JUST IN: Salesforce CEO Marc Benioff calls for businesses and governments to accelerate their adoption of post-quantum encryption and harness frontier AI to defend against cyberattacks. “We should not fear frontier AI. We should welcome it with our eyes open.” https://t.co/R883QPk8wT | https://x.com/unusual_whales/status/2137646344324124719
