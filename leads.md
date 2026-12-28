@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-28 12:40:39 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 10 | pages: 1 | lookback: 70 min | month: 307 reads, about $1.54
+Last run: 2026-12-28 13:40:27 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 318 reads, about $1.59
 
 ## Run log (newest first)
 
+RUN 2026-12-28 13:40:27 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 318 reads, about $1.59
 RUN 2026-12-28 12:40:39 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 10 | pages: 1 | lookback: 70 min | month: 307 reads, about $1.54
 RUN 2026-12-28 11:40:28 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 70 min | month: 297 reads, about $1.49
 RUN 2026-12-28 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 285 reads, about $1.43
@@ -45,10 +46,19 @@ RUN 2026-12-08 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 21 
 RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
 RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
-RUN 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-28 13:37 ET | @KawzInvests | - | @michaelsikand Means a lot. Crazy that a photocopier company is one of my best plays of the year lol. | https://x.com/KawzInvests/status/2137619027858174370
+- 2026-12-28 13:29 ET | @NoLimitGains | - | BREAKING: Trump admits the US had NO evidence Cuba was about to attack when he ordered the strikes on Havana. He says Cuba's missiles and drones were reason enough, because "something would have happened at some point." | https://x.com/NoLimitGains/status/2137616890205798825
+- 2026-12-28 13:25 ET | @burrytracker | - | This can't be good for AI stocks https://t.co/ivkPTAR6Hc https://t.co/Mw9UZKPh0r | https://x.com/burrytracker/status/2137615958948688373
+- 2026-12-28 13:24 ET | @joinautopilot | $ANT $SPCX | Breaking: Jim Cramer bullish on Anthropic and SpaceX Cramer opened new positions in $ANT and $SPCX after calling them “generational companies” https://t.co/c90Jh9c9zP | https://x.com/joinautopilot/status/2137615795673072047
+- 2026-12-28 13:22 ET | @unusual_whales | - | Reporter: Which countries gave these weapons to Cuba? Iran, Russia, others? Trump: We don't wanna say Reporter: Why not? Trump: Because it's none of your business. | https://x.com/unusual_whales/status/2137615160722571498
+- 2026-12-28 13:14 ET | @NoLimitGains | - | 70% of people trading stocks today have NEVER done it in a recession. The last recession ended in April 2020. It lasted two months, the shortest on record. The S&P 500 fell 34% in 33 days and was back at a record by August. | https://x.com/NoLimitGains/status/2137613077957013589
+- 2026-12-28 13:01 ET | @burrytracker | - | Breaking: Michael Burry says “bubble has been busted” He: 1. Said Nvidia getting in trouble “really threatened the financing of the build-out” 2. Says a data center provider paused a build meant for Anthropic, citing “current market conditions” 3. Still thinks there could be “rip-roaring rallies” before it’s over Believes a big AI spending contraction could drag the economy into a recession, saying “I’m not sure where else growth comes from”, per New Yorker | https://x.com/burrytracker/status/2137609867032477709
+- 2026-12-28 12:54 ET | @unusual_whales | - | Trump: "We had a very strong indication that, based upon fact, that something would have happened at some point." | https://x.com/unusual_whales/status/2137608052195074321
+- 2026-12-28 12:53 ET | @KawzInvests | - | @pennycheck https://t.co/GGneuxqX9X | https://x.com/KawzInvests/status/2137607800180384101
+- 2026-12-28 12:43 ET | @unusual_whales | - | No holiday bonus this year? Blame healthcare costs, which are rising sharply and forcing employers to take drastic steps, per WSJ | https://x.com/unusual_whales/status/2137605246587478221
 - 2026-12-28 12:31 ET | @KawzInvests | - | @MarkosAAIG https://t.co/cRZExPUl1r | https://x.com/KawzInvests/status/2137602405495611426
 - 2026-12-28 12:26 ET | @sunxliao | $CRML $USAR $UUUU | $UUUU likely about to start running for those who missed out. $CRML and $USAR both at new highs of the day... 🫡🔷 Rare earths let's GO! https://t.co/kCne0qJBcY https://t.co/R2G7n9Ymyl | https://x.com/sunxliao/status/2137601168725709145
 - 2026-12-28 12:17 ET | @unusual_whales | - | Senior Iranian Official: US sent Iran a message earlier this month asking for direct talks | https://x.com/unusual_whales/status/2137598703707758626
