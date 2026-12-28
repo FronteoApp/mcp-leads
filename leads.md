@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-28 11:40:28 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 70 min | month: 297 reads, about $1.49
+Last run: 2026-12-28 12:40:39 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 10 | pages: 1 | lookback: 70 min | month: 307 reads, about $1.54
 
 ## Run log (newest first)
 
+RUN 2026-12-28 12:40:39 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 10 | pages: 1 | lookback: 70 min | month: 307 reads, about $1.54
 RUN 2026-12-28 11:40:28 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 70 min | month: 297 reads, about $1.49
 RUN 2026-12-28 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 285 reads, about $1.43
 RUN 2026-12-28 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 103 | new: 103 | pages: 2 | lookback: 3798 min | month: 274 reads, about $1.37
@@ -45,10 +46,19 @@ RUN 2026-12-08 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 8 |
 RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 | new: 51 | pages: 1 | lookback: 1100 min
 RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
-RUN 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-28 12:31 ET | @KawzInvests | - | @MarkosAAIG https://t.co/cRZExPUl1r | https://x.com/KawzInvests/status/2137602405495611426
+- 2026-12-28 12:26 ET | @sunxliao | $CRML $USAR $UUUU | $UUUU likely about to start running for those who missed out. $CRML and $USAR both at new highs of the day... 🫡🔷 Rare earths let's GO! https://t.co/kCne0qJBcY https://t.co/R2G7n9Ymyl | https://x.com/sunxliao/status/2137601168725709145
+- 2026-12-28 12:17 ET | @unusual_whales | - | Senior Iranian Official: US sent Iran a message earlier this month asking for direct talks | https://x.com/unusual_whales/status/2137598703707758626
+- 2026-12-28 12:08 ET | @KawzInvests | - | @CKCapitalxx https://t.co/A7MFikJ1nz | https://x.com/KawzInvests/status/2137596672536711173
+- 2026-12-28 12:08 ET | @KawzInvests | - | @MarkosAAIG 🤔 | https://x.com/KawzInvests/status/2137596622137950403
+- 2026-12-28 12:08 ET | @KawzInvests | - | @StocksMathPoker Plot twist cathie might not have clicked anything lol. the bot picked up a bunch of mutual unfollows, so marc may have soft blocked her. That would remove her as a follower automatically. | https://x.com/KawzInvests/status/2137596571323973773
+- 2026-12-28 12:07 ET | @KawzInvests | - | @armin_brack @BigTechAlert Yeah I think you’re right | https://x.com/KawzInvests/status/2137596325982052688
+- 2026-12-28 11:59 ET | @unusual_whales | - | Senate Democratic Leader Chuck Schumer says President Trump presented no evidence to justify the Cuba strikes, and didn't consult Congress. "The presidency is not a license to wage war on a whim." | https://x.com/unusual_whales/status/2137594173515780141
+- 2026-12-28 11:55 ET | @KawzInvests | $CRM | Small correction on $CRM Big Tech Alert says its bot picked up a bunch of mutual unfollows, which suggests Benioff may have been soft blocking people. A block followed by an unblock can make someone stop following you without them doing anything. So it’s unclear how many of these tech leaders actually hit unfollow. | https://x.com/KawzInvests/status/2137593199791161392
+- 2026-12-28 11:41 ET | @KawzInvests | $ABNB $AMD $AMZN $CRM $GOOGL $MSFT | Something super weird is happening around $CRM. Salesforce CEO Marc Benioff is getting mass unfollowed by tech leaders on X Satya Nadella — $MSFT Sam Altman — OpenAI (private) Sundar Pichai — $GOOGL Lisa Su — $AMD Andy Jassy — $AMZN Brian Chesky — $ABNB Pat Gelsinger — former $INTC CEO Palmer Luckey — Anduril Nikita Bier — formerly X Cathie Wood — ARK Invest ($ARKK ETF) U.S. Politics Alert also flagged JD Vance, Ivanka Trump, Jared Kushner, Tulsi Gabbard and Pam Bondi. | https://x.com/KawzInvests/status/2137589786668138607
 - 2026-12-28 11:30 ET | @sunxliao | - | @Vanalich77 Congrats bro 🫡 | https://x.com/sunxliao/status/2137587030356005043
 - 2026-12-28 11:24 ET | @sunxliao | - | @happyboy588 Will take a look! | https://x.com/sunxliao/status/2137585514178085057
 - 2026-12-28 11:19 ET | @sunxliao | - | @corleoneinvests 😂😂😂 | https://x.com/sunxliao/status/2137584114232656239
