@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-28 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 285 reads, about $1.43
+Last run: 2026-12-28 11:40:28 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 70 min | month: 297 reads, about $1.49
 
 ## Run log (newest first)
 
+RUN 2026-12-28 11:40:28 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 70 min | month: 297 reads, about $1.49
 RUN 2026-12-28 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 10 | pages: 1 | lookback: 69 min | month: 285 reads, about $1.43
 RUN 2026-12-28 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 103 | new: 103 | pages: 2 | lookback: 3798 min | month: 274 reads, about $1.37
 RUN 2026-12-25 18:31:54 ET | trigger: schedule | status: ok | read: 2 | new: 2 | pages: 1 | lookback: 73 min | month: 171 reads, about $0.85
@@ -45,10 +46,18 @@ RUN 2026-12-08 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 56 
 RUN 2026-12-07 22:09:28 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-07 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 7 | pages: 1 | lookback: 90 min
-RUN 2026-12-07 13:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-28 11:30 ET | @sunxliao | - | @Vanalich77 Congrats bro 🫡 | https://x.com/sunxliao/status/2137587030356005043
+- 2026-12-28 11:24 ET | @sunxliao | - | @happyboy588 Will take a look! | https://x.com/sunxliao/status/2137585514178085057
+- 2026-12-28 11:19 ET | @sunxliao | - | @corleoneinvests 😂😂😂 | https://x.com/sunxliao/status/2137584114232656239
+- 2026-12-28 11:18 ET | @sunxliao | $CRML | $CRML ok that was intense... 😂 Congrats to us rollercoaster enjoyers. Might be the start of a multi-day rally. https://t.co/BUo7gPUhvP https://t.co/nU8eZZoQpv | https://x.com/sunxliao/status/2137583947068612725
+- 2026-12-28 11:17 ET | @unusual_whales | - | Trump: There is no deadline on Cuba... I don't do deadlines. Phase one starts now, but it's not the end. | https://x.com/unusual_whales/status/2137583604108853549
+- 2026-12-28 11:10 ET | @unusual_whales | - | BREAKING: Trump: We are not finished in Cuba | https://x.com/unusual_whales/status/2137581855830622683
+- 2026-12-28 11:09 ET | @unusual_whales | - | Silo Rewards LLC paid the creator a fixed cash fee for this content. The creator is not a Silo brokerage customer. Silo Rewards LLC is affiliated with Silo Financial LLC, a registered investment adviser with the SEC; content promoting Silo membership may lead you to open an account with Silo Securities, which benefits both companies. Investing involves risk, including loss of principal. Brokerage services are provided by Interactive Brokers LLC, member FINRA/SIPC, which is not affiliated with Silo. Silo Points are issued by Silo Rewards LLC, are not securities, and are not SIPC protected. | https://x.com/unusual_whales/status/2137581679350780310
+- 2026-12-28 11:08 ET | @unusual_whales | - | Final days to qualify for Silo's new member bonus. Earn points on eligible stocks & ETFs, with up to 1.3 million points in your first year. Subscribe by December 31: https://t.co/3I2Ym3PCCi Maximums require the $960/year membership, $4M in eligible holdings for 12 months and $2M in net qualifying transfers for the full new member bonus. Eligibility, fees, limits and terms apply. Rewards are offered by Silo Rewards LLC. | https://x.com/unusual_whales/status/2137581556126343321
+- 2026-12-28 10:57 ET | @unusual_whales | - | Trump: I have noticed an increase in Iranian military activity. | https://x.com/unusual_whales/status/2137578571384201220
 - 2026-12-28 10:38 ET | @sunxliao | $CRML $USAR $UUUU | $UUUU, $USAR, and $CRML all look early. All very far from daily silver resistance. Like 2-3X away... https://t.co/sJIz6dLJeE https://t.co/5GK53j5XOS | https://x.com/sunxliao/status/2137573818403324407
 - 2026-12-28 10:37 ET | @unusual_whales | - | France’s President Macron: Condemns US strikes against Cuba | https://x.com/unusual_whales/status/2137573538236137616
 - 2026-12-28 10:37 ET | @unusual_whales | - | AI could eat into Europe's tax revenues as automation hits workers, experts warned in the FT. The EU raises 51.5% of its taxes from labor. In the UK, a think tank warns AI could cost up to £110 billion a year in tax by 2036. | https://x.com/unusual_whales/status/2137573537577922762
