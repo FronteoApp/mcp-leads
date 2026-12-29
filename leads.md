@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-29 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 23 | pages: 1 | lookback: 920 min | month: 366 reads, about $1.83
+Last run: 2026-12-29 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 371 reads, about $1.85
 
 ## Run log (newest first)
 
+RUN 2026-12-29 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 371 reads, about $1.85
 RUN 2026-12-29 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 23 | pages: 1 | lookback: 920 min | month: 366 reads, about $1.83
 RUN 2026-12-28 18:29:39 ET | trigger: schedule | status: ok | read: 11 | new: 9 | pages: 1 | lookback: 179 min | month: 343 reads, about $1.72
 RUN 2026-12-28 15:40:17 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 7 | pages: 1 | lookback: 69 min | month: 332 reads, about $1.66
@@ -45,10 +46,13 @@ RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 |
 RUN 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
-RUN 2026-12-08 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 14 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-29 10:39 ET | @unusual_whales | - | On Trump striking Cuba, per Axios: "The president remembered a year ago when he did Venezuela and wanted that feeling again," said a confidant who spoke with the president. "He got a taste for blood. His blood is up." | https://x.com/unusual_whales/status/2137936429464293715
+- 2026-12-29 10:21 ET | @unusual_whales | - | "Claude users are canceling in fury over Anthropic's hidden tracking tool," per Axios | https://x.com/unusual_whales/status/2137932108366844088
+- 2026-12-29 10:00 ET | @KawzInvests | - | This cyber problem is going to get worse before it gets better. Hackers have the asymmetrical advantage. You can block 99 out of 100 ways in, but they only have to be right once. Look at Orlando Health. Staff went back to pen and paper after the attack, and more than a week later the hospital was still trying to restore access to digital patient records. People are blaming the $KRE selloff on recession risk. Kalshi has 2027 recession odds at 28%, which looks too high to me. I think the selloff is largely about cyber risk. Regional banks that cut their cyber budgets look more exposed at a time when $BAC is spending $200M more per quarter on cyber defense than it was six months ago. Whether you’re in $QMCO for air-gapped storage, $XRX for Big Paper, $RMBS for PQC, or playing it through identity verification, cyber hardware or software, the Street is still too low on cyber spending. Until t | https://x.com/KawzInvests/status/2137926821815427286
+- 2026-12-29 09:57 ET | @unusual_whales | - | Sam Altman has floated "universal basic compute," giving everyone a share of AI computing power instead of cash. "Everybody gets a slice of the world's AI capacity," he says. | https://x.com/unusual_whales/status/2137925859528855570
 - 2026-12-29 09:37 ET | @unusual_whales | - | The median US childcare worker makes $16.82 an hour, per BLS. Meanwhile, America's two largest for-profit childcare chains, KinderCare and Learning Care Group, borrowed over $1.25 billion to pay dividends to their private equity owners, per a Senate report. | https://x.com/unusual_whales/status/2137920826368254373
 - 2026-12-29 09:17 ET | @unusual_whales | - | Young people fear AI is taking their jobs. Mounting evidence suggests they're right, per Reuters. Studies in the US, France and South Korea show entry-level white-collar hiring has dropped since AI took off. In France, it's down 28% for workers ages 21 to 29. | https://x.com/unusual_whales/status/2137915793069477985
 - 2026-12-29 09:07 ET | @NoLimitGains | - | Bitcoin is down 62% from its high. And yesterday was the busiest day the network has EVER had. More than 1 million transactions in 24 hours. | https://x.com/NoLimitGains/status/2137913522122272996
