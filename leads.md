@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-29 14:40:19 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 69 min | month: 395 reads, about $1.98
+Last run: 2026-12-29 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 2 | pages: 1 | lookback: 70 min | month: 398 reads, about $1.99
 
 ## Run log (newest first)
 
+RUN 2026-12-29 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 2 | pages: 1 | lookback: 70 min | month: 398 reads, about $1.99
 RUN 2026-12-29 14:40:19 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 69 min | month: 395 reads, about $1.98
 RUN 2026-12-29 13:40:36 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 391 reads, about $1.96
 RUN 2026-12-29 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 6 | new: 5 | pages: 1 | lookback: 70 min | month: 387 reads, about $1.94
@@ -45,10 +46,11 @@ RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 
 RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
-RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
 
 ## Leads (newest first)
 
+- 2026-12-29 15:19 ET | @NoLimitGains | - | How to spy on billionaires (legally) https://t.co/DidOrZcBCD | https://x.com/NoLimitGains/status/2138007139377365496
+- 2026-12-29 15:14 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is down 1.4% today at $139.84, after jumping above $143 at the open. Gamma exposure on NVDA has slid with it. GEX is now $281M, down from about $440M after the open. https://t.co/6kowVfPovI | https://x.com/unusual_whales/status/2138005694569939400
 - 2026-12-29 14:39 ET | @unusual_whales | - | BREAKING: A federal judge has halted single-stock perpetual futures in the US, finding the CFTC likely acted unlawfully in approving them | https://x.com/unusual_whales/status/2137996926364914073
 - 2026-12-29 14:17 ET | @unusual_whales | - | "Secret talks collapsed after Cuba rejected U.S. demands for billions in assets. Then Trump sent F-35s," per USA Today | https://x.com/unusual_whales/status/2137991290193350887
 - 2026-12-29 13:57 ET | @unusual_whales | $SONY | PlayStation has changed its privacy policy to let Sony, $SONY, use players' personal information to train AI models. There's no dedicated opt-out. The change took effect in September, but Sony only emailed players about it in late December. | https://x.com/unusual_whales/status/2137986257032708393
