@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-29 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 371 reads, about $1.85
+Last run: 2026-12-29 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 70 min | month: 381 reads, about $1.91
 
 ## Run log (newest first)
 
+RUN 2026-12-29 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 70 min | month: 381 reads, about $1.91
 RUN 2026-12-29 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 371 reads, about $1.85
 RUN 2026-12-29 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 23 | pages: 1 | lookback: 920 min | month: 366 reads, about $1.83
 RUN 2026-12-28 18:29:39 ET | trigger: schedule | status: ok | read: 11 | new: 9 | pages: 1 | lookback: 179 min | month: 343 reads, about $1.72
@@ -45,10 +46,18 @@ RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 
 RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
-RUN 2026-12-08 13:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-29 11:37 ET | @unusual_whales | - | Russian oil sold at a record discount to global benchmarks, with some trading for less than $50 a barrel, per Bloomberg | https://x.com/unusual_whales/status/2137951024979866099
+- 2026-12-29 11:29 ET | @KawzInvests | - | @TheBigBerbowski 🎯 | https://x.com/KawzInvests/status/2137949066071814428
+- 2026-12-29 11:16 ET | @KawzInvests | - | @Frenchie_ ha yeah | https://x.com/KawzInvests/status/2137945768552017999
+- 2026-12-29 11:14 ET | @unusual_whales | $GOOGL | BREAKING: Alphabet, $GOOGL, says a hacker stole code from two of its Gemini AI models over Christmas, its first-ever SEC filing for a material cybersecurity incident. The attacker used an employee credential to copy code for Gemini 4 Hydrogen and Gemini 4 Carbon. | https://x.com/unusual_whales/status/2137945383317979537
+- 2026-12-29 11:05 ET | @KawzInvests | - | @Frenchie_ How isolated was this “isolated environment” if someone managed to walk away with code from two Gemini models? | https://x.com/KawzInvests/status/2137943007533977792
+- 2026-12-29 10:59 ET | @joinautopilot | - | Berkshire Hathaway’s biggest holdings in 2026: https://t.co/9ltbMF0V6O | https://x.com/joinautopilot/status/2137941614001525062
+- 2026-12-29 10:58 ET | @unusual_whales | - | The EU has said: We are actively monitoring the situation in Cuba after the US military strikes. | https://x.com/unusual_whales/status/2137941210425954521
+- 2026-12-29 10:48 ET | @burrytracker | - | Ray Dalio warns AI could become a smarter, more powerful "new species" than humans His reasoning: - Says AI already "has a mind of its own" - Notes 99% of all species have gone extinct - Says humans existed for only 300,000 years, per his Substack Ray Dalio is estimated to be worth $20B and believes human extinction is near | https://x.com/burrytracker/status/2137938849485443146
+- 2026-12-29 10:43 ET | @KawzInvests | $QMCO | I’ve said it a few times now. $QMCO is still my favorite way to play the air-gapped storage / cyber theme. Since I posted this, $QMCO ran nearly 40% in under two weeks. Read ↓ https://t.co/fexAlMxAVt | https://x.com/KawzInvests/status/2137937521002848721
 - 2026-12-29 10:39 ET | @unusual_whales | - | On Trump striking Cuba, per Axios: "The president remembered a year ago when he did Venezuela and wanted that feeling again," said a confidant who spoke with the president. "He got a taste for blood. His blood is up." | https://x.com/unusual_whales/status/2137936429464293715
 - 2026-12-29 10:21 ET | @unusual_whales | - | "Claude users are canceling in fury over Anthropic's hidden tracking tool," per Axios | https://x.com/unusual_whales/status/2137932108366844088
 - 2026-12-29 10:00 ET | @KawzInvests | - | This cyber problem is going to get worse before it gets better. Hackers have the asymmetrical advantage. You can block 99 out of 100 ways in, but they only have to be right once. Look at Orlando Health. Staff went back to pen and paper after the attack, and more than a week later the hospital was still trying to restore access to digital patient records. People are blaming the $KRE selloff on recession risk. Kalshi has 2027 recession odds at 28%, which looks too high to me. I think the selloff is largely about cyber risk. Regional banks that cut their cyber budgets look more exposed at a time when $BAC is spending $200M more per quarter on cyber defense than it was six months ago. Whether you’re in $QMCO for air-gapped storage, $XRX for Big Paper, $RMBS for PQC, or playing it through identity verification, cyber hardware or software, the Street is still too low on cyber spending. Until t | https://x.com/KawzInvests/status/2137926821815427286
