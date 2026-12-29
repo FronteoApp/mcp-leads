@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-29 13:40:36 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 391 reads, about $1.96
+Last run: 2026-12-29 14:40:19 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 69 min | month: 395 reads, about $1.98
 
 ## Run log (newest first)
 
+RUN 2026-12-29 14:40:19 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 69 min | month: 395 reads, about $1.98
 RUN 2026-12-29 13:40:36 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 391 reads, about $1.96
 RUN 2026-12-29 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 6 | new: 5 | pages: 1 | lookback: 70 min | month: 387 reads, about $1.94
 RUN 2026-12-29 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 70 min | month: 381 reads, about $1.91
@@ -45,10 +46,12 @@ RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 
 RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
-RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-29 14:39 ET | @unusual_whales | - | BREAKING: A federal judge has halted single-stock perpetual futures in the US, finding the CFTC likely acted unlawfully in approving them | https://x.com/unusual_whales/status/2137996926364914073
+- 2026-12-29 14:17 ET | @unusual_whales | - | "Secret talks collapsed after Cuba rejected U.S. demands for billions in assets. Then Trump sent F-35s," per USA Today | https://x.com/unusual_whales/status/2137991290193350887
+- 2026-12-29 13:57 ET | @unusual_whales | $SONY | PlayStation has changed its privacy policy to let Sony, $SONY, use players' personal information to train AI models. There's no dedicated opt-out. The change took effect in September, but Sony only emailed players about it in late December. | https://x.com/unusual_whales/status/2137986257032708393
 - 2026-12-29 13:37 ET | @unusual_whales | - | Chinese stock markets were hit by an "absolutely brutal" tech sell-off in 2026, per FT. Shanghai's Star 50 tech index has dropped nearly 40% this year, the worst-performing major tech index in the world, per Bloomberg data. | https://x.com/unusual_whales/status/2137981224014737434
 - 2026-12-29 13:17 ET | @unusual_whales | $WEN | Rising costs and debt have pushed restaurant franchisees, including operators of Wendy's, $WEN, and Subway, into bankruptcy across the US. Restaurant bankruptcy filings were up 22% this year, including at least 36 multi-unit franchisees, per Bloomberg | https://x.com/unusual_whales/status/2137976190916870231
 - 2026-12-29 12:57 ET | @unusual_whales | - | Vanguard expects the AI complex to generate about two-thirds of all US earnings growth next year. AI companies make up 39% of the US stock market, per Vanguard. In Europe, they're just 14% of the market and 11% of expected earnings growth. | https://x.com/unusual_whales/status/2137971157500297459
