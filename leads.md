@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-29 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 6 | new: 5 | pages: 1 | lookback: 70 min | month: 387 reads, about $1.94
+Last run: 2026-12-29 13:40:36 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 391 reads, about $1.96
 
 ## Run log (newest first)
 
+RUN 2026-12-29 13:40:36 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 391 reads, about $1.96
 RUN 2026-12-29 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 6 | new: 5 | pages: 1 | lookback: 70 min | month: 387 reads, about $1.94
 RUN 2026-12-29 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 70 min | month: 381 reads, about $1.91
 RUN 2026-12-29 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 371 reads, about $1.85
@@ -45,10 +46,12 @@ RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 
 RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
 RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
-RUN 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-29 13:37 ET | @unusual_whales | - | Chinese stock markets were hit by an "absolutely brutal" tech sell-off in 2026, per FT. Shanghai's Star 50 tech index has dropped nearly 40% this year, the worst-performing major tech index in the world, per Bloomberg data. | https://x.com/unusual_whales/status/2137981224014737434
+- 2026-12-29 13:17 ET | @unusual_whales | $WEN | Rising costs and debt have pushed restaurant franchisees, including operators of Wendy's, $WEN, and Subway, into bankruptcy across the US. Restaurant bankruptcy filings were up 22% this year, including at least 36 multi-unit franchisees, per Bloomberg | https://x.com/unusual_whales/status/2137976190916870231
+- 2026-12-29 12:57 ET | @unusual_whales | - | Vanguard expects the AI complex to generate about two-thirds of all US earnings growth next year. AI companies make up 39% of the US stock market, per Vanguard. In Europe, they're just 14% of the market and 11% of expected earnings growth. | https://x.com/unusual_whales/status/2137971157500297459
 - 2026-12-29 12:38 ET | @unusual_whales | - | The Trump administration pressed Cuba to give up control of ports, land and other state-owned industries in exchange for sanctions relief, per a year-long USA Today investigation. "It's more than extortion: It's submission," said one high-level Cuban official. | https://x.com/unusual_whales/status/2137966376170217927
 - 2026-12-29 12:25 ET | @unusual_whales | - | Video games could soon cost half as much to make. Morgan Stanley estimates AI could cut development costs by nearly 50%, worth about $22 billion a year in extra profit for game makers. SperidLabs is building for that shift. Its new open-source AI model, Mundus, turns one sentence into an entire 3D world. The worlds can be exported to Unity and Unreal, and it runs on a single gaming GPU. | https://x.com/unusual_whales/status/2137963147730514087
 - 2026-12-29 12:17 ET | @unusual_whales | $ANT | AlphaFold2 coauthor Martin Steinegger says Anthropic, $ANT, used his free tool Foldseek to find DNA-cutting enzymes it's now seeking a patent on, while Claude blocks his own biology research. | https://x.com/unusual_whales/status/2137961091346858017
