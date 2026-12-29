@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-29 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 70 min | month: 381 reads, about $1.91
+Last run: 2026-12-29 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 6 | new: 5 | pages: 1 | lookback: 70 min | month: 387 reads, about $1.94
 
 ## Run log (newest first)
 
+RUN 2026-12-29 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 6 | new: 5 | pages: 1 | lookback: 70 min | month: 387 reads, about $1.94
 RUN 2026-12-29 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 70 min | month: 381 reads, about $1.91
 RUN 2026-12-29 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 371 reads, about $1.85
 RUN 2026-12-29 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 23 | new: 23 | pages: 1 | lookback: 920 min | month: 366 reads, about $1.83
@@ -45,10 +46,14 @@ RUN 2026-12-09 10:40:17 ET | trigger: workflow_dispatch | status: ok | read: 13 
 RUN 2026-12-09 09:40:16 ET | trigger: workflow_dispatch | status: ok | read: 81 | new: 71 | pages: 1 | lookback: 1100 min
 RUN 2026-12-08 19:17:07 ET | trigger: schedule | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-08 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 11 | pages: 1 | lookback: 90 min
-RUN 2026-12-08 14:40:18 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 12 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-29 12:38 ET | @unusual_whales | - | The Trump administration pressed Cuba to give up control of ports, land and other state-owned industries in exchange for sanctions relief, per a year-long USA Today investigation. "It's more than extortion: It's submission," said one high-level Cuban official. | https://x.com/unusual_whales/status/2137966376170217927
+- 2026-12-29 12:25 ET | @unusual_whales | - | Video games could soon cost half as much to make. Morgan Stanley estimates AI could cut development costs by nearly 50%, worth about $22 billion a year in extra profit for game makers. SperidLabs is building for that shift. Its new open-source AI model, Mundus, turns one sentence into an entire 3D world. The worlds can be exported to Unity and Unreal, and it runs on a single gaming GPU. | https://x.com/unusual_whales/status/2137963147730514087
+- 2026-12-29 12:17 ET | @unusual_whales | $ANT | AlphaFold2 coauthor Martin Steinegger says Anthropic, $ANT, used his free tool Foldseek to find DNA-cutting enzymes it's now seeking a patent on, while Claude blocks his own biology research. | https://x.com/unusual_whales/status/2137961091346858017
+- 2026-12-29 12:04 ET | @sunxliao | $ZCSH | $ZCSH best performing non-leveraged ETF in the world today. Again... ETFs aren't boring! 🫡 https://t.co/XPQ3YL7Df8 https://t.co/eLp9LQtevW | https://x.com/sunxliao/status/2137957989973971028
+- 2026-12-29 11:58 ET | @unusual_whales | - | Trump called Cuba's drones "very powerful weapons" that could threaten the US. But one of the drones the administration showed appears to be a Skywalker X8, a hobbyist foam drone that's been sold online for over a decade for about $200, per drone experts. | https://x.com/unusual_whales/status/2137956309765140527
 - 2026-12-29 11:37 ET | @unusual_whales | - | Russian oil sold at a record discount to global benchmarks, with some trading for less than $50 a barrel, per Bloomberg | https://x.com/unusual_whales/status/2137951024979866099
 - 2026-12-29 11:29 ET | @KawzInvests | - | @TheBigBerbowski 🎯 | https://x.com/KawzInvests/status/2137949066071814428
 - 2026-12-29 11:16 ET | @KawzInvests | - | @Frenchie_ ha yeah | https://x.com/KawzInvests/status/2137945768552017999
