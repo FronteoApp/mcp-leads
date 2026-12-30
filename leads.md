@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-30 14:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 69 min | month: 487 reads, about $2.44
+Last run: 2026-12-30 15:25:21 ET | trigger: schedule | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 55 min | month: 492 reads, about $2.46
 
 ## Run log (newest first)
 
+RUN 2026-12-30 15:25:21 ET | trigger: schedule | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 55 min | month: 492 reads, about $2.46
 RUN 2026-12-30 14:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 69 min | month: 487 reads, about $2.44
 RUN 2026-12-30 13:40:20 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 477 reads, about $2.39
 RUN 2026-12-30 12:40:42 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 5 | pages: 1 | lookback: 70 min | month: 472 reads, about $2.36
@@ -45,10 +46,13 @@ RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 
 RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 | new: 90 | pages: 1 | lookback: 1100 min
-RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-30 15:24 ET | @KawzInvests | - | @OptimusDelta 🤝🤝 | https://x.com/KawzInvests/status/2138370557242728494
+- 2026-12-30 15:09 ET | @unusual_whales | - | BREAKING: Fed minutes show almost all officials think more rate hikes are likely needed. Most said progress toward 2% inflation has stalled, and every official backed December's 25-basis-point hike. Officials also flagged cyberattacks, a "reassessment of tech-sector prospects" and geopolitics as risks. | https://x.com/unusual_whales/status/2138366764576592129
+- 2026-12-30 15:08 ET | @insiderwave | - | President Donald Trump posted the following charts on truth social suggesting a buying opportunity in the stock market https://t.co/60lsQVk8hv | https://x.com/insiderwave/status/2138366702093992068
+- 2026-12-30 14:46 ET | @unusual_whales | - | Trump posted a chart called "The Cuba Rally?" a day after striking Cuba: "History suggests geopolitical shocks can create buying opportunities." It shows stocks up 11.2% after Maduro's capture and 16.5% after the Iran war began, and projects +15% from here. https://t.co/9HYkrlxi0p | https://x.com/unusual_whales/status/2138360991536832827
 - 2026-12-30 14:36 ET | @NoLimitGains | - | In 2008 it was $65 billion. Now it's $486 billion. https://t.co/7moKNlxpsc | https://x.com/NoLimitGains/status/2138358643699392785
 - 2026-12-30 14:29 ET | @unusual_whales | $AVGO $ORCL | Broadcom, $AVGO, is lending Oracle, $ORCL, up to $15.7 billion so Oracle can buy AI chips that Broadcom makes for OpenAI, per The Information. Here's how the loop works: 1. OpenAI designs custom AI chips, called Jalapeño, with Broadcom 2. Broadcom lends Oracle up to $15.7 billion, at 5.5% interest, to buy those chips 3. Oracle puts the chips in data centers and leases the computing power to OpenAI 4. OpenAI pays Oracle for that computing power 5. Oracle uses that money to pay back Broadcom | https://x.com/unusual_whales/status/2138356698125672639
 - 2026-12-30 14:28 ET | @burrytracker | - | Opposite of Cramer outperforms Politicians https://t.co/UzqLfTMK5A https://t.co/ShXNUlHhlS | https://x.com/burrytracker/status/2138356660792164485
@@ -1545,7 +1549,3 @@ RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 |
 - 2026-12-02 15:30 ET | @unusual_whales | - | BREAKING: The stock trading bill scheduled for a vote next Wednesday would ban all 3 branches of government from buying and selling stocks, as well as prediction markets. | https://x.com/unusual_whales/status/2128225429756784895
 - 2026-12-02 15:21 ET | @sunxliao | $ARQQ $LAES | Absolutely insane $LAES move, think $ARQQ is next to run... both are post-quantum cybersecurity tickers. 🫡 https://t.co/5UnaLxVOrh https://t.co/ActAXLbLDz | https://x.com/sunxliao/status/2128223128807690665
 - 2026-12-02 15:20 ET | @unusual_whales | $ANT | Anthropic, $ANT, is up 1% today. Market tide has been bearish despite the move, with -$19.8M in net call premium against $1.4M in net put premium. Calls are being sold even as the stock climbs back from its morning lows. https://t.co/wuVHU2Ztvn | https://x.com/unusual_whales/status/2128222893213438061
-- 2026-12-02 15:20 ET | @joinautopilot | - | Warren Buffett outperformed Nancy Pelosi in 2026 https://t.co/s0SAFG3xqt | https://x.com/joinautopilot/status/2128222853237502190
-- 2026-12-02 15:06 ET | @unusual_whales | - | JUST IN: Sales of prepper supplies surge to unprecedented levels, per Whop. Driven by AI doomsday scenarios, online sellers are cashing in, as prominent tech figures such as Elon Musk claim we've entered "the singularity" (source: https://t.co/DpfVXvgzIc) https://t.co/Nw70Ellme4 | https://x.com/unusual_whales/status/2128219222904041555
-- 2026-12-02 14:48 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is down 2.6% today. This is after Nvidia's Huang spoke at their GTC and said he was "happy to be back." Market tide has been bearish all session, with $45M in net put premium against -$21M in net call premium. Puts are being bought while calls are being sold. https://t.co/70aTnb1bfB | https://x.com/unusual_whales/status/2128214697925284323
-- 2026-12-02 14:28 ET | @unusual_whales | - | BREAKING: Senator Warren and Wyden are questioning whether Nvidia changed its accounting to hide suspect chip sales. Last year, Nvidia began reporting revenue by customer HQ, not billing address, erasing Singapore from its breakdown. The SEC is probing its accounting. | https://x.com/unusual_whales/status/2128209628328792475
