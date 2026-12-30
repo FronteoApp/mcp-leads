@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-30 09:40:29 ET | trigger: workflow_dispatch | status: ok | read: 39 | new: 39 | pages: 1 | lookback: 1090 min | month: 437 reads, about $2.19
+Last run: 2026-12-30 10:40:20 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 69 min | month: 449 reads, about $2.25
 
 ## Run log (newest first)
 
+RUN 2026-12-30 10:40:20 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 69 min | month: 449 reads, about $2.25
 RUN 2026-12-30 09:40:29 ET | trigger: workflow_dispatch | status: ok | read: 39 | new: 39 | pages: 1 | lookback: 1090 min | month: 437 reads, about $2.19
 RUN 2026-12-29 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 2 | pages: 1 | lookback: 70 min | month: 398 reads, about $1.99
 RUN 2026-12-29 14:40:19 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 69 min | month: 395 reads, about $1.98
@@ -45,10 +46,18 @@ RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 
 RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
-RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 | new: 15 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-30 10:37 ET | @unusual_whales | - | Cuba holds about 5.5 million tonnes of nickel reserves and 500,000 tonnes of cobalt, ranking third in the world for cobalt reserves behind Congo and Australia, according to USGS-based estimates. | https://x.com/unusual_whales/status/2138298314470625285
+- 2026-12-30 10:31 ET | @KawzInvests | - | @0xDamien 😆 | https://x.com/KawzInvests/status/2138296893134278845
+- 2026-12-30 10:31 ET | @KawzInvests | - | @SportsFanLFG https://t.co/3ZDKldC55v | https://x.com/KawzInvests/status/2138296829036974274
+- 2026-12-30 10:30 ET | @KawzInvests | - | @RealDennisS22 Nice! | https://x.com/KawzInvests/status/2138296762016399488
+- 2026-12-30 10:30 ET | @KawzInvests | - | @rk8215 🫡 | https://x.com/KawzInvests/status/2138296724854550963
+- 2026-12-30 10:30 ET | @sunxliao | $BB | $BB let's go for the 2X at $20... A great honor watching this one with y'all! What a crazy comeback... 🫡 https://t.co/nBaFjT4vGC https://t.co/ZYARr5GjGi | https://x.com/sunxliao/status/2138296645108564229
+- 2026-12-30 10:23 ET | @KawzInvests | $BB | $BB up 10% today. you guys having fun yet? https://t.co/dzW1Z6WJdG https://t.co/ohYJp4rDpg | https://x.com/KawzInvests/status/2138294920343351509
+- 2026-12-30 10:23 ET | @unusual_whales | - | Trump: I just spoke to Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war | https://x.com/unusual_whales/status/2138294879050768478
+- 2026-12-30 09:57 ET | @unusual_whales | - | CEOs are telling staff to print crucial records on paper, like colleagues' phone numbers, in case AI cyberattacks knock out their systems, per WSJ. | https://x.com/unusual_whales/status/2138288247843270971
 - 2026-12-30 09:40 ET | @sunxliao | $ZCSH $ZEC | $ZCSH is once again the world's best performing non-leveraged ETF today... looks like $ZEC wants to test $1K soon. https://t.co/M1C5k6IN5x https://t.co/Xf7oj1Kigt | https://x.com/sunxliao/status/2138284002448670926
 - 2026-12-30 09:37 ET | @unusual_whales | - | Young people fear AI is taking their jobs, and the evidence suggests they may be right, per Reuters. In France, hiring of 21- to 29-year-olds in AI-exposed jobs is 28% below November 2022 levels. Studies in the US and South Korea show similar drops. | https://x.com/unusual_whales/status/2138283214460379331
 - 2026-12-30 09:34 ET | @sunxliao | - | @Albus_07 @wliang Thank you so much for your kind words! It genuinely means so much | https://x.com/sunxliao/status/2138282581594677501
@@ -1540,8 +1549,3 @@ RUN 2026-12-09 11:40:27 ET | trigger: workflow_dispatch | status: ok | read: 18 
 - 2026-12-01 18:24 ET | @insiderwave | - | 🚨BREAKING Legendary investor Warren Buffett dies at 96 https://t.co/Oxi1N0SsEQ | https://x.com/insiderwave/status/2127906763077030251
 - 2026-12-01 18:13 ET | @burrytracker | - | Michael Burry paying respect to Warren Buffett https://t.co/dJaEeCh8T1 https://t.co/mPd2yzFnYJ | https://x.com/burrytracker/status/2127904066672156826
 - 2026-12-01 18:11 ET | @sunxliao | - | Rest in peace to Warren Buffett. 🙏 An absolute inspiration for many generations of investors to come. https://t.co/xlGccZEmmV | https://x.com/sunxliao/status/2127903477187907942
-- 2026-12-01 18:11 ET | @KawzInvests | - | Warren Buffett has passed away at the age of 96. An inspiration to generations of investors. Rest in peace, legend. https://t.co/rDvXco22h3 | https://x.com/KawzInvests/status/2127903474633617602
-- 2026-12-01 18:05 ET | @burrytracker | - | Rest in peace Legend Warren Buffett dies at age 96 https://t.co/w83Y5TEeIG | https://x.com/burrytracker/status/2127902015380664698
-- 2026-12-01 17:58 ET | @unusual_whales | - | Unusual Whales's Cyber Monday sale ENDS TODAY. Up to 35% off the first year! Come join our trading community, build out your dream trading data dashboards, and swim with the market this year! Join here: https://t.co/XbFdFfa4UL https://t.co/ymawLZEuxb | https://x.com/unusual_whales/status/2127900046545060043
-- 2026-12-01 17:53 ET | @joinautopilot | $RKT $TECH | Breaking: S&amp;P 500 just announced latest changes Stocks added: • Rocket Companies $RKT Stocks removed: • Bio-Techne $TECH Changes take effect before open on Friday, December 4 https://t.co/Q512lRWZbf | https://x.com/joinautopilot/status/2127899000414052767
-- 2026-12-01 16:31 ET | @unusual_whales | $AAPL | BREAKING: Apple, $AAPL, now says OpenAI stole at least 481 of its trade secrets, up from 104 in August, calling it "the tip of the iceberg." Apple's new filing says OpenAI took secrets on product strategy, costs, pricing and employee salaries, and asks to update its lawsuit. | https://x.com/unusual_whales/status/2127878152491778140
