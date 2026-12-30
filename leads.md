@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-30 11:40:21 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 10 | pages: 1 | lookback: 70 min | month: 465 reads, about $2.33
+Last run: 2026-12-30 12:40:42 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 5 | pages: 1 | lookback: 70 min | month: 472 reads, about $2.36
 
 ## Run log (newest first)
 
+RUN 2026-12-30 12:40:42 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 5 | pages: 1 | lookback: 70 min | month: 472 reads, about $2.36
 RUN 2026-12-30 11:40:21 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 10 | pages: 1 | lookback: 70 min | month: 465 reads, about $2.33
 RUN 2026-12-30 10:40:20 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 69 min | month: 449 reads, about $2.25
 RUN 2026-12-30 09:40:29 ET | trigger: workflow_dispatch | status: ok | read: 39 | new: 39 | pages: 1 | lookback: 1090 min | month: 437 reads, about $2.19
@@ -45,10 +46,14 @@ RUN 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 
 RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
-RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-30 12:37 ET | @unusual_whales | - | Former Israeli Prime Minister Benjamin Netanyahu is reportedly refusing to leave the official prime minister's residence in Jerusalem until security work on his private home is finished, per TIME. His successor, Gadi Eisenkot, has been staying elsewhere in the meantime. | https://x.com/unusual_whales/status/2138328512440193118
+- 2026-12-30 12:28 ET | @KawzInvests | - | @Remzztrades Agreed | https://x.com/KawzInvests/status/2138326354068386122
+- 2026-12-30 12:17 ET | @unusual_whales | - | AI researchers have found new weaknesses in some of the cryptography that protects the internet, and governments are urging a faster move to post-quantum encryption. BCG puts the cost at 2.5% to 5% of a year's IT budget. For global banks, a rushed switch could reach $25B. | https://x.com/unusual_whales/status/2138323479330009410
+- 2026-12-30 12:04 ET | @KawzInvests | - | @MGBreakdowns https://t.co/B09zOtXBWE | https://x.com/KawzInvests/status/2138320296926949590
+- 2026-12-30 11:57 ET | @unusual_whales | - | Restaurant bankruptcies hit a record high in 2026, per CNBC. BankruptcyData counted 683 restaurant filings by early November, already more than all of 2025 (560) or 2024 (508). | https://x.com/unusual_whales/status/2138318446001578134
 - 2026-12-30 11:37 ET | @unusual_whales | - | Gucci is under fire after a leaked video showed CEO Francesca Bellettini telling staff the brand "ripped off the consumer" on its Marmont bag. Consumer group Codacons has filed an antitrust complaint. Gucci says the clips were taken out of context. | https://x.com/unusual_whales/status/2138313412807389304
 - 2026-12-30 11:32 ET | @KawzInvests | - | @allday_stocks https://t.co/v9Cabx9HHl | https://x.com/KawzInvests/status/2138312232220135657
 - 2026-12-30 11:19 ET | @NoLimitGains | - | This closes in 2 days. Last chance to enter: https://t.co/GzuUJtbvoy | https://x.com/NoLimitGains/status/2138308974424256981
@@ -1544,8 +1549,3 @@ RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 
 - 2026-12-02 12:56 ET | @unusual_whales | - | BREAKING: Flock Safety informed employees it plans to lay off roughly 28% of its staff, per Axios | https://x.com/unusual_whales/status/2128186433517072817
 - 2026-12-02 12:53 ET | @joinautopilot | $BTDR $CLSK $FRMI $IREN $SHAZ | Breaking: Leopold Aschenbrenner’s holdings are spiking today • $FRMI Fermi: +7.4% • $CLSK CleanSpark: +7.1% • $BTDR Bitdeer: +5.6% • $IREN IREN: +4.1% • $SHAZ SharonAI: +2.9% $SHAZ more than 50% of his tracked portfolio https://t.co/1lIed9HPsr | https://x.com/joinautopilot/status/2128185793441079519
 - 2026-12-02 12:43 ET | @unusual_whales | - | JUST IN: Trump says he'll continue donating 100% of his $400,000 presidential salary. He donated his first paycheck of his second term to White House renovations. | https://x.com/unusual_whales/status/2128183162001854570
-- 2026-12-02 12:33 ET | @burrytracker | - | @LeadingReport Welcome to the end games | https://x.com/burrytracker/status/2128180740370334140
-- 2026-12-02 12:27 ET | @unusual_whales | - | Business Insider is cutting about 25% of its staff as AI answers eat into search traffic, per Reuters. CEO Christian Baesler told staff BI will shift to a "franchise" model. | https://x.com/unusual_whales/status/2128179135512187294
-- 2026-12-02 12:18 ET | @NoLimitGains | - | Robert Kiyosaki has predicted "the biggest crash in history" almost every year since 2011. The S&amp;P 500 has more than TRIPLED since then. This is the track record of a guy millions of people take money advice from: - His 2002 book said the biggest crash ever would hit in 2016. https://t.co/6EauX2gS1v | https://x.com/NoLimitGains/status/2128176894017249531
-- 2026-12-02 12:07 ET | @unusual_whales | $NVDA | lThe Justice Department has officially subpoenaed Nvidia, $NVDA, as a witness in its criminal probes into AI chip smuggling to China, per Bloomberg. Nvidia isn't the focus, a source told Reuters. Nvidia says it cooperates with all government requests. | https://x.com/unusual_whales/status/2128174324934988166
-- 2026-12-02 12:06 ET | @joinautopilot | $GE $LMT | Breaking: the Trump administration just awarded $1,800,000,000 to build 25 new Coast Guard helicopters 4 stocks worth watching: • Lockheed Martin $LMT *Won the $1.8B contract to build 25 new Coast Guard helicopters • GE Aerospace $GE *Builds engines powering every one of the https://t.co/blDgfxcOq6 | https://x.com/joinautopilot/status/2128174081652474270
