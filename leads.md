@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-30 13:40:20 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 477 reads, about $2.39
+Last run: 2026-12-30 14:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 69 min | month: 487 reads, about $2.44
 
 ## Run log (newest first)
 
+RUN 2026-12-30 14:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 9 | pages: 1 | lookback: 69 min | month: 487 reads, about $2.44
 RUN 2026-12-30 13:40:20 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 477 reads, about $2.39
 RUN 2026-12-30 12:40:42 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 5 | pages: 1 | lookback: 70 min | month: 472 reads, about $2.36
 RUN 2026-12-30 11:40:21 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 10 | pages: 1 | lookback: 70 min | month: 465 reads, about $2.33
@@ -45,10 +46,18 @@ RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 |
 RUN 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 | new: 90 | pages: 1 | lookback: 1100 min
 RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
-RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-30 14:36 ET | @NoLimitGains | - | In 2008 it was $65 billion. Now it's $486 billion. https://t.co/7moKNlxpsc | https://x.com/NoLimitGains/status/2138358643699392785
+- 2026-12-30 14:29 ET | @unusual_whales | $AVGO $ORCL | Broadcom, $AVGO, is lending Oracle, $ORCL, up to $15.7 billion so Oracle can buy AI chips that Broadcom makes for OpenAI, per The Information. Here's how the loop works: 1. OpenAI designs custom AI chips, called Jalapeño, with Broadcom 2. Broadcom lends Oracle up to $15.7 billion, at 5.5% interest, to buy those chips 3. Oracle puts the chips in data centers and leases the computing power to OpenAI 4. OpenAI pays Oracle for that computing power 5. Oracle uses that money to pay back Broadcom | https://x.com/unusual_whales/status/2138356698125672639
+- 2026-12-30 14:28 ET | @burrytracker | - | Opposite of Cramer outperforms Politicians https://t.co/UzqLfTMK5A https://t.co/ShXNUlHhlS | https://x.com/burrytracker/status/2138356660792164485
+- 2026-12-30 14:25 ET | @joinautopilot | - | He really might just pull it off https://t.co/PrE8fFa52e | https://x.com/joinautopilot/status/2138355851161465040
+- 2026-12-30 14:21 ET | @unusual_whales | - | House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February, per CNBC | https://x.com/unusual_whales/status/2138354906360889514
+- 2026-12-30 14:09 ET | @unusual_whales | - | Yoga and Pilates businesses made $1.25M on Whop in the last 90 days, up 1,352% from the previous 90. Per Ipsos, 73% of Americans making 2027 resolutions plan to exercise more. https://t.co/PblUVm5679 | https://x.com/unusual_whales/status/2138351695537315845
+- 2026-12-30 13:55 ET | @KawzInvests | - | @RJCcapital @BillAckman 🫰 | https://x.com/KawzInvests/status/2138348363875770466
+- 2026-12-30 13:48 ET | @KawzInvests | - | Just stating the obvious..@BillAckman going "DEFCON 1" on cyber doesn’t feel like a great sign. The popular names are looking more crowded. This is where you become very selective. https://t.co/5oP12S5G0Y | https://x.com/KawzInvests/status/2138346444549468380
+- 2026-12-30 13:40 ET | @sunxliao | $IONQ $QPUX $QTUP | $QTUP think the quantum basket is ready for another rally given the unreal strength in cybersecurity... $IONQ showing good price action today and usually leads the way. There's also $QPUX (outperforms during short term uptrends) but just be careful with leverage, as LETFs reset daily. | https://x.com/sunxliao/status/2138344588075208796
 - 2026-12-30 13:38 ET | @unusual_whales | - | A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them, per CBS | https://x.com/unusual_whales/status/2138343976596103333
 - 2026-12-30 13:17 ET | @unusual_whales | $NVDA | Trump reportedly asked to "see a photo" of Alice Huang after being briefed on her affair with Nvidia, $NVDA, CEO Jensen Huang, per NYT. | https://x.com/unusual_whales/status/2138338578724008363
 - 2026-12-30 13:06 ET | @joinautopilot | $NANO | Breaking: The Trump administration just signed a $250M loan for U.S. battery plant It's part of a Pentagon push to cut Chinese parts out of military batteries 3 stocks worth watching: • Forge Nano Holdings $NANO *Got the $250M conditional loan to expand North Carolina battery plant • Novonix $NVX *Makes U.S. synthetic graphite for batteries • Amprius Technologies $AMPX *Won up to $75M from the Pentagon to build military drone batteries in the U.S. | https://x.com/joinautopilot/status/2138335867118710860
@@ -1540,12 +1549,3 @@ RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 
 - 2026-12-02 15:06 ET | @unusual_whales | - | JUST IN: Sales of prepper supplies surge to unprecedented levels, per Whop. Driven by AI doomsday scenarios, online sellers are cashing in, as prominent tech figures such as Elon Musk claim we've entered "the singularity" (source: https://t.co/DpfVXvgzIc) https://t.co/Nw70Ellme4 | https://x.com/unusual_whales/status/2128219222904041555
 - 2026-12-02 14:48 ET | @unusual_whales | $NVDA | Nvidia, $NVDA, is down 2.6% today. This is after Nvidia's Huang spoke at their GTC and said he was "happy to be back." Market tide has been bearish all session, with $45M in net put premium against -$21M in net call premium. Puts are being bought while calls are being sold. https://t.co/70aTnb1bfB | https://x.com/unusual_whales/status/2128214697925284323
 - 2026-12-02 14:28 ET | @unusual_whales | - | BREAKING: Senator Warren and Wyden are questioning whether Nvidia changed its accounting to hide suspect chip sales. Last year, Nvidia began reporting revenue by customer HQ, not billing address, erasing Singapore from its breakdown. The SEC is probing its accounting. | https://x.com/unusual_whales/status/2128209628328792475
-- 2026-12-02 14:11 ET | @unusual_whales | - | Taylor Swift has been hit with a $133,288 tax bill on her NYC properties under Mayor Mamdani's new pied-à-terre tax, per Page Six. That's about $71,000 on her Tribeca penthouses and $62,000 on her townhouse next door. | https://x.com/unusual_whales/status/2128205513976631326
-- 2026-12-02 13:50 ET | @sunxliao | $SHAZ | $SHAZ still noticing low engagement on my posts for this... moving in stealth mode! Watching daily gold today. 🫡 https://t.co/nO6MdBCFB5 https://t.co/VgALl9PQQe | https://x.com/sunxliao/status/2128200151802266023
-- 2026-12-02 13:49 ET | @MorningBrew | - | Bad Bunny's record year— • 5x Spotify No. 1 artist • 5x Spotify No. 1 album • Grammy Album of the Year (first Spanish-language record to win) • 4th-most watched Super Bowl Halftime Show (128.2M viewers) https://t.co/iKSW4y4D4O https://t.co/31T9KnWdEC | https://x.com/MorningBrew/status/2128199787904155837
-- 2026-12-02 13:45 ET | @MorningBrew | - | Bad Bunny has done it again—He's Spotify's Top Artist for a record fifth time In 2026: • 19.5 billion streams • No. 1 Album - DeBÍ TiRAR MáS FOToS (5 billion streams) • 40% of streams from non-Spanish-speaking countries Across his five years at No. 1 (2020-22, 2025-26): https://t.co/NK2Vsba2db | https://x.com/MorningBrew/status/2128198815349973370
-- 2026-12-02 13:42 ET | @unusual_whales | - | “I could end the deficit in 5 minutes. You just pass a law that says that anytime there is a deficit of more than 3% of GDP all sitting members of congress are ineligible for reelection," Warren Buffett once said. | https://x.com/unusual_whales/status/2128198009913782693
-- 2026-12-02 13:32 ET | @NoLimitGains | - | Unpopular opinion: business was better when it was HARD to start one. The hard part used to keep most people out. Now you can launch from your bed in an hour, so everybody does. Starting got 100x easier. Standing out got 100x harder. | https://x.com/NoLimitGains/status/2128195565855064430
-- 2026-12-02 13:31 ET | @burrytracker | - | @zerohedge bars | https://x.com/burrytracker/status/2128195409927684156
-- 2026-12-02 13:26 ET | @unusual_whales | - | Goldman sees gold at $4,650 by end-2027 and a record $5,600 by end-2028, driven by central bank buying and eventual Fed cuts. It expects central banks to buy 60 tonnes a month through 2028, more than triple the pre-2022 pace of 17. | https://x.com/unusual_whales/status/2128193983234834815
-- 2026-12-02 13:11 ET | @MorningBrew | - | I gotta meet this guy! https://t.co/pHGQZ29nwe | https://x.com/MorningBrew/status/2128190274853806299
