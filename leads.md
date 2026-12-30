@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-30 10:40:20 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 69 min | month: 449 reads, about $2.25
+Last run: 2026-12-30 11:40:21 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 10 | pages: 1 | lookback: 70 min | month: 465 reads, about $2.33
 
 ## Run log (newest first)
 
+RUN 2026-12-30 11:40:21 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 10 | pages: 1 | lookback: 70 min | month: 465 reads, about $2.33
 RUN 2026-12-30 10:40:20 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 69 min | month: 449 reads, about $2.25
 RUN 2026-12-30 09:40:29 ET | trigger: workflow_dispatch | status: ok | read: 39 | new: 39 | pages: 1 | lookback: 1090 min | month: 437 reads, about $2.19
 RUN 2026-12-29 15:40:21 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 2 | pages: 1 | lookback: 70 min | month: 398 reads, about $1.99
@@ -45,10 +46,19 @@ RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 |
 RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 10 | new: 8 | pages: 1 | lookback: 90 min
-RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-30 11:37 ET | @unusual_whales | - | Gucci is under fire after a leaked video showed CEO Francesca Bellettini telling staff the brand "ripped off the consumer" on its Marmont bag. Consumer group Codacons has filed an antitrust complaint. Gucci says the clips were taken out of context. | https://x.com/unusual_whales/status/2138313412807389304
+- 2026-12-30 11:32 ET | @KawzInvests | - | @allday_stocks https://t.co/v9Cabx9HHl | https://x.com/KawzInvests/status/2138312232220135657
+- 2026-12-30 11:19 ET | @NoLimitGains | - | This closes in 2 days. Last chance to enter: https://t.co/GzuUJtbvoy | https://x.com/NoLimitGains/status/2138308974424256981
+- 2026-12-30 11:17 ET | @unusual_whales | - | BREAKING: The Pentagon says China is rehearsing how to take Taiwan by force, and how to keep the US out of the fight. Its new report says Beijing's military made real progress in 2025, including live-fire missile drills closer to Taiwan than at any time since 1996, per Politico. | https://x.com/unusual_whales/status/2138308379768688863
+- 2026-12-30 11:15 ET | @burrytracker | - | https://t.co/vBrAcbUDuY https://t.co/PckMILyaI5 | https://x.com/burrytracker/status/2138307937957499313
+- 2026-12-30 11:06 ET | @burrytracker | $PANW | Michael Burry's $PANW short going against Palo Alto Networks up 13% from his disclosure Burry’s short case: 1. Cybersecurity stocks rallied on post-quantum fear, but Burry says that narrative may be overdone 2. He says Palo Alto's "one cloud" model is vulnerable as Al improves, on a much shorter timeline than quantum computing 3. He thinks the valuation has gotten too stretched, writing that PANW went from under 10x sales to about 30x and "the oxygen is getting thin" | https://x.com/burrytracker/status/2138305821205295190
+- 2026-12-30 11:02 ET | @KawzInvests | - | QNX has better margins then SNDK and your bearish? https://t.co/xZdN8vEB3N | https://x.com/KawzInvests/status/2138304741847293975
+- 2026-12-30 11:00 ET | @NoLimitGains | - | 7 out of 10 Americans aged 25 to 34 who live with their parents HAVE A JOB. They go to work every day and drive home to their childhood bedroom. 25.2 million adults under 35 lived with their parents in 2025, the most ever recorded, per Realtor. com. The typical home is listed at $430,000. | https://x.com/NoLimitGains/status/2138304147740856674
+- 2026-12-30 10:57 ET | @unusual_whales | - | Google says a hacker used a flaw involving an employee credential to steal code from its Gemini 4 Hydrogen and Gemini 4 Carbon models on Dec 24 and 25. Experts call it the first disclosed theft of AI model code from a major Silicon Valley company. | https://x.com/unusual_whales/status/2138303346629112032
+- 2026-12-30 10:52 ET | @joinautopilot | - | Biggest IPOs of 2026 performance: https://t.co/wL1FyPud6g | https://x.com/joinautopilot/status/2138302097795772427
 - 2026-12-30 10:37 ET | @unusual_whales | - | Cuba holds about 5.5 million tonnes of nickel reserves and 500,000 tonnes of cobalt, ranking third in the world for cobalt reserves behind Congo and Australia, according to USGS-based estimates. | https://x.com/unusual_whales/status/2138298314470625285
 - 2026-12-30 10:31 ET | @KawzInvests | - | @0xDamien 😆 | https://x.com/KawzInvests/status/2138296893134278845
 - 2026-12-30 10:31 ET | @KawzInvests | - | @SportsFanLFG https://t.co/3ZDKldC55v | https://x.com/KawzInvests/status/2138296829036974274
@@ -1539,13 +1549,3 @@ RUN 2026-12-09 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 13 
 - 2026-12-02 12:18 ET | @NoLimitGains | - | Robert Kiyosaki has predicted "the biggest crash in history" almost every year since 2011. The S&amp;P 500 has more than TRIPLED since then. This is the track record of a guy millions of people take money advice from: - His 2002 book said the biggest crash ever would hit in 2016. https://t.co/6EauX2gS1v | https://x.com/NoLimitGains/status/2128176894017249531
 - 2026-12-02 12:07 ET | @unusual_whales | $NVDA | lThe Justice Department has officially subpoenaed Nvidia, $NVDA, as a witness in its criminal probes into AI chip smuggling to China, per Bloomberg. Nvidia isn't the focus, a source told Reuters. Nvidia says it cooperates with all government requests. | https://x.com/unusual_whales/status/2128174324934988166
 - 2026-12-02 12:06 ET | @joinautopilot | $GE $LMT | Breaking: the Trump administration just awarded $1,800,000,000 to build 25 new Coast Guard helicopters 4 stocks worth watching: • Lockheed Martin $LMT *Won the $1.8B contract to build 25 new Coast Guard helicopters • GE Aerospace $GE *Builds engines powering every one of the https://t.co/blDgfxcOq6 | https://x.com/joinautopilot/status/2128174081652474270
-- 2026-12-02 11:54 ET | @unusual_whales | - | BREAKING: The US Senate unanimously passed a second bill to force the release of more Epstein files, sending it to Trump's desk. It would let Congress, states and victims sue the Justice Department to get unredacted records. | https://x.com/unusual_whales/status/2128170853154316658
-- 2026-12-01 18:44 ET | @MorningBrew | - | Investing legend Warren Buffett passed away today at the age of 96, Berkshire Hathaway announced https://t.co/RmEm5oLKkO | https://x.com/MorningBrew/status/2127911865942495321
-- 2026-12-01 18:31 ET | @unusual_whales | - | Google says hackers are using AI to run attacks with much less human involvement than before. Read more: https://t.co/51SGsbthKo | https://x.com/unusual_whales/status/2127908351405117647
-- 2026-12-01 18:30 ET | @KawzInvests | - | @michaelsikand RIP | https://x.com/KawzInvests/status/2127908267233812912
-- 2026-12-01 18:29 ET | @KawzInvests | - | @respicepostte1 bruh | https://x.com/KawzInvests/status/2127907945698783374
-- 2026-12-01 18:28 ET | @KawzInvests | - | @Youssef_Lasri1 RIP legend | https://x.com/KawzInvests/status/2127907846293532903
-- 2026-12-01 18:28 ET | @KawzInvests | - | @maliek005 Rip the goat | https://x.com/KawzInvests/status/2127907797346238820
-- 2026-12-01 18:24 ET | @insiderwave | - | 🚨BREAKING Legendary investor Warren Buffett dies at 96 https://t.co/Oxi1N0SsEQ | https://x.com/insiderwave/status/2127906763077030251
-- 2026-12-01 18:13 ET | @burrytracker | - | Michael Burry paying respect to Warren Buffett https://t.co/dJaEeCh8T1 https://t.co/mPd2yzFnYJ | https://x.com/burrytracker/status/2127904066672156826
-- 2026-12-01 18:11 ET | @sunxliao | - | Rest in peace to Warren Buffett. 🙏 An absolute inspiration for many generations of investors to come. https://t.co/xlGccZEmmV | https://x.com/sunxliao/status/2127903477187907942
