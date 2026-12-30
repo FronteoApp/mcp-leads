@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-30 12:40:42 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 5 | pages: 1 | lookback: 70 min | month: 472 reads, about $2.36
+Last run: 2026-12-30 13:40:20 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 477 reads, about $2.39
 
 ## Run log (newest first)
 
+RUN 2026-12-30 13:40:20 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 477 reads, about $2.39
 RUN 2026-12-30 12:40:42 ET | trigger: workflow_dispatch | status: ok | read: 7 | new: 5 | pages: 1 | lookback: 70 min | month: 472 reads, about $2.36
 RUN 2026-12-30 11:40:21 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 10 | pages: 1 | lookback: 70 min | month: 465 reads, about $2.33
 RUN 2026-12-30 10:40:20 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 9 | pages: 1 | lookback: 69 min | month: 449 reads, about $2.25
@@ -45,10 +46,13 @@ RUN 2026-12-10 10:40:16 ET | trigger: workflow_dispatch | status: ok | read: 11 
 RUN 2026-12-10 09:40:18 ET | trigger: workflow_dispatch | status: ok | read: 95 | new: 90 | pages: 1 | lookback: 1100 min
 RUN 2026-12-09 23:30:45 ET | trigger: schedule | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 90 min
 RUN 2026-12-09 15:40:16 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
-RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 13 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-30 13:38 ET | @unusual_whales | - | A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them, per CBS | https://x.com/unusual_whales/status/2138343976596103333
+- 2026-12-30 13:17 ET | @unusual_whales | $NVDA | Trump reportedly asked to "see a photo" of Alice Huang after being briefed on her affair with Nvidia, $NVDA, CEO Jensen Huang, per NYT. | https://x.com/unusual_whales/status/2138338578724008363
+- 2026-12-30 13:06 ET | @joinautopilot | $NANO | Breaking: The Trump administration just signed a $250M loan for U.S. battery plant It's part of a Pentagon push to cut Chinese parts out of military batteries 3 stocks worth watching: • Forge Nano Holdings $NANO *Got the $250M conditional loan to expand North Carolina battery plant • Novonix $NVX *Makes U.S. synthetic graphite for batteries • Amprius Technologies $AMPX *Won up to $75M from the Pentagon to build military drone batteries in the U.S. | https://x.com/joinautopilot/status/2138335867118710860
+- 2026-12-30 12:57 ET | @unusual_whales | - | South Korea is set to end 2026 without sending a single child abroad for adoption, for the first time in 70 years, per BBC. The country sent more than 8,000 children overseas a year at its 1980s peak. In 2025 it was just 24. | https://x.com/unusual_whales/status/2138333545495920781
 - 2026-12-30 12:37 ET | @unusual_whales | - | Former Israeli Prime Minister Benjamin Netanyahu is reportedly refusing to leave the official prime minister's residence in Jerusalem until security work on his private home is finished, per TIME. His successor, Gadi Eisenkot, has been staying elsewhere in the meantime. | https://x.com/unusual_whales/status/2138328512440193118
 - 2026-12-30 12:28 ET | @KawzInvests | - | @Remzztrades Agreed | https://x.com/KawzInvests/status/2138326354068386122
 - 2026-12-30 12:17 ET | @unusual_whales | - | AI researchers have found new weaknesses in some of the cryptography that protects the internet, and governments are urging a faster move to post-quantum encryption. BCG puts the cost at 2.5% to 5% of a year's IT budget. For global banks, a rushed switch could reach $25B. | https://x.com/unusual_whales/status/2138323479330009410
@@ -1545,7 +1549,3 @@ RUN 2026-12-09 14:40:15 ET | trigger: workflow_dispatch | status: ok | read: 16 
 - 2026-12-02 13:31 ET | @burrytracker | - | @zerohedge bars | https://x.com/burrytracker/status/2128195409927684156
 - 2026-12-02 13:26 ET | @unusual_whales | - | Goldman sees gold at $4,650 by end-2027 and a record $5,600 by end-2028, driven by central bank buying and eventual Fed cuts. It expects central banks to buy 60 tonnes a month through 2028, more than triple the pre-2022 pace of 17. | https://x.com/unusual_whales/status/2128193983234834815
 - 2026-12-02 13:11 ET | @MorningBrew | - | I gotta meet this guy! https://t.co/pHGQZ29nwe | https://x.com/MorningBrew/status/2128190274853806299
-- 2026-12-02 12:56 ET | @unusual_whales | $NVDA | The Justice Department has officially subpoenaed Nvidia, $NVDA, as a witness in its criminal probes into AI chip smuggling to China, per Bloomberg. Nvidia isn't the focus, a source told Reuters. Nvidia says it cooperates with all government requests. | https://x.com/unusual_whales/status/2128186453977096616
-- 2026-12-02 12:56 ET | @unusual_whales | - | BREAKING: Flock Safety informed employees it plans to lay off roughly 28% of its staff, per Axios | https://x.com/unusual_whales/status/2128186433517072817
-- 2026-12-02 12:53 ET | @joinautopilot | $BTDR $CLSK $FRMI $IREN $SHAZ | Breaking: Leopold Aschenbrenner’s holdings are spiking today • $FRMI Fermi: +7.4% • $CLSK CleanSpark: +7.1% • $BTDR Bitdeer: +5.6% • $IREN IREN: +4.1% • $SHAZ SharonAI: +2.9% $SHAZ more than 50% of his tracked portfolio https://t.co/1lIed9HPsr | https://x.com/joinautopilot/status/2128185793441079519
-- 2026-12-02 12:43 ET | @unusual_whales | - | JUST IN: Trump says he'll continue donating 100% of his $400,000 presidential salary. He donated his first paycheck of his second term to White House renovations. | https://x.com/unusual_whales/status/2128183162001854570
