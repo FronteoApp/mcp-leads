@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-31 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 575 reads, about $2.88
+Last run: 2026-12-31 14:40:30 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 580 reads, about $2.90
 
 ## Run log (newest first)
 
+RUN 2026-12-31 14:40:30 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 580 reads, about $2.90
 RUN 2026-12-31 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 575 reads, about $2.88
 RUN 2026-12-31 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 69 min | month: 571 reads, about $2.85
 RUN 2026-12-31 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 70 min | month: 563 reads, about $2.81
@@ -45,10 +46,13 @@ RUN 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 
 RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
-RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-31 14:34 ET | @unusual_whales | - | Europe is ending the year with its most expensive electricity since the 2022 energy crisis. Earlier this month, wholesale power topped €500 per megawatt-hour in 11 countries, with Germany hitting €558, as freezing temperatures, collapsing wind output and the Hormuz blockade drove up gas prices. | https://x.com/unusual_whales/status/2138720344487674056
+- 2026-12-31 14:28 ET | @unusual_whales | - | Whop's inaugural 20 Under 20 class of teen founders is on track to generate nearly $100 million in combined revenue next year. One sells e-brake kits. Another started a power washing business at 14 with $100 and a used pressure washer. https://t.co/YZfq3C9t8j | https://x.com/unusual_whales/status/2138718973894222022
+- 2026-12-31 14:17 ET | @unusual_whales | $ANT | Anthropic, $ANT, safeguards researcher Tao Lin says "pretty much all humans on Earth will become permanently unemployable and will need to strictly rely on government welfare." He says superhuman AI could arrive by late 2027. | https://x.com/unusual_whales/status/2138716066067226679
+- 2026-12-31 13:57 ET | @unusual_whales | - | Hedge funds are on course for their worst year of performance since the 2022 tech stock slump, per FT It comes just a year after the industry posted its best returns since the 2008 financial crisis. | https://x.com/unusual_whales/status/2138711032755298782
 - 2026-12-31 13:34 ET | @unusual_whales | - | BREAKING: Iran will unleash a "painful" wider war across the Middle East if the US launches a fresh attack, a senior Iranian security source told CNN, as President Trump weighs renewed strikes. | https://x.com/unusual_whales/status/2138705246205419666
 - 2026-12-31 13:18 ET | @unusual_whales | $MSFT | Microsoft, $MSFT, AI chief Mustafa Suleyman warns AI will cause "a serious loss of control incident" next year, with agents getting "a foothold inside a data center." He says AI is on track to be smarter than any human by the end of 2027, and that he's "deeply shaken." | https://x.com/unusual_whales/status/2138701218201432210
 - 2026-12-31 12:51 ET | @unusual_whales | - | Steep home-price declines are leaving more Canadians underwater on their mortgages, per the Globe The Bank of Canada raised rates to 2.75% this month, and more hikes may be coming in 2027. | https://x.com/unusual_whales/status/2138694423374344427
@@ -1545,7 +1549,3 @@ RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 
 - 2026-12-03 10:39 ET | @burrytracker | - | @amitisinvesting hang it in the louvre | https://x.com/burrytracker/status/2128514471576625526
 - 2026-12-03 10:38 ET | @unusual_whales | - | Warren: You stood in front of the American public and you said, “I counted every one of those chips and I know where they went.” You are under oath. I remind you. Was that a true statement? Huang: I made statements that were truthful. | https://x.com/unusual_whales/status/2128514235781275948
 - 2026-12-03 10:38 ET | @MorningBrew | - | Liz Warren Jensen Huang https://t.co/AEDmMOZztn | https://x.com/MorningBrew/status/2128514121478074433
-- 2026-12-03 10:36 ET | @MorningBrew | - | "Regretfully, I do believe that computers are being smuggled, with our chips in it.” - Jensen Huang https://t.co/C3UX1NYIwT | https://x.com/MorningBrew/status/2128513741801033854
-- 2026-12-03 10:36 ET | @sunxliao | $ARQQ $LAES | $ARQQ mindblown... just wow... Continuing to add $LAES too! https://t.co/G0Vnv0Uyo9 https://t.co/3ZSCND4Tkn | https://x.com/sunxliao/status/2128513638915072206
-- 2026-12-03 10:34 ET | @burrytracker | - | A month ago, we posted a pattern regarding the S&amp;P performing well after a Democrat sweep of Congress from a Republican president This is only the 2nd time that’s failed since 1954 What happened this time: • 1 month later: -2.2% Check back for the 3 month update https://t.co/VCYYVWiyir https://t.co/lNfZuHN9Vu | https://x.com/burrytracker/status/2128513255945445771
-- 2026-12-03 10:29 ET | @unusual_whales | - | BREAKING: Jensen Huang: "No company alone can stop smuggling. It is too complex." | https://x.com/unusual_whales/status/2128512005418160582
