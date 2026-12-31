@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-31 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 24 | new: 23 | pages: 1 | lookback: 813 min | month: 545 reads, about $2.73
+Last run: 2026-12-31 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 69 min | month: 558 reads, about $2.79
 
 ## Run log (newest first)
 
+RUN 2026-12-31 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 69 min | month: 558 reads, about $2.79
 RUN 2026-12-31 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 24 | new: 23 | pages: 1 | lookback: 813 min | month: 545 reads, about $2.73
 RUN 2026-12-30 20:16:38 ET | trigger: schedule | status: ok | read: 29 | new: 28 | pages: 1 | lookback: 301 min | month: 521 reads, about $2.60
 RUN 2026-12-30 15:25:21 ET | trigger: schedule | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 55 min | month: 492 reads, about $2.46
@@ -45,10 +46,17 @@ RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 
 RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
-RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-31 10:37 ET | @unusual_whales | $NVDA $SMCI | An Nvidia, $NVDA, inspector was "paid off" to pass data center checks in Asia while chips were smuggled into China, an anonymous ex-Super Micro, $SMCI, director alleges in an investor lawsuit. The suit centers on an alleged $2.5 billion scheme, per CBS. | https://x.com/unusual_whales/status/2138660701417918913
+- 2026-12-31 10:32 ET | @NoLimitGains | - | Last 24 hours to get in: https://t.co/GzuUJtbvoy | https://x.com/NoLimitGains/status/2138659529332023389
+- 2026-12-31 10:17 ET | @unusual_whales | - | BEFORE THE NEW YEAR Save up to 40% on Unusual Whales. 10% off monthly. 40% off annual. Annual subscribers can add another year at the sale price. Dec 22 to Jan 2. See more: https://t.co/Ylny1dtn9r https://t.co/pKDaVqlUEi | https://x.com/unusual_whales/status/2138655668559368471
+- 2026-12-31 09:57 ET | @unusual_whales | - | Government regulation adds $131,734 to the price of an average new US home, per the National Association of Home Builders. That's up from $93,870 five years ago. Small starter homes fell from a third of new construction to about 7%. | https://x.com/unusual_whales/status/2138650637030051954
+- 2026-12-31 09:53 ET | @KawzInvests | - | @RJCcapital Well done nephew | https://x.com/KawzInvests/status/2138649861826232796
+- 2026-12-31 09:50 ET | @KawzInvests | - | @rk8215 @pennycheck interesting | https://x.com/KawzInvests/status/2138648965767659598
+- 2026-12-31 09:43 ET | @KawzInvests | - | @Tape_Vector 🫡 | https://x.com/KawzInvests/status/2138647178948092379
+- 2026-12-31 09:42 ET | @KawzInvests | - | @jpm7019 None taken, I genuinely enjoy stress testing my own thesis. Those posts just never get much love on X but I’ll try to do more of them. | https://x.com/KawzInvests/status/2138647094835777611
 - 2026-12-31 09:38 ET | @KawzInvests | - | @kimmonismus Not good... | https://x.com/KawzInvests/status/2138646053251592400
 - 2026-12-31 09:37 ET | @unusual_whales | - | 69% of large US companies expect layoffs in the next 12 months, up from 36% in 2024, per an LHH survey of 600 firms. 38% have also made severance less generous, up from 9%. Among CEOs, 80% expect layoffs. | https://x.com/unusual_whales/status/2138645601781010846
 - 2026-12-31 09:36 ET | @KawzInvests | - | @KyleAdamsStocks 🅱️🅱️ | https://x.com/KawzInvests/status/2138645471073591400
@@ -1541,11 +1549,3 @@ RUN 2026-12-10 11:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 |
 - 2026-12-03 09:48 ET | @NoLimitGains | $ANT | Who is buying Anthropic $ANT at $120… Don't they realize they'll be able to buy it much lower soon?? | https://x.com/NoLimitGains/status/2128501514587230574
 - 2026-12-03 09:37 ET | @unusual_whales | - | House Democrats are putting top Trump officials on notice ahead of the new Congress, per CNN Representatives Robert Garcia and Jamie Raskin have told JD Vance, Stephen Miller, the Trump family and others to preserve records. The White House calls it "sham investigations." | https://x.com/unusual_whales/status/2128498741631926321
 - 2026-12-03 09:34 ET | @unusual_whales | $NVDA | BREAKING: $NVDA CEO Jensen Huang testifies before the Senate Banking Committee in half an hour! We'll be watching the whole hearing, and checking the markets throughout on @WhaleWatch_UW! Come join us: https://t.co/AIZ5Tv2JqQ | https://x.com/unusual_whales/status/2128497999416336511
-- 2026-12-03 09:27 ET | @NoLimitGains | $ASML | Elon Musk's Terafab reportedly told $ASML it could need up to 100 EUV machines by 2030. For context, ASML shipped 92 EUV machines in 2024 and 2025 COMBINED. Musk wants more than two years of the world's supply for one chip project. | https://x.com/NoLimitGains/status/2128496326933348388
-- 2026-12-03 09:17 ET | @unusual_whales | - | 49% of Americans have changed, postponed or skipped food traditions and gatherings because of rising costs, per a YouGov survey. 51% spend at least 20% of their paycheck on food, 61% are waiting for discounts, and 42% are ditching brands for cheaper options. | https://x.com/unusual_whales/status/2128493708563919341
-- 2026-12-03 08:57 ET | @unusual_whales | - | UBS sees gold at $5,000, silver at $65 and Brent oil at $80 by end-2027. Gold would hit $4,600 by June, driven by central bank buying, Chinese demand and easing real yields. UBS also sees copper at $15,500 a ton. | https://x.com/unusual_whales/status/2128488675084509430
-- 2026-12-03 08:36 ET | @unusual_whales | - | UK energy bills are going up £443 a year from January, with a 26% price cap hike to £2,166 for a typical household, per BBC | https://x.com/unusual_whales/status/2128483390672208073
-- 2026-12-03 08:16 ET | @unusual_whales | - | Over 80% of young adults in Italy and Spain still live with their parents, per Eurostat. That compares with under 60% across the EU. Young Italians and Spaniards don't leave home until age 30 on average, four years later than the EU average. | https://x.com/unusual_whales/status/2128478357356675273
-- 2026-12-03 07:57 ET | @unusual_whales | - | Youth unemployment is climbing across the West, per WSJ. In numerous countries: - France (ages 15–24): 21.0% - China (ages 16–24): 17.2% - UK (ages 16–24): 15.1% - US (ages 16–24): 9.3% | https://x.com/unusual_whales/status/2128473575581770023
-- 2026-12-03 07:44 ET | @WhaleReceipts | - | BREAKING: The European Commission's internal IT systems went down this morning. Outlook, SharePoint and the staff VPN were all offline for hours, leaving THOUSANDS of EU officials unable to work. The Commission says overnight network maintenance caused it. | https://x.com/WhaleReceipts/status/2128470459117425118
-- 2026-12-03 07:43 ET | @unusual_whales | $ANDD $ANUU | UP DAY OR DOWN DAY FOR ANTHROPIC? $ANUU aims for 2x the daily move. $ANDD aims for −2x the daily move. Reset every day. Built for short-term trading, not buy-and-hold. Access full risk disclosures at https://t.co/HQHaKvJEdK. https://t.co/PMGoh7YluC | https://x.com/unusual_whales/status/2128470056124493946
