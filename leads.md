@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-31 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 70 min | month: 563 reads, about $2.81
+Last run: 2026-12-31 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 69 min | month: 571 reads, about $2.85
 
 ## Run log (newest first)
 
+RUN 2026-12-31 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 69 min | month: 571 reads, about $2.85
 RUN 2026-12-31 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 70 min | month: 563 reads, about $2.81
 RUN 2026-12-31 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 69 min | month: 558 reads, about $2.79
 RUN 2026-12-31 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 24 | new: 23 | pages: 1 | lookback: 813 min | month: 545 reads, about $2.73
@@ -45,10 +46,17 @@ RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 
 RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
 RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
-RUN 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-31 12:37 ET | @unusual_whales | - | An AI disaster looks "horrifyingly plausible," and the odds are rising, The Economist warns. Its verdict: governments are dangerously behind, and now is the time to prepare. | https://x.com/unusual_whales/status/2138690900339372525
+- 2026-12-31 12:29 ET | @sunxliao | $BTC | $BTC see you on the other side. Brand NEW 4 year cycle starts tomorrow. https://t.co/1f82Mi00P7 https://t.co/FY8KeLJkku | https://x.com/sunxliao/status/2138689130687345124
+- 2026-12-31 12:27 ET | @KawzInvests | - | @whamcbfw4 @serenawilliams @blknoiz06 @ShaneStoffer @_TJRTrades @clavicular | https://x.com/KawzInvests/status/2138688545179230390
+- 2026-12-31 12:26 ET | @unusual_whales | $MSFT | Microsoft, $MSFT, AI CEO Mustafa Suleyman predicts AI agents will run entire companies in 2027, earning their own money to buy computing power and becoming "much harder to switch off." He says such agents "should be banned outright." | https://x.com/unusual_whales/status/2138688131885080810
+- 2026-12-31 12:19 ET | @KawzInvests | $ETH | You might wanna grab a pen and paper for this one. The Rule of Unwanted Betas, aka the Lil Baby Top Signal. Whenever an influencer completely unrelated to finance starts shilling a stock, sector or theme, the top is probably near. Lil Baby shilling $ETH → down 60%+ Serena Williams posting her Bored Ape → floor down 90%+ Ansem mentioning $PENG → down 46% Togi going long $GPRO → 32% off highs TJR going long $HLIT → 40% off highs Clav going long $XRX → 40% off highs | https://x.com/KawzInvests/status/2138686422945022172
+- 2026-12-31 12:13 ET | @unusual_whales | - | BREAKING: US intelligence has not found that Cuba is developing missiles that can hit the US, contradicting President Trump's justification for the strikes, per Reuters. Trump said he struck a covert program building "menacing missiles." The photos released showed no missiles. | https://x.com/unusual_whales/status/2138684860550238288
+- 2026-12-31 11:58 ET | @unusual_whales | - | Trump: "I get strong feeling that President Putin would like to end war, and see peace." | https://x.com/unusual_whales/status/2138681085701583084
+- 2026-12-31 11:41 ET | @unusual_whales | - | Israel's security cabinet will meet as the US weighs renewed strikes on Iran, with Prime Minister Gadi Eisenkot chairing. Eisenkot has reportedly told ministers Israel is preparing a military campaign to support a US blockade of Iran. | https://x.com/unusual_whales/status/2138676807578624025
 - 2026-12-31 11:28 ET | @sunxliao | - | Happy New Year and wishing everyone Health and Wealth! ❤️ 2027 is the most bullish year in the cycle... looking forward to the blue diamonds! 🫡📈 https://t.co/8BS5YHtIBa | https://x.com/sunxliao/status/2138673691848486933
 - 2026-12-31 11:27 ET | @unusual_whales | - | The S&P 500 is one bad day away from its first four-month losing streak since 1941. BTIG's Jonathan Krinsky says a close below 7,344 today would mark four straight monthly declines, from September through December. | https://x.com/unusual_whales/status/2138673284308976036
 - 2026-12-31 11:09 ET | @unusual_whales | - | France has suspended its France Titres ID and passport website after a cyberattack that may have exposed personal data. It's the agency's second breach this year. In April, a hacker claimed to have stolen up to 19 million records. | https://x.com/unusual_whales/status/2138668754351648879
@@ -1541,11 +1549,3 @@ RUN 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 
 - 2026-12-03 10:22 ET | @unusual_whales | - | BREAKING: Jensen Huang: I have made personal mistakes in my life... I never provided sensitive or confidential information to Alice Huang. i did not believe a she was a Chinese spy. | https://x.com/unusual_whales/status/2128510116156915990
 - 2026-12-03 10:17 ET | @unusual_whales | $NVDA | BREAKING: Jensen Huang Nvidia, $NVDA, CEO is testifies before the Senate Banking Committee live. Listen in: https://t.co/AIZ5Tv3hgo | https://x.com/unusual_whales/status/2128508807966052614
 - 2026-12-03 10:09 ET | @unusual_whales | $NVDA | BREAKING: Nvidia, $NVDA, hearing with Huang is live. Listen in live: https://t.co/1aGCs197XC | https://x.com/unusual_whales/status/2128506884839895435
-- 2026-12-03 10:07 ET | @sunxliao | $LAES $NTSK | $NTSK going to Mars on earnings day! Thank you all for your support. 🫡📈 I got more $LAES here just now. https://t.co/V36MWkGSoo https://t.co/weHmX6sn8c | https://x.com/sunxliao/status/2128506492651495560
-- 2026-12-03 10:07 ET | @unusual_whales | - | US initial jobless claims fell to 181,000, the lowest since May 1969. That's down 10,000 from last week and well below the 195,000 expected. | https://x.com/unusual_whales/status/2128506347604074640
-- 2026-12-03 10:02 ET | @sunxliao | $LAES | @stocks4545 Very bullish $LAES! Should continue being the leader here | https://x.com/sunxliao/status/2128505223476117882
-- 2026-12-03 10:02 ET | @joinautopilot | $CRWD $FTNT $NET $OKTA $PANW $QLYS $ZS | Cybersecurity stocks ripping today after NSA and Big Tech push companies to upgrade encryption: • Palo Alto Networks $PANW: +14.9% • Zscaler $ZS: +13.6% • CrowdStrike $CRWD: +13.0% • Cloudflare $NET: +12.4% • Okta $OKTA: +12.2% • Fortinet $FTNT: +11.3% • Qualys $QLYS: | https://x.com/joinautopilot/status/2128505086372397242
-- 2026-12-03 09:58 ET | @sunxliao | $ANT $ARQQ $BB $BTQ $LAES $NTSK $QBTS $QNC $SILC | Craziest rally I've seen all year. 🫡 Added more tickers to my cybersecurity and quantum watchlist... here you go! $ANT $ARQQ $BB $BTQ $LAES $NTSK $QBTS $QNC $SILC Let me know if I'm missing anything! https://t.co/trP9TVh0KU https://t.co/3Mf8xyG0wt | https://x.com/sunxliao/status/2128504137260446055
-- 2026-12-03 09:57 ET | @unusual_whales | - | The ECB says the AI borrowing binge has "historic parallels" with the subprime bubble. Big Tech has over $4 trillion in off-balance-sheet AI commitments, and the debt often outlasts the chips it funds, which may be worth little after two years. | https://x.com/unusual_whales/status/2128503774956171512
-- 2026-12-03 09:53 ET | @joinautopilot | - | Breaking: Elon Musk says Bitcoin is "safe (for now)" https://t.co/CeBgXMTAfa | https://x.com/joinautopilot/status/2128502885507842223
-- 2026-12-03 09:52 ET | @MorningBrew | - | How many more Jensen affairs get revealed today? | https://x.com/MorningBrew/status/2128502764284104790
