@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-31 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 69 min | month: 571 reads, about $2.85
+Last run: 2026-12-31 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 575 reads, about $2.88
 
 ## Run log (newest first)
 
+RUN 2026-12-31 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 575 reads, about $2.88
 RUN 2026-12-31 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 69 min | month: 571 reads, about $2.85
 RUN 2026-12-31 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 70 min | month: 563 reads, about $2.81
 RUN 2026-12-31 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 69 min | month: 558 reads, about $2.79
@@ -45,10 +46,12 @@ RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 
 RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
 RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
-RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-31 13:34 ET | @unusual_whales | - | BREAKING: Iran will unleash a "painful" wider war across the Middle East if the US launches a fresh attack, a senior Iranian security source told CNN, as President Trump weighs renewed strikes. | https://x.com/unusual_whales/status/2138705246205419666
+- 2026-12-31 13:18 ET | @unusual_whales | $MSFT | Microsoft, $MSFT, AI chief Mustafa Suleyman warns AI will cause "a serious loss of control incident" next year, with agents getting "a foothold inside a data center." He says AI is on track to be smarter than any human by the end of 2027, and that he's "deeply shaken." | https://x.com/unusual_whales/status/2138701218201432210
+- 2026-12-31 12:51 ET | @unusual_whales | - | Steep home-price declines are leaving more Canadians underwater on their mortgages, per the Globe The Bank of Canada raised rates to 2.75% this month, and more hikes may be coming in 2027. | https://x.com/unusual_whales/status/2138694423374344427
 - 2026-12-31 12:37 ET | @unusual_whales | - | An AI disaster looks "horrifyingly plausible," and the odds are rising, The Economist warns. Its verdict: governments are dangerously behind, and now is the time to prepare. | https://x.com/unusual_whales/status/2138690900339372525
 - 2026-12-31 12:29 ET | @sunxliao | $BTC | $BTC see you on the other side. Brand NEW 4 year cycle starts tomorrow. https://t.co/1f82Mi00P7 https://t.co/FY8KeLJkku | https://x.com/sunxliao/status/2138689130687345124
 - 2026-12-31 12:27 ET | @KawzInvests | - | @whamcbfw4 @serenawilliams @blknoiz06 @ShaneStoffer @_TJRTrades @clavicular | https://x.com/KawzInvests/status/2138688545179230390
@@ -1546,6 +1549,3 @@ RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 
 - 2026-12-03 10:36 ET | @sunxliao | $ARQQ $LAES | $ARQQ mindblown... just wow... Continuing to add $LAES too! https://t.co/G0Vnv0Uyo9 https://t.co/3ZSCND4Tkn | https://x.com/sunxliao/status/2128513638915072206
 - 2026-12-03 10:34 ET | @burrytracker | - | A month ago, we posted a pattern regarding the S&amp;P performing well after a Democrat sweep of Congress from a Republican president This is only the 2nd time that’s failed since 1954 What happened this time: • 1 month later: -2.2% Check back for the 3 month update https://t.co/VCYYVWiyir https://t.co/lNfZuHN9Vu | https://x.com/burrytracker/status/2128513255945445771
 - 2026-12-03 10:29 ET | @unusual_whales | - | BREAKING: Jensen Huang: "No company alone can stop smuggling. It is too complex." | https://x.com/unusual_whales/status/2128512005418160582
-- 2026-12-03 10:22 ET | @unusual_whales | - | BREAKING: Jensen Huang: I have made personal mistakes in my life... I never provided sensitive or confidential information to Alice Huang. i did not believe a she was a Chinese spy. | https://x.com/unusual_whales/status/2128510116156915990
-- 2026-12-03 10:17 ET | @unusual_whales | $NVDA | BREAKING: Jensen Huang Nvidia, $NVDA, CEO is testifies before the Senate Banking Committee live. Listen in: https://t.co/AIZ5Tv3hgo | https://x.com/unusual_whales/status/2128508807966052614
-- 2026-12-03 10:09 ET | @unusual_whales | $NVDA | BREAKING: Nvidia, $NVDA, hearing with Huang is live. Listen in live: https://t.co/1aGCs197XC | https://x.com/unusual_whales/status/2128506884839895435
