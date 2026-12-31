@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-31 14:40:30 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 580 reads, about $2.90
+Last run: 2026-12-31 15:40:15 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 585 reads, about $2.93
 
 ## Run log (newest first)
 
+RUN 2026-12-31 15:40:15 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 585 reads, about $2.93
 RUN 2026-12-31 14:40:30 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 580 reads, about $2.90
 RUN 2026-12-31 13:40:17 ET | trigger: workflow_dispatch | status: ok | read: 4 | new: 3 | pages: 1 | lookback: 70 min | month: 575 reads, about $2.88
 RUN 2026-12-31 12:40:15 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 8 | pages: 1 | lookback: 69 min | month: 571 reads, about $2.85
@@ -45,10 +46,13 @@ RUN 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 
 RUN 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 62 | new: 21 | pages: 1 | lookback: 1100 min
-RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 37 | pages: 2 | lookback: 1100 min
 
 ## Leads (newest first)
 
+- 2026-12-31 15:31 ET | @unusual_whales | - | The average rate on a new 30-year fixed mortgage in the US ended the year at 7.25%. It's the first time since 2001 that the average 30-year rate has ended a year above 7%. A year ago, it was 6.15%. | https://x.com/unusual_whales/status/2138734688835351025
+- 2026-12-31 15:11 ET | @unusual_whales | - | Bernie Sanders: "Does anybody in their right mind think Cuba is about to attack the powerful nation on Earth? Nobody believes that." | https://x.com/unusual_whales/status/2138729655557603434
+- 2026-12-31 15:08 ET | @MorningBrew | - | 50 minutes left to make up those YTD losses https://t.co/RCFEgoWY97 https://t.co/LjiqkyiZGj | https://x.com/MorningBrew/status/2138729102043439461
+- 2026-12-31 14:56 ET | @unusual_whales | - | WHO investigates possible human-to-human spread of the deadly MERS coronavirus in China | https://x.com/unusual_whales/status/2138725880545628323
 - 2026-12-31 14:34 ET | @unusual_whales | - | Europe is ending the year with its most expensive electricity since the 2022 energy crisis. Earlier this month, wholesale power topped €500 per megawatt-hour in 11 countries, with Germany hitting €558, as freezing temperatures, collapsing wind output and the Hormuz blockade drove up gas prices. | https://x.com/unusual_whales/status/2138720344487674056
 - 2026-12-31 14:28 ET | @unusual_whales | - | Whop's inaugural 20 Under 20 class of teen founders is on track to generate nearly $100 million in combined revenue next year. One sells e-brake kits. Another started a power washing business at 14 with $100 and a used pressure washer. https://t.co/YZfq3C9t8j | https://x.com/unusual_whales/status/2138718973894222022
 - 2026-12-31 14:17 ET | @unusual_whales | $ANT | Anthropic, $ANT, safeguards researcher Tao Lin says "pretty much all humans on Earth will become permanently unemployable and will need to strictly rely on government welfare." He says superhuman AI could arrive by late 2027. | https://x.com/unusual_whales/status/2138716066067226679
@@ -1545,7 +1549,3 @@ RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 3
 - 2026-12-03 10:47 ET | @MorningBrew | - | We talking sex on Capitol Hill? | https://x.com/MorningBrew/status/2128516382145093636
 - 2026-12-03 10:46 ET | @MorningBrew | - | "Chips" is so boring Imagine how much more fun this would be if we went back to "Microprocessors" https://t.co/OlAYoQ59fj | https://x.com/MorningBrew/status/2128516194378367368
 - 2026-12-03 10:46 ET | @unusual_whales | - | "You are under oath ... if it turns out that you have committed one or more crimes, including based on testimony today, you should be prosecuted to the full extent of the law," Elizabeth Warren has said to Jensen Huang. | https://x.com/unusual_whales/status/2128516157296779621
-- 2026-12-03 10:44 ET | @NoLimitGains | - | Costco's $1.50 hot dog combo out-earned France's biggest AI company almost 2 to 1 last year. And it's not even Costco's best seller. Its $4.99 rotisserie chicken brought in roughly $785 million, close to FOUR times what Mistral made in 2025. | https://x.com/NoLimitGains/status/2128515723962008048
-- 2026-12-03 10:39 ET | @burrytracker | - | @amitisinvesting hang it in the louvre | https://x.com/burrytracker/status/2128514471576625526
-- 2026-12-03 10:38 ET | @unusual_whales | - | Warren: You stood in front of the American public and you said, “I counted every one of those chips and I know where they went.” You are under oath. I remind you. Was that a true statement? Huang: I made statements that were truthful. | https://x.com/unusual_whales/status/2128514235781275948
-- 2026-12-03 10:38 ET | @MorningBrew | - | Liz Warren Jensen Huang https://t.co/AEDmMOZztn | https://x.com/MorningBrew/status/2128514121478074433
