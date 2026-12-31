@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2026-12-31 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 69 min | month: 558 reads, about $2.79
+Last run: 2026-12-31 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 70 min | month: 563 reads, about $2.81
 
 ## Run log (newest first)
 
+RUN 2026-12-31 11:40:17 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 3 | pages: 1 | lookback: 70 min | month: 563 reads, about $2.81
 RUN 2026-12-31 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 69 min | month: 558 reads, about $2.79
 RUN 2026-12-31 09:40:15 ET | trigger: workflow_dispatch | status: ok | read: 24 | new: 23 | pages: 1 | lookback: 813 min | month: 545 reads, about $2.73
 RUN 2026-12-30 20:16:38 ET | trigger: schedule | status: ok | read: 29 | new: 28 | pages: 1 | lookback: 301 min | month: 521 reads, about $2.60
@@ -45,10 +46,12 @@ RUN 2026-12-11 01:47:16 ET | trigger: schedule | status: ok | read: 101 | new: 3
 RUN 2026-12-10 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 13 | new: 8 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-10 13:40:25 ET | trigger: workflow_dispatch | status: ok | read: 16 | new: 9 | pages: 1 | lookback: 90 min
-RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 | new: 11 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2026-12-31 11:28 ET | @sunxliao | - | Happy New Year and wishing everyone Health and Wealth! ❤️ 2027 is the most bullish year in the cycle... looking forward to the blue diamonds! 🫡📈 https://t.co/8BS5YHtIBa | https://x.com/sunxliao/status/2138673691848486933
+- 2026-12-31 11:27 ET | @unusual_whales | - | The S&P 500 is one bad day away from its first four-month losing streak since 1941. BTIG's Jonathan Krinsky says a close below 7,344 today would mark four straight monthly declines, from September through December. | https://x.com/unusual_whales/status/2138673284308976036
+- 2026-12-31 11:09 ET | @unusual_whales | - | France has suspended its France Titres ID and passport website after a cyberattack that may have exposed personal data. It's the agency's second breach this year. In April, a hacker claimed to have stolen up to 19 million records. | https://x.com/unusual_whales/status/2138668754351648879
 - 2026-12-31 10:37 ET | @unusual_whales | $NVDA $SMCI | An Nvidia, $NVDA, inspector was "paid off" to pass data center checks in Asia while chips were smuggled into China, an anonymous ex-Super Micro, $SMCI, director alleges in an investor lawsuit. The suit centers on an alleged $2.5 billion scheme, per CBS. | https://x.com/unusual_whales/status/2138660701417918913
 - 2026-12-31 10:32 ET | @NoLimitGains | - | Last 24 hours to get in: https://t.co/GzuUJtbvoy | https://x.com/NoLimitGains/status/2138659529332023389
 - 2026-12-31 10:17 ET | @unusual_whales | - | BEFORE THE NEW YEAR Save up to 40% on Unusual Whales. 10% off monthly. 40% off annual. Annual subscribers can add another year at the sale price. Dec 22 to Jan 2. See more: https://t.co/Ylny1dtn9r https://t.co/pKDaVqlUEi | https://x.com/unusual_whales/status/2138655668559368471
@@ -1546,6 +1549,3 @@ RUN 2026-12-10 12:40:16 ET | trigger: workflow_dispatch | status: ok | read: 12 
 - 2026-12-03 09:57 ET | @unusual_whales | - | The ECB says the AI borrowing binge has "historic parallels" with the subprime bubble. Big Tech has over $4 trillion in off-balance-sheet AI commitments, and the debt often outlasts the chips it funds, which may be worth little after two years. | https://x.com/unusual_whales/status/2128503774956171512
 - 2026-12-03 09:53 ET | @joinautopilot | - | Breaking: Elon Musk says Bitcoin is "safe (for now)" https://t.co/CeBgXMTAfa | https://x.com/joinautopilot/status/2128502885507842223
 - 2026-12-03 09:52 ET | @MorningBrew | - | How many more Jensen affairs get revealed today? | https://x.com/MorningBrew/status/2128502764284104790
-- 2026-12-03 09:48 ET | @NoLimitGains | $ANT | Who is buying Anthropic $ANT at $120… Don't they realize they'll be able to buy it much lower soon?? | https://x.com/NoLimitGains/status/2128501514587230574
-- 2026-12-03 09:37 ET | @unusual_whales | - | House Democrats are putting top Trump officials on notice ahead of the new Congress, per CNN Representatives Robert Garcia and Jamie Raskin have told JD Vance, Stephen Miller, the Trump family and others to preserve records. The White House calls it "sham investigations." | https://x.com/unusual_whales/status/2128498741631926321
-- 2026-12-03 09:34 ET | @unusual_whales | $NVDA | BREAKING: $NVDA CEO Jensen Huang testifies before the Senate Banking Committee in half an hour! We'll be watching the whole hearing, and checking the markets throughout on @WhaleWatch_UW! Come join us: https://t.co/AIZ5Tv2JqQ | https://x.com/unusual_whales/status/2128497999416336511
