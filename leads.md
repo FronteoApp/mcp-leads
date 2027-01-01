@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2027-01-01 13:40:14 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 69 min | month: 34 reads, about $0.17
+Last run: 2027-01-01 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 2 | new: 2 | pages: 1 | lookback: 70 min | month: 36 reads, about $0.18
 
 ## Run log (newest first)
 
+RUN 2027-01-01 14:40:14 ET | trigger: workflow_dispatch | status: ok | read: 2 | new: 2 | pages: 1 | lookback: 70 min | month: 36 reads, about $0.18
 RUN 2027-01-01 13:40:14 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 69 min | month: 34 reads, about $0.17
 RUN 2027-01-01 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 1 | new: 1 | pages: 1 | lookback: 70 min | month: 31 reads, about $0.15
 RUN 2027-01-01 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 1 | new: 1 | pages: 1 | lookback: 70 min | month: 30 reads, about $0.15
@@ -45,10 +46,11 @@ RUN 2026-12-25 18:31:54 ET | trigger: schedule | status: ok | read: 2 | new: 2 |
 RUN 2026-12-25 17:28:07 ET | trigger: workflow_dispatch | status: ok | read: 169 | new: 169 | pages: 2 | lookback: 4000 min | month: 169 reads, about $0.84
 RUN 2026-12-12 01:44:02 ET | trigger: schedule | status: ok | read: 84 | new: 31 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
-RUN 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 6 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2027-01-01 14:01 ET | @unusual_whales | - | The US housing market in 2026: Mortgage rates: about 6% in late winter, over 7% by fall Median home price: record $442,800 in June, $409,400 by November Existing-home sales: slowest pace since 2010 | https://x.com/unusual_whales/status/2139074427593568398
+- 2027-01-01 13:54 ET | @KawzInvests | - | @michaelsikand 😂😂 | https://x.com/KawzInvests/status/2139072885314728226
 - 2027-01-01 13:10 ET | @sunxliao | $RBRK | $RBRK cybersecurity tickers should continue outperforming massively in early 2027... will keep updating. 🫡 Triple blue, above gold, and minimal resistance. https://t.co/ifYuqJFZDU | https://x.com/sunxliao/status/2139061753048965340
 - 2027-01-01 13:01 ET | @unusual_whales | - | What it takes to be rich in America, per the Fed: Top 10%: $2.54 million net worth Top 5%: $4.94 million Top 1%: $16.3 million The median family has $216,100. | https://x.com/unusual_whales/status/2139059328237572310
 - 2027-01-01 12:46 ET | @burrytracker | - | Happy New Years https://t.co/ALD6ZYdwt5 | https://x.com/burrytracker/status/2139055687632400422
@@ -1547,5 +1549,3 @@ RUN 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 |
 - 2026-12-03 12:52 ET | @MorningBrew | - | "I did not see clearly enough, until recently, Nvidia’s place in geopolitics." - Jensen Huang | https://x.com/MorningBrew/status/2128548000737685941
 - 2026-12-03 12:49 ET | @KawzInvests | - | @JonahLupton Yeah it's the worst, but they're trained to do this. | https://x.com/KawzInvests/status/2128547291560644796
 - 2026-12-03 12:47 ET | @unusual_whales | - | BREAKING: Jensen Huang says he and Alice Huang were "not in love" | https://x.com/unusual_whales/status/2128546783987200494
-- 2026-12-03 12:46 ET | @MorningBrew | - | “We were not in love.” - Jensen Huang, on Alice Huang Brutal. https://t.co/Gddp9Oy3f9 | https://x.com/MorningBrew/status/2128546368323002374
-- 2026-12-03 12:46 ET | @MorningBrew | - | when two queens get together and maximize their joint slay https://t.co/xRyaGbuAxh | https://x.com/MorningBrew/status/2128546366171328866
