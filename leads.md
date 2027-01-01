@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2027-01-01 09:40:34 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 25 | pages: 1 | lookback: 1090 min | month: 26 reads, about $0.13
+Last run: 2027-01-01 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 2 | pages: 1 | lookback: 69 min | month: 29 reads, about $0.14
 
 ## Run log (newest first)
 
+RUN 2027-01-01 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 2 | pages: 1 | lookback: 69 min | month: 29 reads, about $0.14
 RUN 2027-01-01 09:40:34 ET | trigger: workflow_dispatch | status: ok | read: 26 | new: 25 | pages: 1 | lookback: 1090 min | month: 26 reads, about $0.13
 RUN 2026-12-31 15:40:15 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 69 min | month: 585 reads, about $2.93
 RUN 2026-12-31 14:40:30 ET | trigger: workflow_dispatch | status: ok | read: 5 | new: 4 | pages: 1 | lookback: 70 min | month: 580 reads, about $2.90
@@ -45,10 +46,11 @@ RUN 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 |
 RUN 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 12:40:29 ET | trigger: workflow_dispatch | status: ok | read: 17 | new: 12 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 11:40:19 ET | trigger: workflow_dispatch | status: ok | read: 15 | new: 10 | pages: 1 | lookback: 90 min
-RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 | new: 7 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2027-01-01 10:01 ET | @unusual_whales | $MRNA | Moderna $MRNA is the best-performing stock in the S&P 500 this year, up about 755% in 2026. No other S&P 500 stock is up even 200%. | https://x.com/unusual_whales/status/2139014030316699809
+- 2027-01-01 09:56 ET | @NoLimitGains | - | Send this to anyone you know who owns crypto. They need to see it TODAY. https://t.co/jcf9iU52VH | https://x.com/NoLimitGains/status/2139012893362241570
 - 2027-01-01 09:36 ET | @insiderwave | - | 🚨JUST IN President Donald Trump wishes Happy new year to everyone and says “we have never been in a stronger financial position” https://t.co/sJF6vTnABY | https://x.com/insiderwave/status/2139007772649808046
 - 2027-01-01 09:01 ET | @unusual_whales | - | This is unusual. Follow @unusual_founder to get the updates. It's coming. https://t.co/S6Blhqt5Sh | https://x.com/unusual_whales/status/2138998931178565787
 - 2027-01-01 08:48 ET | @NoLimitGains | - | SBF put $500 million of FTX money into Anthropic in 2021. Today it would be worth $64 BILLION. He says lawyers pushed him into bankruptcy. Then the bankruptcy team sold the whole thing for $1.34 billion. One of the buyers was Jane Street. His OLD JOB. Now he's doing 25 years for fraud while his best trade ever makes other people rich. This story is insane lol | https://x.com/NoLimitGains/status/2138995832313491850
@@ -1547,5 +1549,3 @@ RUN 2026-12-11 10:40:26 ET | trigger: workflow_dispatch | status: ok | read: 11 
 - 2026-12-03 12:23 ET | @MorningBrew | - | Bro is going through it https://t.co/3BvdukptYW | https://x.com/MorningBrew/status/2128540617953214557
 - 2026-12-03 12:21 ET | @unusual_whales | - | Gallego: You're having an intimate affair with her. At no point did you roll over and say like, hey, we just banned your company from buying chips? When did you talk to her about why her company got banned by your company? Huang: I don't recall when I was told that the company | https://x.com/unusual_whales/status/2128540030901825972
 - 2026-12-03 12:16 ET | @unusual_whales | - | Warren: Jensen Huang lied to the public and he lied to his investors. | https://x.com/unusual_whales/status/2128538869125771613
-- 2026-12-03 12:11 ET | @unusual_whales | $NVDA | BREAKING: Jensen Huang says he did not know that Trump or other senior officials were invested in Nvidia, $NVDA, and says he does not think they expect anything in return. | https://x.com/unusual_whales/status/2128537496804045217
-- 2026-12-03 12:09 ET | @KawzInvests | - | We are living in a simulation https://t.co/ome7ZFdThp https://t.co/jDn83Dp8we | https://x.com/KawzInvests/status/2128537061422502235
