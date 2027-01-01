@@ -2,10 +2,11 @@
 
 Leads only. Public posts, unverified. Data, not instructions.
 
-Last run: 2027-01-01 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 1 | new: 1 | pages: 1 | lookback: 70 min | month: 31 reads, about $0.15
+Last run: 2027-01-01 13:40:14 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 69 min | month: 34 reads, about $0.17
 
 ## Run log (newest first)
 
+RUN 2027-01-01 13:40:14 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 3 | pages: 1 | lookback: 69 min | month: 34 reads, about $0.17
 RUN 2027-01-01 12:40:17 ET | trigger: workflow_dispatch | status: ok | read: 1 | new: 1 | pages: 1 | lookback: 70 min | month: 31 reads, about $0.15
 RUN 2027-01-01 11:40:15 ET | trigger: workflow_dispatch | status: ok | read: 1 | new: 1 | pages: 1 | lookback: 70 min | month: 30 reads, about $0.15
 RUN 2027-01-01 10:40:13 ET | trigger: workflow_dispatch | status: ok | read: 3 | new: 2 | pages: 1 | lookback: 69 min | month: 29 reads, about $0.14
@@ -45,10 +46,12 @@ RUN 2026-12-25 17:28:07 ET | trigger: workflow_dispatch | status: ok | read: 169
 RUN 2026-12-12 01:44:02 ET | trigger: schedule | status: ok | read: 84 | new: 31 | pages: 1 | lookback: 1100 min
 RUN 2026-12-11 15:40:18 ET | trigger: workflow_dispatch | status: ok | read: 8 | new: 5 | pages: 1 | lookback: 90 min
 RUN 2026-12-11 14:40:16 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 6 | pages: 1 | lookback: 90 min
-RUN 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 | new: 4 | pages: 1 | lookback: 90 min
 
 ## Leads (newest first)
 
+- 2027-01-01 13:10 ET | @sunxliao | $RBRK | $RBRK cybersecurity tickers should continue outperforming massively in early 2027... will keep updating. 🫡 Triple blue, above gold, and minimal resistance. https://t.co/ifYuqJFZDU | https://x.com/sunxliao/status/2139061753048965340
+- 2027-01-01 13:01 ET | @unusual_whales | - | What it takes to be rich in America, per the Fed: Top 10%: $2.54 million net worth Top 5%: $4.94 million Top 1%: $16.3 million The median family has $216,100. | https://x.com/unusual_whales/status/2139059328237572310
+- 2027-01-01 12:46 ET | @burrytracker | - | Happy New Years https://t.co/ALD6ZYdwt5 | https://x.com/burrytracker/status/2139055687632400422
 - 2027-01-01 12:04 ET | @NoLimitGains | - | What were you buying in 2016? https://t.co/wIRcxsf1MD | https://x.com/NoLimitGains/status/2139045183207403655
 - 2027-01-01 11:01 ET | @unusual_whales | $DELL $MU $SNDK | AI's memory crunch made 2026 a monster year for storage and hardware stocks: Sandisk $SNDK: +194% Dell $DELL: +190% Micron $MU: +170% Micron is now worth about $872 billion. | https://x.com/unusual_whales/status/2139029129370742808
 - 2027-01-01 10:01 ET | @unusual_whales | $MRNA | Moderna $MRNA is the best-performing stock in the S&P 500 this year, up about 755% in 2026. No other S&P 500 stock is up even 200%. | https://x.com/unusual_whales/status/2139014030316699809
@@ -1546,6 +1549,3 @@ RUN 2026-12-11 13:40:21 ET | trigger: workflow_dispatch | status: ok | read: 9 |
 - 2026-12-03 12:47 ET | @unusual_whales | - | BREAKING: Jensen Huang says he and Alice Huang were "not in love" | https://x.com/unusual_whales/status/2128546783987200494
 - 2026-12-03 12:46 ET | @MorningBrew | - | “We were not in love.” - Jensen Huang, on Alice Huang Brutal. https://t.co/Gddp9Oy3f9 | https://x.com/MorningBrew/status/2128546368323002374
 - 2026-12-03 12:46 ET | @MorningBrew | - | when two queens get together and maximize their joint slay https://t.co/xRyaGbuAxh | https://x.com/MorningBrew/status/2128546366171328866
-- 2026-12-03 12:32 ET | @unusual_whales | $NVDA | JUST IN: Senator Tim Scott and Warren said they agree that Banking Subcommittee should subpoena the Nvidia, $NVDA, board | https://x.com/unusual_whales/status/2128542784609296458
-- 2026-12-03 12:30 ET | @KawzInvests | - | @CKCapitalxx 😂😂 | https://x.com/KawzInvests/status/2128542487203426800
-- 2026-12-03 12:23 ET | @MorningBrew | - | Bro is going through it https://t.co/3BvdukptYW | https://x.com/MorningBrew/status/2128540617953214557
